@@ -39,8 +39,8 @@ export function FinalCta() {
           Bring THANOSQUITO X9 Home.
         </h2>
         <p className="pm-cta-desc">
-          Engineered for effortless, chemical-free outdoor living. Choose your finish and order
-          direct — delivered ready for quiet, continuous backyard protection.
+          Thoughtfully engineered for quiet, chemical-free outdoor living. Select your finish and
+          order direct.
         </p>
 
         <div className="pm-cta-2c-card">
@@ -59,7 +59,7 @@ export function FinalCta() {
           <div className="pm-cta-2c-details">
             <div className="pm-cta-2c-top">
               <div>
-                <p className="pm-cta-2c-kicker">THANOSQUITO X9 · DIRECT TO HOME</p>
+                <p className="pm-cta-2c-kicker">THANOSQUITO X9</p>
                 <div className="pm-cta-2c-price-row">
                   <span className="pm-cta-2c-price">${formattedPrice}</span>
                   <span className="pm-cta-2c-currency">USD</span>
@@ -72,6 +72,7 @@ export function FinalCta() {
               Complete X9 System · Integrated CO₂ Module &amp; Collection Chamber Included
             </p>
 
+            <p className="pm-cta-2c-finish-label">Choose Your Finish</p>
             <div className="pm-cta-2c-finishes" role="radiogroup" aria-label="Choose X9 finish">
               {finishes.map((item) => {
                 const selected = item.slug === activeProduct.slug;
@@ -113,7 +114,7 @@ export function FinalCta() {
                   ])
                 }
               >
-                {checkoutLoading ? "Preparing Checkout..." : `Buy Now — $${formattedPrice}`}
+                {checkoutLoading ? "Preparing Checkout..." : "Buy Now"}
               </button>
               <button
                 type="button"
