@@ -2928,3 +2928,23 @@
     .tq-page-home .hero-inner { gap: 20px; }
   }
   
+
+/* HERO V1.3 — Centered desktop framing & adaptive first-screen viewport fit */
+@media (min-width: 901px) {
+  .tq-page-home .hero .hero-inner {
+    width: min(calc(100% - 80px), 1040px);
+    grid-template-columns: minmax(0, 560px) auto;
+    justify-content: center;
+    gap: clamp(28px, 3.8vw, 56px);
+    min-height: calc(100vh - 77px);
+    min-height: calc(100svh - 77px);
+    padding: clamp(20px, 3.4vh, 44px) 0 clamp(24px, 3.8vh, 48px);
+  }
+  .tq-page-home .hero .hero-copy {
+    margin-bottom: 0;
+  }
+  .tq-page-home .hero .hero-product {
+    min-height: 0;
+    padding-right: 0;
+  }
+}
