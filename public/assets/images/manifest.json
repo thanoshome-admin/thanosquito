@@ -1,0 +1,68 @@
+[
+  {
+    "file": "/assets/images/thanosquito-logo.svg",
+    "bytes": 9423,
+    "sha256": "f52fb0df35e51666379954f2604098259088798549e33381d0ca0ebd7f8d4d17",
+    "alt": "THANOSQUITO official logo"
+  },
+  {
+    "file": "/assets/images/hero-mosquito-signals.jpg",
+    "bytes": 123581,
+    "sha256": "6471e51405af7e91d78d1926ff569f624778749dc3ecac3b6522d1ca9da3f8a2",
+    "alt": "Mosquito with glowing host-seeking signal trails in teal, orange and blue"
+  },
+  {
+    "file": "/assets/images/conventional-gas-trap.png",
+    "bytes": 453021,
+    "sha256": "c6f99f7eecb9bfb37f487e6a4c1361dba89edc757bb2ca3af02852619bf69a7e",
+    "alt": "Conventional gas-supplied mosquito trap with external propane tank and connecting hose"
+  },
+  {
+    "file": "/assets/images/x9-tower-unit.png",
+    "bytes": 694460,
+    "sha256": "c74d9c8cbf27226c7a0f2a20e42655d32b5a84b05e36c7d87b9313e50d2d1451",
+    "alt": "THANOSQUITO X9 tower unit"
+  },
+  {
+    "file": "/assets/images/host-attraction-visualization.png",
+    "bytes": 1229626,
+    "sha256": "b414c65d12a79034beaf3264338b1f00037841db48182674056e17076d546e8b",
+    "alt": "Scientific visualization of a human host profile with a mosquito approaching, illustrating host-seeking cues"
+  },
+  {
+    "file": "/assets/images/co2-capture-process.jpg",
+    "bytes": 361814,
+    "sha256": "48e3a0433db3edda267d17d69d3b5f616b377eb3ba1cfd96bbb2430302de9164",
+    "alt": "THANOSQUITO X9 operating at night in a courtyard with CO2 visualization and a product detail close-up"
+  },
+  {
+    "file": "/assets/images/x9-outdoor-deployment.jpg",
+    "bytes": 177183,
+    "sha256": "39c242f74a5e078535e1339c71364b8f025047b2069ecf76b473b197b7ad1e7b",
+    "alt": "THANOSQUITO X9 placed on a lawn at dusk with operating detail views"
+  },
+  {
+    "file": "/assets/images/x9-collection-chamber.jpg",
+    "bytes": 21883,
+    "sha256": "e5479d5077f8666d7e8dcbfd09bfe620c95d741199745e59ad0a034267c2880a",
+    "alt": "THANOSQUITO X9 with open access for the removable collection chamber"
+  },
+  {
+    "file": "/assets/images/x9-co2-capture-module.jpg",
+    "bytes": 35224,
+    "sha256": "8039c1268475e79dce7029efdc0108ef9a20bbf44f00004f5dd082cd7a26cfc2",
+    "alt": "Replaceable CO2 capture module of THANOSQUITO X9"
+  },
+  {
+    "file": "/assets/images/x9-outdoor-park.jpg",
+    "bytes": 200263,
+    "sha256": "9dbf2be306428b76b7cafb9e417942bad18838b1b49aa110e9d8b9c224a01fd6",
+    "alt": "THANOSQUITO X9 operating in an outdoor park environment"
+  },
+  {
+    "file": "/assets/images/x9-complete-system.jpg",
+    "bytes": 444473,
+    "sha256": "eec8358c74e291b4af765da8770c00227c28f385de7d31a48b84a4ae720d7afa",
+    "alt": "THANOSQUITO X9 complete outdoor tower unit shown at a three-quarter angle at night"
+  }
+]
