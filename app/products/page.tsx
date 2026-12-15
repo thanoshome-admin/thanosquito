@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "../../styles/products.css";
+import { BuyX9Section } from "../../components/products/BuyX9Section";
 import { CareMaintenance } from "../../components/products/care-maintenance";
 import { ColorOptions } from "../../components/products/color-options";
 import { ControlPanel } from "../../components/products/control-panel";
@@ -34,6 +35,7 @@ export default function ProductsPage() {
         <ProductBenefits />
         <ProductOverview />
         <ColorOptions />
+        <BuyX9Section />
         <ProductGallery />
         <ControlPanel />
         <CareMaintenance />

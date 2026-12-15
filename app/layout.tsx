@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { CartProvider } from "../components/commerce/CartProvider";
+import { CommerceUI } from "../components/commerce/CommerceUI";
 
 export const metadata: Metadata = {
   title: {
@@ -27,7 +29,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <CartProvider>
+          {children}
+          <CommerceUI />
+        </CartProvider>
+      </body>
     </html>
   );
 }
