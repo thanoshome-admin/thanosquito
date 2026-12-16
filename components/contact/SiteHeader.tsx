@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { HeaderCartButton } from "../commerce/HeaderCartButton";
 import { DesktopLanguageSelector, MobileLanguageSelector } from "./LanguageSelector";
 import { navigation, type LanguageCode } from "../../data/navigation";
 
@@ -67,6 +68,8 @@ export function SiteHeader({ current = "contact" }: SiteHeaderProps) {
             </Link>
           ))}
         </nav>
+
+        <HeaderCartButton />
 
         <DesktopLanguageSelector language={language} onChange={setLanguage} />
 

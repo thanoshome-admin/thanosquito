@@ -280,61 +280,67 @@ body {
   width: 100%;
 }
 
-/* Floating Cart Dock */
-.tq-wc-dock {
-  position: fixed;
-  right: 16px;
-  bottom: 16px;
-  z-index: 90;
-  display: inline-flex;
-  align-items: center;
-}
-
-.tq-wc-dock-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  border: 1px solid rgba(52, 241, 199, 0.42);
-  border-radius: 999px;
-  padding: 8px 13px;
-  font-size: 12.5px;
-  font-weight: 700;
-  cursor: pointer;
-  color: #ffffff;
-  background: rgba(7, 31, 35, 0.92);
-  box-shadow: 0 10px 26px rgba(7, 31, 35, 0.34);
-  backdrop-filter: blur(10px);
-  transition: background 150ms ease, border-color 150ms ease, transform 150ms ease;
-}
-
-.tq-wc-dock-cart:hover {
-  background: #0d7e88;
-  border-color: #34f1c7;
-  transform: translateY(-1px);
-}
-
-.tq-wc-dock-badge {
-  min-width: 18px;
-  height: 18px;
-  padding: 0 5px;
-  border-radius: 999px;
-  background: #34f1c7;
-  color: #071f23;
-  font-size: 11px;
-  font-weight: 800;
+/* Header Cart Trigger */
+.tq-header-cart-btn {
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  margin: 0;
+  margin-left: auto;
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.82);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: color 180ms ease;
+}
+
+.tq-header-cart-btn:hover,
+.tq-header-cart-btn:focus-visible {
+  color: #34f1c7;
+}
+
+.tq-header-cart-btn:focus-visible {
+  outline: 2px solid #34f1c7;
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.tq-header-cart-icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.tq-header-cart-badge {
+  position: absolute;
+  top: 1px;
+  right: 0;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 4px;
+  border-radius: 999px;
+  background: #34f1c7;
+  color: #071f23;
+  font-family: "Inter Variable", "Inter", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 10.5px;
+  font-weight: 800;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 2px #071f23;
+  pointer-events: none;
 }
 
 @media (max-width: 640px) {
-  .tq-wc-dock {
-    right: 12px;
-    bottom: 12px;
-  }
-  .tq-wc-dock-btn {
-    padding: 7px 11px;
-    font-size: 12px;
+  .tq-header-cart-btn {
+    width: 38px;
+    height: 38px;
   }
 }
 

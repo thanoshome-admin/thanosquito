@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
+import { HeaderCartButton } from "../commerce/HeaderCartButton";
 import { Flag } from "./Flag";
 import { languages, navigation, type Language } from "./site-data";
 
@@ -101,6 +102,8 @@ export function Header() {
               </a>
             ))}
           </nav>
+
+          <HeaderCartButton />
 
           <div className={`lang-selector${languageOpen ? " is-open" : ""}`}>
             <button

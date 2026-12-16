@@ -1,3 +1,5 @@
+import { HeaderCartButton } from "../commerce/HeaderCartButton";
+
 export default function SiteHeader() {
   return (
 <header aria-label="THANOSQUITO global header" className="site-header">
@@ -12,6 +14,7 @@ export default function SiteHeader() {
 <a className="nav-link" href="/about/">About Us</a>
 <a className="nav-link" href="/distributors/">Distributors</a>
 </nav>
+<HeaderCartButton />
 <div className="lang-selector" data-lang-selector="">
 <button aria-expanded="false" aria-haspopup="true" aria-label="Select language" className="lang-selector-toggle" type="button">
           EN <span aria-hidden="true" className="lang-caret">▾</span>

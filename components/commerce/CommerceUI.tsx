@@ -98,23 +98,6 @@ export function CommerceUI() {
 
   return (
     <>
-      <div className="tq-wc-dock" aria-label="Shopping cart">
-        <button
-          type="button"
-          className="tq-wc-dock-btn tq-wc-dock-cart"
-          onClick={() => setIsCartOpen(true)}
-          aria-label={`Open shopping cart with ${cartCount} items`}
-        >
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
-            <line x1="3" y1="6" x2="21" y2="6" />
-            <path d="M16 10a4 4 0 0 1-8 0" />
-          </svg>
-          <span>Cart</span>
-          <span className="tq-wc-dock-badge">{cartCount}</span>
-        </button>
-      </div>
-
       <div
         className={isCartOpen ? "tq-wc-drawer-overlay is-open" : "tq-wc-drawer-overlay"}
         aria-hidden={!isCartOpen}

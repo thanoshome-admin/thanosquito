@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { HeaderCartButton } from "../commerce/HeaderCartButton";
 import { LanguageFlag, type LanguageCode } from "./LanguageFlags";
 
 const languages: LanguageCode[] = ["en", "de", "fr", "es", "nl", "pl", "sv", "no", "da"];
@@ -92,6 +93,8 @@ export function Header() {
             </a>
           ))}
         </nav>
+
+        <HeaderCartButton />
 
         <div
           className={`lang-selector${desktopLanguagesOpen ? " is-open" : ""}`}
