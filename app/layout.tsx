@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { CartProvider } from "../components/commerce/CartProvider";
 import { CommerceUI } from "../components/commerce/CommerceUI";
+import { BackToTopButton } from "../components/commerce/BackToTopButton";
 
 export const metadata: Metadata = {
   title: {
@@ -46,6 +47,7 @@ export default function RootLayout({
         <CartProvider>
           {children}
           <CommerceUI />
+          <BackToTopButton />
         </CartProvider>
       </body>
     </html>
