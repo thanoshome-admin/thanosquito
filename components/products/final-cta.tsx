@@ -1,15 +1,11 @@
 "use client";
 
-import { useState } from "react";
-import { X9_FINISH_PRODUCTS } from "../../lib/woocommerce";
+import { DARK_GRAY_X9_PRODUCT } from "../../lib/woocommerce";
 import { useCart, type CatalogProduct } from "../commerce/CartProvider";
 
 export function FinalCta() {
-  const finishes = X9_FINISH_PRODUCTS as CatalogProduct[];
-  const [selectedSlug, setSelectedSlug] = useState(finishes[0]?.slug || "x9-all-black");
-
   const { getStock, addToCart, startCheckout, checkoutLoading } = useCart();
-  const activeProduct = finishes.find((p) => p.slug === selectedSlug) || finishes[0];
+  const activeProduct = DARK_GRAY_X9_PRODUCT as CatalogProduct;
   const stock = getStock(activeProduct);
   const isOut = stock.stockStatus === "outofstock" || stock.stockQuantity <= 0;
   const formattedPrice = stock.price.toLocaleString("en-US", {
@@ -39,8 +35,7 @@ export function FinalCta() {
           Bring THANOSQUITO X9 Home.
         </h2>
         <p className="pm-cta-desc">
-          Thoughtfully engineered for quiet, chemical-free outdoor living. Select your finish and
-          order direct.
+          Thoughtfully engineered for quiet outdoor living. Order your THANOSQUITO X9 directly.
         </p>
 
         <div className="pm-cta-2c-card">
@@ -68,31 +63,13 @@ export function FinalCta() {
               {renderStockPill()}
             </div>
 
+            <p className="pm-cta-2c-spec">
+              <span className="pm-cta-2c-spec-label">Finish:</span> Dark Gray
+            </p>
+
             <p className="pm-cta-2c-included">
               Complete X9 System · Integrated CO₂ Module &amp; Collection Chamber Included
             </p>
-
-            <p className="pm-cta-2c-finish-label">Choose Your Finish</p>
-            <div className="pm-cta-2c-finishes" role="radiogroup" aria-label="Choose X9 finish">
-              {finishes.map((item) => {
-                const selected = item.slug === activeProduct.slug;
-                return (
-                  <button
-                    key={item.slug}
-                    type="button"
-                    role="radio"
-                    aria-checked={selected}
-                    className={
-                      selected ? "pm-cta-2c-finish is-active" : "pm-cta-2c-finish"
-                    }
-                    onClick={() => setSelectedSlug(item.slug)}
-                  >
-                    <span className="pm-cta-2c-swatch" style={{ background: item.swatch }} />
-                    <span>{item.finish}</span>
-                  </button>
-                );
-              })}
-            </div>
 
             <div className="pm-cta-actions pm-cta-2c-actions">
               <button
