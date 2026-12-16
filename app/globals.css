@@ -202,207 +202,6 @@ body {
   color: #ffffff;
 }
 
-.tq-wc-buy-section {
-  background: linear-gradient(180deg, #071f23 0%, #092a30 100%);
-  color: #ffffff;
-  padding: 88px 0;
-  border-top: 1px solid rgba(52, 241, 199, 0.16);
-  border-bottom: 1px solid rgba(52, 241, 199, 0.16);
-  font-family: "Inter Variable", "Inter", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-}
-
-.tq-wc-buy-container {
-  width: min(calc(100% - 48px), 1200px);
-  margin-inline: auto;
-}
-
-.tq-wc-buy-grid {
-  display: grid;
-  grid-template-columns: 0.95fr 1.05fr;
-  gap: 48px;
-  align-items: center;
-}
-
-.tq-wc-buy-stage {
-  background: radial-gradient(circle at 50% 42%, rgba(52, 241, 199, 0.16) 0%, rgba(7, 31, 35, 0.72) 70%);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 20px;
-  padding: 36px 28px 24px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.tq-wc-buy-img {
-  width: min(100%, 300px);
-  height: auto;
-  max-height: 440px;
-  object-fit: contain;
-  display: block;
-}
-
-.tq-wc-buy-stage-meta {
-  width: 100%;
-  margin-top: 20px;
-  padding-top: 14px;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  font-size: 12px;
-  color: #a6bec1;
-}
-
-.tq-wc-eyebrow {
-  margin: 0 0 12px;
-  color: #34f1c7;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-}
-
-.tq-wc-buy-title {
-  margin: 0 0 14px;
-  font-size: clamp(30px, 4vw, 44px);
-  line-height: 1.08;
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  color: #ffffff;
-}
-
-.tq-wc-buy-desc {
-  margin: 0 0 22px;
-  color: #b7cdcf;
-  font-size: 16px;
-  line-height: 1.65;
-}
-
-.tq-wc-price-row {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 22px;
-}
-
-.tq-wc-price {
-  font-size: 34px;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  color: #ffffff;
-}
-
-.tq-wc-currency {
-  font-size: 13px;
-  font-weight: 700;
-  color: #8fb1b5;
-}
-
-.tq-wc-badge-in,
-.tq-wc-badge-low,
-.tq-wc-badge-out {
-  font-size: 12px;
-  font-weight: 700;
-  padding: 5px 11px;
-  border-radius: 999px;
-}
-
-.tq-wc-badge-in {
-  background: rgba(115, 239, 145, 0.16);
-  color: #73ef91;
-  border: 1px solid rgba(115, 239, 145, 0.35);
-}
-
-.tq-wc-badge-low {
-  background: rgba(245, 158, 11, 0.18);
-  color: #fcd34d;
-  border: 1px solid rgba(245, 158, 11, 0.4);
-}
-
-.tq-wc-badge-out {
-  background: rgba(239, 68, 68, 0.18);
-  color: #fca5a5;
-  border: 1px solid rgba(239, 68, 68, 0.4);
-}
-
-.tq-wc-finish-label {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #8fb1b5;
-  margin-bottom: 10px;
-}
-
-.tq-wc-finish-list {
-  display: grid;
-  gap: 10px;
-  margin-bottom: 24px;
-}
-
-.tq-wc-finish-btn {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 13px 16px;
-  border-radius: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  background: rgba(255, 255, 255, 0.03);
-  color: #ffffff;
-  text-align: left;
-  cursor: pointer;
-  transition: border-color 150ms ease, background 150ms ease;
-}
-
-.tq-wc-finish-btn:hover {
-  border-color: rgba(52, 241, 199, 0.45);
-}
-
-.tq-wc-finish-btn.is-selected {
-  border-color: #34f1c7;
-  background: rgba(13, 126, 136, 0.24);
-}
-
-.tq-wc-swatch {
-  width: 28px;
-  height: 28px;
-  border-radius: 999px;
-  border: 2px solid rgba(255, 255, 255, 0.35);
-  flex-shrink: 0;
-}
-
-.tq-wc-finish-text {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-}
-
-.tq-wc-finish-text strong {
-  font-size: 14px;
-  font-weight: 700;
-}
-
-.tq-wc-finish-text small {
-  font-size: 12px;
-  color: #9cb6b9;
-}
-
-.tq-wc-finish-stock {
-  font-size: 12px;
-  font-weight: 600;
-  color: #73ef91;
-  white-space: nowrap;
-}
-
-.tq-wc-buy-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  align-items: center;
-}
-
 .tq-wc-stepper {
   display: inline-flex;
   align-items: center;
@@ -436,12 +235,6 @@ body {
   font-weight: 700;
 }
 
-.tq-wc-stepper-dark {
-  background: rgba(255, 255, 255, 0.06);
-  border-color: rgba(255, 255, 255, 0.2);
-  color: #ffffff;
-}
-
 .tq-wc-btn-primary {
   display: inline-flex;
   align-items: center;
@@ -468,26 +261,6 @@ body {
   cursor: not-allowed;
 }
 
-.tq-wc-btn-outline {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 44px;
-  padding: 0 20px;
-  border: 1px solid rgba(52, 241, 199, 0.5);
-  border-radius: 10px;
-  background: transparent;
-  color: #34f1c7;
-  font-size: 14px;
-  font-weight: 700;
-  cursor: pointer;
-  transition: background 150ms ease, color 150ms ease;
-}
-
-.tq-wc-btn-outline:hover:not(:disabled) {
-  background: rgba(52, 241, 199, 0.14);
-}
-
 .tq-wc-btn-ghost {
   display: inline-flex;
   align-items: center;
@@ -505,23 +278,6 @@ body {
 
 .tq-wc-btn-full {
   width: 100%;
-}
-
-.tq-wc-sync-bar {
-  margin-top: 18px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 12px;
-  color: #9cb6b9;
-}
-
-.tq-wc-sync-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 999px;
-  background: #73ef91;
-  flex-shrink: 0;
 }
 
 /* Floating Cart Dock */
@@ -925,17 +681,6 @@ body {
   font-weight: 600;
   margin-bottom: 10px;
 }
-
-@media (max-width: 860px) {
-  .tq-wc-buy-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-  .tq-wc-buy-section {
-    padding: 64px 0;
-  }
-}
-
 
 /* ===== Discover THANOSQUITO X9 — 2C Pricing Showcase ===== */
 .tq-page-products .pm-cta.pm-cta-2c {

@@ -12,7 +12,7 @@ export default function HomeContent() {
 <p className="hero-description">Rethinking mosquito control through the science of how mosquitoes find their hosts.</p>
 <div aria-label="Hero actions" className="hero-ctas">
 <a className="btn btn-primary" href="/products/">Explore X9</a>
-<a className="btn tq-wc-hero-order" href="/products/#order-x9">Order X9</a>
+<a className="btn tq-wc-hero-order" href="/products/#contact">Order X9</a>
 </div>
 </div>
 <div aria-label="THANOSQUITO X9 deep gray and black product visual" className="hero-product">

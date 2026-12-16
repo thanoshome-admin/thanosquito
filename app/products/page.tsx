@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import "../../styles/products.css";
-import { BuyX9Section } from "../../components/products/BuyX9Section";
 import { CareMaintenance } from "../../components/products/care-maintenance";
 import { ControlPanel } from "../../components/products/control-panel";
 import { FinalCta } from "../../components/products/final-cta";
@@ -33,7 +32,6 @@ export default function ProductsPage() {
         <span className="pxh-modules-anchor" id="x9-product-modules" />
         <ProductBenefits />
         <ProductOverview />
-        <BuyX9Section />
         <ProductGallery />
         <ControlPanel />
         <CareMaintenance />

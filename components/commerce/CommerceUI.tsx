@@ -116,7 +116,7 @@ export function CommerceUI() {
                     Select a THANOSQUITO X9 finish on the Products page to test live WooCommerce inventory and checkout handoff.
                   </p>
                   <a
-                    href="/products/#order-x9"
+                    href="/products/#contact"
                     className="tq-wc-btn-primary"
                     onClick={() => setIsCartOpen(false)}
                   >
