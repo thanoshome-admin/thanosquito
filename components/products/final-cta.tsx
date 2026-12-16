@@ -17,14 +17,7 @@ export function FinalCta() {
     if (isOut) {
       return <span className="pm-cta-2c-stock pm-cta-2c-stock-out">Out of Stock</span>;
     }
-    if (stock.stockStatus === "lowstock" || stock.stockQuantity <= 5) {
-      return (
-        <span className="pm-cta-2c-stock pm-cta-2c-stock-low">
-          Low Stock · Only {stock.stockQuantity} left
-        </span>
-      );
-    }
-    return <span className="pm-cta-2c-stock pm-cta-2c-stock-in">In Stock · Ships in 24h</span>;
+    return <span className="pm-cta-2c-stock pm-cta-2c-stock-in">In Stock</span>;
   }
 
   return (

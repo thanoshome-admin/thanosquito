@@ -837,14 +837,14 @@ body {
 }
 
 .tq-page-products .pm-cta-2c-included {
-  margin: 8px 0 20px;
+  margin: 8px 0 16px;
   font-size: 14px;
   color: rgba(214, 232, 229, 0.8);
   line-height: 1.5;
 }
 
-.tq-page-products .pm-cta-2c-actions {
-  margin-top: 0;
+.tq-page-products .pm-cta-actions.pm-cta-2c-actions {
+  margin-top: 24px;
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
