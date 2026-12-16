@@ -14,8 +14,9 @@ export default function Co2Supply() {
             <p>External gas source and refills.</p>
             <figure className="tx9-compare-fig">
               <div className="tx9-compare-stage">
-                <img alt="Conventional gas-supplied mosquito trap with external propane tank and connecting hose" height={1254} src="/assets/images/conventional-gas-trap.png" width={749} />
+                <img alt="Conventional gas-supplied mosquito trap with an external gas cylinder." height={1024} src="/assets/images/conventional-gas-supplied-mosquito-trap.png" width={819} />
               </div>
+              <figcaption className="tx9-compare-note">Illustrative representation of a conventional gas-supplied mosquito trap.</figcaption>
             </figure>
           </article>
           <article className="tx9-compare-card is-x9">
