@@ -148,7 +148,7 @@ export function AboutPage() {
               </div>
               <figure className="au-figure au-reveal">
                 <div className="au-figure-frame">
-                  <img src="/images/manufacturing-facility.png" alt="Aerial view of the THANOSQUITO manufacturing facility with orange buildings and central courtyard" className="object-[50%_64%]" loading="lazy" />
+                  <img src="/images/manufacturing-environment.jpg" alt="Industrial manufacturing environment illustration for THANOSQUITO." className="object-center" loading="lazy" />
                 </div>
               </figure>
             </div>
