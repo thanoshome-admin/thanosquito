@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
-import { getDefaultStockMap } from "../../lib/woocommerce";
+import { DARK_GRAY_X9_PRODUCT, getDefaultStockMap } from "../../lib/woocommerce";
 
 export type CatalogProduct = {
   slug: string;
@@ -74,6 +74,46 @@ type CartContextValue = {
 
 const CartContext = createContext<CartContextValue | null>(null);
 
+const LEGACY_X9_SLUGS = new Set(["x9-all-black", "x9-light-gray-dark-gray", "x9-dark-gray-black"]);
+
+function normalizeCartItems(rawItems: unknown[]): CartItem[] {
+  const bySlug = new Map<string, CartItem>();
+  for (const entry of rawItems) {
+    if (!entry || typeof entry !== "object") continue;
+    const raw = entry as Partial<CartItem>;
+    const qty = Math.max(1, Number(raw.quantity) || 1);
+    const isX9 = typeof raw.slug === "string" && LEGACY_X9_SLUGS.has(raw.slug);
+    const normalized: CartItem = isX9
+      ? {
+          slug: DARK_GRAY_X9_PRODUCT.slug,
+          wcProductId: DARK_GRAY_X9_PRODUCT.wcProductId,
+          sku: DARK_GRAY_X9_PRODUCT.sku,
+          name: "THANOSQUITO X9",
+          finish: DARK_GRAY_X9_PRODUCT.finish,
+          image: DARK_GRAY_X9_PRODUCT.image,
+          price: Number(raw.price) || DARK_GRAY_X9_PRODUCT.price,
+          quantity: qty,
+        }
+      : {
+          slug: String(raw.slug || DARK_GRAY_X9_PRODUCT.slug),
+          wcProductId: Number(raw.wcProductId) || DARK_GRAY_X9_PRODUCT.wcProductId,
+          sku: String(raw.sku || DARK_GRAY_X9_PRODUCT.sku),
+          name: String(raw.name || "THANOSQUITO X9"),
+          finish: String(raw.finish || "Dark Gray"),
+          image: String(raw.image || DARK_GRAY_X9_PRODUCT.image),
+          price: Number(raw.price) || DARK_GRAY_X9_PRODUCT.price,
+          quantity: qty,
+        };
+    const prev = bySlug.get(normalized.slug);
+    if (prev) {
+      prev.quantity += normalized.quantity;
+    } else {
+      bySlug.set(normalized.slug, normalized);
+    }
+  }
+  return Array.from(bySlug.values());
+}
+
 export function CartProvider({ children }: { children: ReactNode }) {
   const [cart, setCart] = useState<CartItem[]>([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
@@ -91,7 +131,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
       const saved = localStorage.getItem("tq_wc_cart");
       if (saved) {
         const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed)) setCart(parsed);
+        if (Array.isArray(parsed)) setCart(normalizeCartItems(parsed));
       }
     } catch {
       // Ignore storage access errors
@@ -187,8 +227,13 @@ export function CartProvider({ children }: { children: ReactNode }) {
   }
 
   async function startCheckout(directItems: CartItem[] | null = null) {
-    const itemsToCheckout = directItems && directItems.length > 0 ? directItems : cart;
-    if (!itemsToCheckout || itemsToCheckout.length === 0) return;
+    const rawItems = directItems && directItems.length > 0 ? directItems : cart;
+    if (!rawItems || rawItems.length === 0) return;
+
+    const itemsToCheckout = rawItems.map((item) => ({
+      ...item,
+      price: liveStockMap[item.wcProductId]?.price ?? item.price,
+    }));
 
     setCheckoutLoading(true);
     setCheckoutError("");
@@ -219,7 +264,10 @@ export function CartProvider({ children }: { children: ReactNode }) {
   }
 
   const cartCount = cart.reduce((sum, item) => sum + item.quantity, 0);
-  const cartSubtotal = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
+  const cartSubtotal = cart.reduce((sum, item) => {
+    const unitPrice = liveStockMap[item.wcProductId]?.price ?? item.price;
+    return sum + unitPrice * item.quantity;
+  }, 0);
 
   return (
     <CartContext.Provider

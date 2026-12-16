@@ -1,7 +1,7 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
-import { ACCESSORY_PRODUCT, PRODUCTS } from "../../lib/woocommerce";
+import { useEffect, useState, type FormEvent } from "react";
+import { PRODUCTS } from "../../lib/woocommerce";
 import { useCart, type CatalogProduct } from "./CartProvider";
 
 type OrderResult = {
@@ -20,7 +20,6 @@ export function CommerceUI() {
     cart,
     cartCount,
     cartSubtotal,
-    wcMode,
     isCartOpen,
     setIsCartOpen,
     isOrderModalOpen,
@@ -30,7 +29,6 @@ export function CommerceUI() {
     checkoutLoading,
     checkoutError,
     getStock,
-    addToCart,
     updateQty,
     removeFromCart,
     clearCart,
@@ -42,8 +40,41 @@ export function CommerceUI() {
   const [orderResult, setOrderResult] = useState<OrderResult | null>(null);
   const [orderLoading, setOrderLoading] = useState(false);
 
-  const accessory = ACCESSORY_PRODUCT as CatalogProduct | undefined;
-  const hasAccessory = accessory ? cart.some((item) => item.slug === accessory.slug) : true;
+  useEffect(() => {
+    if (!isCartOpen) return;
+
+    const htmlEl = document.documentElement;
+    const bodyEl = document.body;
+    const prevHtmlOverflow = htmlEl.style.overflow;
+    const prevBodyOverflow = bodyEl.style.overflow;
+    const prevBodyPaddingRight = bodyEl.style.paddingRight;
+    const scrollbarWidth = window.innerWidth - htmlEl.clientWidth;
+
+    htmlEl.style.overflow = "hidden";
+    bodyEl.style.overflow = "hidden";
+    if (scrollbarWidth > 0) {
+      bodyEl.style.paddingRight = `${scrollbarWidth}px`;
+    }
+
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setIsCartOpen(false);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+
+    return () => {
+      htmlEl.style.overflow = prevHtmlOverflow;
+      bodyEl.style.overflow = prevBodyOverflow;
+      bodyEl.style.paddingRight = prevBodyPaddingRight;
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [isCartOpen, setIsCartOpen]);
+
+  const formattedSubtotal = cartSubtotal.toLocaleString("en-US", {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  });
 
   async function handleOrderLookup(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -84,150 +115,153 @@ export function CommerceUI() {
         </button>
       </div>
 
-      {isCartOpen && (
-        <div className="tq-wc-backdrop tq-wc-backdrop-right" onClick={() => setIsCartOpen(false)}>
-          <aside
-            className="tq-wc-drawer"
-            onClick={(e) => e.stopPropagation()}
-            aria-label="Shopping Cart"
-          >
-            <div className="tq-wc-drawer-header">
-              <div>
-                <h2 className="tq-wc-drawer-title">Your Cart ({cartCount})</h2>
-                <span className="tq-wc-mode-tag">
-                  {wcMode === "live" ? "WooCommerce Live Sync" : "WooCommerce Checkout Ready"}
-                </span>
-              </div>
-              <button
-                type="button"
-                className="tq-wc-close"
-                onClick={() => setIsCartOpen(false)}
-                aria-label="Close cart"
-              >
-                ✕
-              </button>
+      <div
+        className={isCartOpen ? "tq-wc-drawer-overlay is-open" : "tq-wc-drawer-overlay"}
+        aria-hidden={!isCartOpen}
+        onClick={() => setIsCartOpen(false)}
+      >
+        <aside
+          className="tq-wc-drawer"
+          role="dialog"
+          aria-modal={isCartOpen}
+          aria-label="Shopping Cart"
+          onClick={(e) => e.stopPropagation()}
+        >
+          <div className="tq-wc-drawer-header">
+            <div className="tq-wc-drawer-heading">
+              <h2 className="tq-wc-drawer-title">Your Cart</h2>
+              <span className="tq-wc-drawer-count">
+                {cartCount} {cartCount === 1 ? "item" : "items"}
+              </span>
             </div>
+            <button
+              type="button"
+              className="tq-wc-close"
+              onClick={() => setIsCartOpen(false)}
+              aria-label="Close cart"
+            >
+              ×
+            </button>
+          </div>
 
-            <div className="tq-wc-drawer-body">
-              {cart.length === 0 ? (
-                <div className="tq-wc-empty">
-                  <p className="tq-wc-empty-title">Your cart is empty.</p>
-                  <p className="tq-wc-empty-text">
-                    Select a THANOSQUITO X9 finish on the Products page to test live WooCommerce inventory and checkout handoff.
-                  </p>
-                  <a
-                    href="/products/#contact"
-                    className="tq-wc-btn-primary"
-                    onClick={() => setIsCartOpen(false)}
-                  >
-                    Configure X9
-                  </a>
-                </div>
-              ) : (
-                <>
-                  <ul className="tq-wc-cart-list">
-                    {cart.map((item) => {
-                      const catalogItem = (PRODUCTS as CatalogProduct[]).find(
-                        (p) => p.slug === item.slug
-                      );
-                      const stock = catalogItem ? getStock(catalogItem) : { stockQuantity: 99 };
-                      const atMax = item.quantity >= stock.stockQuantity;
-
-                      return (
-                        <li key={item.slug} className="tq-wc-cart-item">
-                          <div className="tq-wc-cart-thumb">
-                            <img src={item.image} alt={item.name} />
-                          </div>
-                          <div className="tq-wc-cart-info">
-                            <div className="tq-wc-cart-name">{item.name}</div>
-                            <div className="tq-wc-cart-meta">
-                              ${item.price.toFixed(2)} · SKU: {item.sku} · WC #{item.wcProductId}
-                            </div>
-                            <div className="tq-wc-cart-controls">
-                              <div className="tq-wc-stepper">
-                                <button
-                                  type="button"
-                                  onClick={() =>
-                                    updateQty(item.slug, item.quantity - 1, stock.stockQuantity)
-                                  }
-                                  aria-label="Decrease quantity"
-                                >
-                                  −
-                                </button>
-                                <span>{item.quantity}</span>
-                                <button
-                                  type="button"
-                                  disabled={atMax}
-                                  onClick={() =>
-                                    updateQty(item.slug, item.quantity + 1, stock.stockQuantity)
-                                  }
-                                  aria-label="Increase quantity"
-                                >
-                                  +
-                                </button>
-                              </div>
-                              <button
-                                type="button"
-                                className="tq-wc-remove"
-                                onClick={() => removeFromCart(item.slug)}
-                              >
-                                Remove
-                              </button>
-                            </div>
-                            {atMax && (
-                              <div className="tq-wc-stock-cap">Max WooCommerce stock reached</div>
-                            )}
-                          </div>
-                        </li>
-                      );
-                    })}
-                  </ul>
-
-                  {accessory && !hasAccessory && (
-                    <div className="tq-wc-upsell">
-                      <img src={accessory.image} alt={accessory.name} className="tq-wc-upsell-img" />
-                      <div className="tq-wc-upsell-body">
-                        <div className="tq-wc-upsell-title">{accessory.name}</div>
-                        <div className="tq-wc-upsell-price">${accessory.price.toFixed(2)} USD</div>
-                      </div>
-                      <button
-                        type="button"
-                        className="tq-wc-upsell-btn"
-                        onClick={() => addToCart(accessory, 1)}
-                      >
-                        + Add
-                      </button>
-                    </div>
-                  )}
-                </>
-              )}
-            </div>
-
-            {cart.length > 0 && (
-              <div className="tq-wc-drawer-footer">
-                {checkoutError && <div className="tq-wc-error">{checkoutError}</div>}
-                <div className="tq-wc-subtotal-row">
-                  <span>Subtotal</span>
-                  <strong>${cartSubtotal.toFixed(2)} USD</strong>
-                </div>
-                <p className="tq-wc-note">
-                  Shipping, tax, and payment (Stripe / PayPal / Apple Pay) are handled securely by WooCommerce Checkout.
+          <div className="tq-wc-drawer-body">
+            {cart.length === 0 ? (
+              <div className="tq-wc-empty">
+                <p className="tq-wc-empty-title">Your cart is empty.</p>
+                <p className="tq-wc-empty-text">
+                  Add THANOSQUITO X9 to your cart to proceed with checkout.
                 </p>
                 <button
                   type="button"
-                  className="tq-wc-btn-primary tq-wc-btn-full"
-                  disabled={checkoutLoading}
-                  onClick={() => startCheckout()}
+                  className="tq-wc-btn-primary"
+                  onClick={() => setIsCartOpen(false)}
                 >
-                  {checkoutLoading
-                    ? "Validating WooCommerce Stock..."
-                    : "Proceed to WooCommerce Checkout"}
+                  Continue Shopping
                 </button>
               </div>
+            ) : (
+              <ul className="tq-wc-cart-list">
+                {cart.map((item) => {
+                  const catalogItem = (PRODUCTS as CatalogProduct[]).find(
+                    (p) => p.slug === item.slug
+                  );
+                  const stock = catalogItem
+                    ? getStock(catalogItem)
+                    : { stockQuantity: 99, price: item.price };
+                  const unitPrice = stock.price ?? item.price;
+                  const formattedUnitPrice = unitPrice.toLocaleString("en-US", {
+                    minimumFractionDigits: 2,
+                    maximumFractionDigits: 2,
+                  });
+                  const atMax = item.quantity >= stock.stockQuantity;
+                  const displayTitle =
+                    item.wcProductId === 14 || item.slug.startsWith("x9-")
+                      ? "THANOSQUITO X9"
+                      : item.name;
+                  const displayFinish = item.finish || "Dark Gray";
+
+                  return (
+                    <li key={item.slug} className="tq-wc-cart-item">
+                      <div className="tq-wc-cart-thumb">
+                        <div aria-hidden="true" className="tq-wc-cart-thumb-glow" />
+                        <img src={item.image} alt={displayTitle} />
+                      </div>
+                      <div className="tq-wc-cart-info">
+                        <div className="tq-wc-cart-top">
+                          <div className="tq-wc-cart-name">{displayTitle}</div>
+                          <div className="tq-wc-cart-price">${formattedUnitPrice}</div>
+                        </div>
+                        <div className="tq-wc-cart-finish">Finish: {displayFinish}</div>
+                        <div className="tq-wc-cart-controls">
+                          <div className="tq-wc-stepper tq-wc-cart-stepper" aria-label="Quantity">
+                            <button
+                              type="button"
+                              onClick={() =>
+                                updateQty(item.slug, item.quantity - 1, stock.stockQuantity)
+                              }
+                              aria-label="Decrease quantity"
+                            >
+                              −
+                            </button>
+                            <span>{item.quantity}</span>
+                            <button
+                              type="button"
+                              disabled={atMax}
+                              onClick={() =>
+                                updateQty(item.slug, item.quantity + 1, stock.stockQuantity)
+                              }
+                              aria-label="Increase quantity"
+                            >
+                              +
+                            </button>
+                          </div>
+                          <button
+                            type="button"
+                            className="tq-wc-remove"
+                            onClick={() => removeFromCart(item.slug)}
+                          >
+                            Remove
+                          </button>
+                        </div>
+                        {atMax && (
+                          <div className="tq-wc-stock-cap">Max available stock reached</div>
+                        )}
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
             )}
-          </aside>
-        </div>
-      )}
+          </div>
+
+          {cart.length > 0 && (
+            <div className="tq-wc-drawer-footer">
+              {checkoutError && <div className="tq-wc-error">{checkoutError}</div>}
+              <div className="tq-wc-subtotal-row">
+                <span>Subtotal</span>
+                <strong>${formattedSubtotal}</strong>
+              </div>
+              <p className="tq-wc-note">Shipping and taxes calculated at checkout.</p>
+              <button
+                type="button"
+                className="tq-wc-btn-primary tq-wc-btn-full"
+                disabled={checkoutLoading}
+                onClick={() => startCheckout()}
+              >
+                {checkoutLoading ? "Preparing Checkout..." : "Proceed to Checkout"}
+              </button>
+              <button
+                type="button"
+                className="tq-wc-btn-continue"
+                onClick={() => setIsCartOpen(false)}
+              >
+                Continue Shopping
+              </button>
+              <p className="tq-wc-drawer-trust">Secure Checkout · 2-Year Warranty</p>
+            </div>
+          )}
+        </aside>
+      </div>
 
       {checkoutPreview && (
         <div
