@@ -585,12 +585,12 @@
     .tq-page-products .pm-cap { margin: 12px 2px 0; color: var(--muted); font-size: 11px; font-weight: 650; letter-spacing: .14em; text-transform: uppercase; }
 
     /* ---------- dark section variants ---------- */
-    .tq-page-products .pm-colors, .tq-page-products .pm-panel, .tq-page-products .pm-outdoor { color: var(--white); background:
+    .tq-page-products .pm-panel, .tq-page-products .pm-outdoor { color: var(--white); background:
       radial-gradient(1000px 520px at 88% 6%, rgba(13,125,136,.12), transparent 60%),
       radial-gradient(900px 460px at 6% 96%, rgba(52,241,199,.05), transparent 55%), #071F23; }
-    .tq-page-products .pm-colors .pm-title, .tq-page-products .pm-panel .pm-title, .tq-page-products .pm-outdoor .pm-title { color: var(--white); }
-    .tq-page-products .pm-colors .pm-eyebrow, .tq-page-products .pm-panel .pm-eyebrow, .tq-page-products .pm-outdoor .pm-eyebrow { color: var(--brand-aqua); }
-    .tq-page-products .pm-colors .pm-lead, .tq-page-products .pm-panel .pm-text, .tq-page-products .pm-outdoor .pm-lead { color: rgba(255,255,255,.66); }
+    .tq-page-products .pm-panel .pm-title, .tq-page-products .pm-outdoor .pm-title { color: var(--white); }
+    .tq-page-products .pm-panel .pm-eyebrow, .tq-page-products .pm-outdoor .pm-eyebrow { color: var(--brand-aqua); }
+    .tq-page-products .pm-panel .pm-text, .tq-page-products .pm-outdoor .pm-lead { color: rgba(255,255,255,.66); }
 
     /* ---------- M02 benefits — card-less editorial layout (V2.0) ---------- */
     .tq-page-products .pm-benefits { background: var(--surface); }
@@ -615,33 +615,6 @@
     .tq-page-products .pm-overview .pm-frame { border: 0; box-shadow: none; border-radius: 12px; }
     .tq-page-products .pm-figure { margin: 0; min-width: 0; }
 
-    /* ---------- M04 color options — minimal finish selector (V4.0) ---------- */
-    .tq-page-products .pm-colors-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(44px, 5vw, 80px); align-items: center; }
-    .tq-page-products .pm-colors-stage { --fch: 560px; --frefn: 0.0396; position: relative; display: flex; justify-content: center; align-items: flex-start; min-height: calc(var(--fch) * (1 + var(--frefn)) + 44px); }
-    .tq-page-products .pm-colors-glow { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-52%); width: min(80%, 580px); aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, rgba(74,198,180,.14), rgba(26,100,108,.11) 46%, transparent 72%); filter: blur(26px); pointer-events: none; }
-    .tq-page-products .pm-colors-ground { position: absolute; bottom: 4px; left: 50%; transform: translateX(-50%); width: min(52%, 380px); height: 30px; border-radius: 50%; background: radial-gradient(ellipse, rgba(0,0,0,.48), rgba(0,0,0,0) 68%); filter: blur(4px); pointer-events: none; }
-    .tq-page-products .pm-colors-img { position: relative; z-index: 1; display: block; width: auto; max-width: 100%; object-fit: contain; filter: drop-shadow(0 22px 26px rgba(0,0,0,.42)); transition: opacity .3s ease; }
-    .tq-page-products .pm-colors-img[class*="pm-finish-"] { height: calc(var(--fch) / var(--cf)); margin-top: calc(var(--fch) * (var(--frefn) - var(--cot))); }
-    .tq-page-products .pm-colors-img.pm-finish-black { --cf: 0.9663; --cot: 0.0155; }
-    .tq-page-products .pm-colors-img.pm-finish-lgdg { --cf: 0.9503; --cot: 0.0377; }
-    .tq-page-products .pm-colors-img.pm-finish-dgbk { --cf: 0.9455; --cot: 0.0396; }
-    .tq-page-products .pm-colors-panel { min-width: 0; }
-    .tq-page-products .pm-colors-label { margin: 0 0 8px; color: rgba(255,255,255,.58); font-size: 11px; font-weight: 800; letter-spacing: .22em; text-transform: uppercase; }
-    .tq-page-products .pm-colors-list { display: grid; }
-    .tq-page-products .pm-color-btn { display: grid; grid-template-columns: 40px 1fr 22px; align-items: center; column-gap: 18px; width: 100%; padding: 22px 4px; border: 0; background: none; color: rgba(255,255,255,.80); text-align: left; cursor: pointer; transition: color .18s ease; }
-    .tq-page-products .pm-color-btn + .pm-color-btn { border-top: 1px solid rgba(255,255,255,.10); }
-    .tq-page-products .pm-color-btn:hover { color: rgba(255,255,255,.92); }
-    .tq-page-products .pm-color-btn.is-active { color: var(--white); }
-    .tq-page-products .pm-color-btn:focus-visible { outline: 2px solid var(--brand-aqua); outline-offset: 4px; border-radius: 6px; }
-    .tq-page-products .pm-swatch { width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.20); transition: box-shadow .2s ease, border-color .2s ease; }
-    .tq-page-products .pm-color-btn.is-active .pm-swatch { border-color: transparent; box-shadow: 0 0 0 2px var(--brand-aqua); }
-    .tq-page-products .pm-color-text { display: grid; gap: 3px; min-width: 0; }
-    .tq-page-products .pm-color-name { display: block; font-size: 16px; font-weight: 700; letter-spacing: -.01em; color: inherit; }
-    .tq-page-products .pm-color-note { display: block; color: rgba(255,255,255,.50); font-size: 13px; line-height: 1.5; transition: color .18s ease; }
-    .tq-page-products .pm-color-btn.is-active .pm-color-note { color: rgba(255,255,255,.62); }
-    .tq-page-products .pm-color-check { justify-self: end; width: 22px; height: 22px; color: var(--brand-aqua); opacity: 0; transform: scale(.8); transition: opacity .2s ease, transform .2s ease; }
-    .tq-page-products .pm-color-btn.is-active .pm-color-check { opacity: 1; transform: scale(1); }
-    .tq-page-products .pm-color-check svg { display: block; width: 22px; height: 22px; }
     /* ---------- M05 gallery — centered stage, horizontal thumbs, lightbox (V5.1) ---------- */
     .tq-page-products .pm-gallery { background: var(--surface); }
     .tq-page-products .pm-gallery-stage { display: flex; justify-content: center; }
@@ -748,10 +721,9 @@
       .tq-page-products .pm-benefits-grid .pm-benefit:nth-child(2n) { padding-right: 0; }
       .tq-page-products .pm-benefits-grid .pm-benefit:nth-child(-n+2) { padding-bottom: 42px; }
       .tq-page-products .pm-benefits-grid .pm-benefit:nth-child(n+3) { padding-top: 42px; border-top: 1px solid var(--line); }
-      .tq-page-products .pm-colors-grid, .tq-page-products .pm-gallery-grid, .tq-page-products .pm-split, .tq-page-products .pm-split-panel { grid-template-columns: 1fr; gap: 40px; }
+      .tq-page-products .pm-gallery-grid, .tq-page-products .pm-split, .tq-page-products .pm-split-panel { grid-template-columns: 1fr; gap: 40px; }
       .tq-page-products .pm-overview .pm-split { grid-template-columns: 1fr; }
       .tq-page-products .pm-split-panel { grid-template-areas: "pcopy" "pfig" "plist"; row-gap: 40px; }
-      .tq-page-products .pm-colors-list { max-width: 560px; margin-inline: auto; width: 100%; }
       .tq-page-products .pm-specs-grid { grid-template-columns: 1fr; }
       .tq-page-products .pm-specs-visual { max-width: 440px; margin-inline: auto; width: 100%; }
       .tq-page-products .pm-outdoor-tips { grid-template-columns: 1fr; gap: 28px; }
@@ -770,7 +742,6 @@
       .tq-page-products .pm-care-grid { grid-template-columns: 1fr; }
       .tq-page-products .pm-thumbs { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; padding-bottom: 10px; scrollbar-width: thin; }
       .tq-page-products .pm-thumb { width: 96px; }
-      .tq-page-products .pm-colors-stage { --fch: 430px; }
       .tq-page-products .pm-gallery-img { height: clamp(280px, 42vh, 400px); }
       .tq-page-products .pm-panel-list li { grid-template-columns: 1fr; gap: 10px; }
       .tq-page-products .pm-cta-inner { width: min(calc(100% - 40px), 900px); padding: 68px 0; }
@@ -778,7 +749,7 @@
       .tq-page-products .pm-specs-btn { width: 100%; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .tq-page-products .pm-benefit, .tq-page-products .pm-thumb, .tq-page-products .pm-colors-img, .tq-page-products .pm-gallery-img { transition: none; }
+      .tq-page-products .pm-benefit, .tq-page-products .pm-thumb, .tq-page-products .pm-gallery-img { transition: none; }
     }
 
 /* MODULE 11 — GLOBAL FOOTER V11.0 — namespace: .x9-footer */

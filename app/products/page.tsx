@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import "../../styles/products.css";
 import { BuyX9Section } from "../../components/products/BuyX9Section";
 import { CareMaintenance } from "../../components/products/care-maintenance";
-import { ColorOptions } from "../../components/products/color-options";
 import { ControlPanel } from "../../components/products/control-panel";
 import { FinalCta } from "../../components/products/final-cta";
 import { OutdoorEnvironments } from "../../components/products/outdoor-environments";
@@ -34,7 +33,6 @@ export default function ProductsPage() {
         <span className="pxh-modules-anchor" id="x9-product-modules" />
         <ProductBenefits />
         <ProductOverview />
-        <ColorOptions />
         <BuyX9Section />
         <ProductGallery />
         <ControlPanel />

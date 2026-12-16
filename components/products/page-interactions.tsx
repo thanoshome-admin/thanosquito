@@ -140,39 +140,6 @@ export function PageInteractions() {
       }
     });
 
-    const colorImage = document.getElementById(
-      "pm-colors-img",
-    ) as HTMLImageElement | null;
-    const colorButtons = Array.from(
-      document.querySelectorAll<HTMLButtonElement>(".pm-color-btn"),
-    );
-    let colorTimer: number | undefined;
-    colorButtons.forEach((button) => {
-      button.setAttribute(
-        "aria-pressed",
-        String(button.classList.contains("is-active")),
-      );
-      on(button, "click", () => {
-        colorButtons.forEach((item) => {
-          const active = item === button;
-          item.classList.toggle("is-active", active);
-          item.setAttribute("aria-pressed", String(active));
-        });
-        if (!colorImage) return;
-        colorImage.style.opacity = "0";
-        if (colorTimer !== undefined) {
-          window.clearTimeout(colorTimer);
-          timers.delete(colorTimer);
-        }
-        colorTimer = later(() => {
-          if (button.dataset.src) colorImage.src = button.dataset.src;
-          colorImage.className = `pm-colors-img pm-finish-${button.dataset.key ?? "black"}`;
-          colorImage.alt = `THANOSQUITO X9 — ${button.dataset.name ?? "All Black"}`;
-          colorImage.style.opacity = "1";
-        }, 300);
-      });
-    });
-
     const galleryImage = document.getElementById(
       "pm-gallery-img",
     ) as HTMLImageElement | null;
