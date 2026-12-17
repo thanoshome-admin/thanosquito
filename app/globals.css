@@ -1007,6 +1007,13 @@ body {
   align-items: center;
 }
 
+.tq-page-products .pm-cta-2c-actions .pm-cta-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
 .tq-page-products .pm-cta-2c-btn-secondary {
   display: inline-flex;
   align-items: center;
