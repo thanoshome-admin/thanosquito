@@ -870,22 +870,23 @@ body {
   position: relative;
   min-height: 276px;
   min-width: 0;
-  border-radius: 16px;
-  background: rgba(7, 31, 35, 0.75);
-  border: 1px solid rgba(255, 255, 255, 0.08);
   padding: 14px 16px 12px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .tq-page-products .pm-cta-2c-glow {
   position: absolute;
-  inset: 14% 12%;
-  border-radius: 999px;
-  background: radial-gradient(circle, rgba(52, 241, 199, 0.22) 0%, transparent 70%);
+  inset: 0;
+  background: radial-gradient(
+    circle closest-side,
+    rgba(52, 241, 199, 0.22) 0%,
+    rgba(52, 241, 199, 0.08) 48%,
+    transparent 100%
+  );
   pointer-events: none;
 }
 
