@@ -3376,59 +3376,102 @@
       .tq-page-technology .tx9-cta-title { font-size: clamp(30px, 8.4vw, 36px); }
     }
 
-    /* HERO V18 — Unified fluid first-screen responsive optimization */
+    /* HERO V19 — Full-viewport editorial Hero + dedicated technical overview band */
+    .tq-page-technology .txh-overview {
+      position: relative;
+      color: var(--white);
+      background:
+        radial-gradient(circle at 82% 0%, rgba(13, 125, 136, .12), transparent 44%),
+        linear-gradient(180deg, #082429 0%, #071F23 100%);
+      border-top: 1px solid rgba(52, 241, 199, .14);
+    }
+    .tq-page-technology .txh-overview-inner {
+      width: min(calc(100% - 48px), 1200px);
+      margin-inline: auto;
+      padding: clamp(48px, 4.4vw, 64px) 0;
+    }
+    .tq-page-technology .txh-overview .txh-band {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(24px, 3.6vw, 52px);
+      margin-top: 0;
+      padding-top: 0;
+      border-top: 0;
+      opacity: 1;
+    }
+    .tq-page-technology .txh-overview .txh-band-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      min-width: 0;
+      opacity: 1;
+    }
+    .tq-page-technology .txh-overview .txh-band-item + .txh-band-item {
+      border-left: 1px solid rgba(255, 255, 255, .12);
+      padding-left: clamp(20px, 3vw, 44px);
+    }
+    .tq-page-technology .txh-overview .txh-anno-num {
+      margin-top: 2px;
+      font-size: 11px;
+      color: var(--brand-aqua);
+      opacity: 1;
+    }
+    .tq-page-technology .txh-overview .txh-anno-title {
+      white-space: normal;
+      font-size: 15.5px;
+      color: var(--white);
+      opacity: 1;
+    }
+    .tq-page-technology .txh-overview .txh-anno-text {
+      margin-top: 6px;
+      font-size: 14px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, .76);
+      opacity: 1;
+    }
+
     @media (min-width: 1024px) {
       .tq-page-technology .txh-section {
         min-height: calc(100vh - var(--tq-header-h, 77px));
         min-height: calc(100dvh - var(--tq-header-h, 77px));
         display: flex;
         flex-direction: column;
+        justify-content: center;
       }
       .tq-page-technology .txh-inner {
         width: min(calc(100% - 48px), 1200px);
         flex: 1 0 auto;
         display: flex;
         flex-direction: column;
-        justify-content: space-between;
-        padding: clamp(24px, 4.2svh, 68px) 0 clamp(22px, 3.6svh, 48px);
-        gap: clamp(20px, 3.6svh, 56px);
+        justify-content: center;
+        padding: clamp(36px, 5.5svh, 88px) 0;
       }
       .tq-page-technology .txh-grid {
-        margin-block: auto;
-        grid-template-columns: minmax(0, 56fr) minmax(0, 44fr);
+        grid-template-columns: minmax(0, 52fr) minmax(0, 48fr);
         gap: clamp(28px, 4vw, 64px);
+        align-items: center;
       }
       .tq-page-technology .txh-eyebrow {
-        margin: 0 0 clamp(12px, 1.8svh, 20px);
+        margin: 0 0 clamp(16px, 2.2svh, 24px);
       }
       .tq-page-technology .txh-section .txh-title {
-        max-width: clamp(460px, 46vw, 640px);
-        font-size: clamp(34px, min(3.7vw, 5.8svh), 58px);
-        line-height: 1.08;
-        margin: 0 0 clamp(14px, 2svh, 22px);
+        max-width: 9.2em;
+        font-size: clamp(46px, min(4.2vw, 7.6svh), 78px);
+        line-height: 1.03;
+        letter-spacing: -.04em;
+        margin: 0 0 clamp(18px, 2.4svh, 28px);
+        text-wrap: balance;
       }
       .tq-page-technology .txh-desc {
-        max-width: 48ch;
-        font-size: clamp(15px, min(1.25vw, 2.05svh), 16.5px);
-        line-height: 1.68;
+        max-width: 46ch;
+        font-size: clamp(15.5px, min(1.22vw, 2.05svh), 17.5px);
+        line-height: 1.72;
       }
       .tq-page-technology .txh-section .txh-product {
-        right: clamp(-80px, -4vw, -32px);
-        top: 44%;
+        right: clamp(-110px, -5.5vw, -36px);
+        top: 50%;
         transform: translateY(-50%);
-        width: min(82%, 1260px);
-      }
-      .tq-page-technology .txh-band {
-        margin-top: 0;
-        padding-top: clamp(18px, 2.8svh, 34px);
-        gap: clamp(20px, 3.2vw, 48px);
-      }
-      .tq-page-technology .txh-band-item .txh-anno-title {
-        font-size: clamp(13.5px, min(1.15vw, 1.85svh), 15.5px);
-      }
-      .tq-page-technology .txh-band-item .txh-anno-text {
-        font-size: clamp(12.5px, min(1.05vw, 1.65svh), 13.5px);
-        line-height: 1.5;
+        width: min(90%, 1240px);
       }
     }
 
@@ -3437,14 +3480,54 @@
         min-height: 0;
       }
       .tq-page-technology .txh-inner {
-        padding: 48px 0 52px;
+        width: min(calc(100% - 40px), 1200px);
+        padding: 48px 0 44px;
         justify-content: flex-start;
       }
       .tq-page-technology .txh-grid {
+        grid-template-columns: 1fr;
         gap: 32px;
       }
-      .tq-page-technology .txh-band {
-        margin-top: 36px;
-        padding-top: 22px;
+      .tq-page-technology .txh-section .txh-title {
+        max-width: 100%;
+        font-size: clamp(32px, 6.2vw, 52px);
+        line-height: 1.06;
+      }
+      .tq-page-technology .txh-overview-inner {
+        width: min(calc(100% - 40px), 1200px);
+        padding: 40px 0;
+      }
+      .tq-page-technology .txh-overview .txh-band {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+      .tq-page-technology .txh-overview .txh-band-item {
+        padding: 18px 0;
+        border-top: 1px solid rgba(52, 241, 199, .14);
+      }
+      .tq-page-technology .txh-overview .txh-band-item + .txh-band-item {
+        border-left: 0;
+        padding-left: 0;
+      }
+      .tq-page-technology .txh-overview .txh-band-item:first-child {
+        border-top: 0;
+        padding-top: 0;
+      }
+      .tq-page-technology .txh-overview .txh-band-item:last-child {
+        padding-bottom: 0;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .tq-page-technology .txh-inner {
+        width: min(calc(100% - 32px), 1200px);
+        padding: 40px 0 36px;
+      }
+      .tq-page-technology .txh-section .txh-title {
+        font-size: clamp(28px, 8.2vw, 38px);
+      }
+      .tq-page-technology .txh-overview-inner {
+        width: min(calc(100% - 32px), 1200px);
+        padding: 36px 0;
       }
     }
