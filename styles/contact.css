@@ -634,7 +634,15 @@
 
     .tq-page-contact #contact-form { scroll-margin-top: 88px; }
     /* ============ CONTACT PAGE RESPONSIVE ============ */
+    @media (min-width: 1024px) {
+      .tq-page-contact .ct-hero {
+        min-height: calc(100vh - var(--tq-header-h, 77px));
+        min-height: calc(100dvh - var(--tq-header-h, 77px));
+      }
+    }
     @media (max-width: 1023px) {
+      .tq-page-contact .ct-hero { min-height: 0; }
+      .tq-page-contact .ct-hero-inner { padding: 80px 24px 72px; }
       .tq-page-contact .ct-form-grid { grid-template-columns: 1fr; gap: 48px; }
       .tq-page-contact .ct-form-section, .tq-page-contact .ct-touch-section { padding: 80px 0; }
     }

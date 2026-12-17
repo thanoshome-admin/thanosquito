@@ -1372,6 +1372,7 @@
       border-radius: 999px;
       color: rgba(255,255,255,.78);
       background: rgba(6,26,30,.55);
+      -webkit-backdrop-filter: blur(10px);
       backdrop-filter: blur(10px);
       font-size: 11px;
       font-weight: 720;
@@ -2936,8 +2937,8 @@
     grid-template-columns: minmax(0, 1.18fr) minmax(260px, 0.82fr);
     justify-content: stretch;
     gap: clamp(32px, 4.2vw, 68px);
-    min-height: min(calc(100vh - 77px), 1040px);
-    min-height: min(calc(100svh - 77px), 1040px);
+    min-height: calc(100vh - var(--tq-header-h, 77px));
+    min-height: calc(100dvh - var(--tq-header-h, 77px));
     padding: clamp(20px, 3.2svh, 52px) 0 clamp(24px, 3.6svh, 56px);
   }
   .tq-page-home .hero .hero-copy {
@@ -2967,5 +2968,11 @@
   .tq-page-home .hero .hero-product-image {
     height: clamp(440px, min(70vh, calc(100vh - 148px)), 820px);
     height: clamp(440px, min(70svh, calc(100svh - 148px)), 820px);
+  }
+}
+
+@media (max-width: 1023px) {
+  .tq-page-home .hero .hero-inner {
+    min-height: 0;
   }
 }

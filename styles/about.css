@@ -341,9 +341,9 @@
       overflow: hidden;
       color: var(--white);
       background: #071F23;
-      /* Header(76px) + Hero = 首屏可视高度；dvh 优先，vh 回退 */
-      min-height: calc(100vh - 76px);
-      min-height: calc(100dvh - 76px);
+      /* Header(77px) + Hero = 首屏可视高度；dvh 优先，vh 回退 */
+      min-height: calc(100vh - var(--tq-header-h, 77px));
+      min-height: calc(100dvh - var(--tq-header-h, 77px));
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -357,7 +357,7 @@
       gap: clamp(36px, 3.5vw, 52px);
       width: min(calc(100% - 48px), 1320px);
       margin-inline: auto;
-      padding: 0;
+      padding: clamp(28px, 4svh, 56px) 0;
     }
     .tq-page-about .au-hero-copy { max-width: 640px; }
     .tq-page-about .au-eyebrow {
@@ -694,6 +694,14 @@ body.menu-open .tq-page-about .mobile-drawer {
       .tq-page-about .au-section-inner { padding: 88px 0; }
       .tq-page-about .au-partner-inner { padding: 92px 0 110px; }
     }
+    @media (min-width: 1024px) and (max-width: 1359px) {
+      .tq-page-about .au-hero-figure { transform: scale(1.04); }
+    }
+    @media (max-width: 1023px) {
+      .tq-page-about .au-hero { min-height: 0; }
+      .tq-page-about .au-hero-inner { grid-template-columns: 1fr; gap: 36px; padding: 52px 0 60px; }
+      .tq-page-about .au-hero-figure { max-width: 560px; width: 100%; margin-inline: auto; transform: none; }
+    }
     /* V7.0-M01：移动端(≤767px)缩短主曲线与 OUR PHILOSOPHY 文字间距 28px（40px→12px），仅限 Module 03 */
     @media (max-width: 767px) {
       .tq-page-about .au-philo-grid { gap: 12px; }
@@ -704,7 +712,6 @@ body.menu-open .tq-page-about .mobile-drawer {
       .tq-page-about .au-partner-inner { width: min(calc(100% - 40px), 880px); }
       .tq-page-about .header-inner { min-height: 68px; }
       .tq-page-about .brand-logo { width: 156px; }
-      .tq-page-about .au-hero { min-height: calc(100vh - 68px); min-height: calc(100dvh - 68px); }
       .tq-page-about .au-principles { grid-template-columns: 1fr; gap: 22px; }
     }
     @media (max-width: 640px) {
@@ -718,7 +725,21 @@ body.menu-open .tq-page-about .mobile-drawer {
       .tq-page-about .au-section-inner { padding: 72px 0; }
       .tq-page-about .au-partner-inner { padding: 78px 0 92px; }
       .tq-page-about .au-partner-cta { width: 100%; justify-content: center; }
-.tq-page-about .x9-footer-inner { padding: 44px 22px 0; }
+    }
+    @media (max-width: 1023px) {
+      .tq-page-about .x9-footer-inner { padding: 52px 28px 0; }
+      .tq-page-about .x9-footer-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-areas: "brand brand brand" "expl company connect";
+        gap: 36px 32px;
+      }
+      .tq-page-about .x9-footer-brand { grid-area: brand; }
+      .tq-page-about .x9-footer-col-explore { grid-area: expl; }
+      .tq-page-about .x9-footer-col-company { grid-area: company; }
+      .tq-page-about .x9-footer-connect { grid-area: connect; }
+    }
+    @media (max-width: 767px) {
+      .tq-page-about .x9-footer-inner { padding: 44px 22px 0; }
       .tq-page-about .x9-footer-grid {
         grid-template-columns: 1fr 1fr;
         grid-template-areas: "brand brand" "expl company" "connect connect";
@@ -731,13 +752,4 @@ body.menu-open .tq-page-about .mobile-drawer {
         margin-top: 40px;
         padding: 18px 0 22px;
       }
-    }
-    @media (max-width: 1023px) and (min-width: 641px) {
-.tq-page-about .x9-footer-inner { padding: 52px 28px 0; }
-      .tq-page-about .x9-footer-grid {
-        grid-template-columns: 1fr 1fr 1fr;
-        grid-template-areas: "brand brand brand" "expl company connect";
-        gap: 36px 32px;
-      }
-      .tq-page-about .x9-footer-brand { grid-area: brand; }
     }

@@ -373,15 +373,15 @@
       /* C01: 视口驱动高度 —— Header 实测 77px（.header-inner 76px + 下边框 1px），首屏仅 Header+Hero；
          固定 660px 作为旧浏览器回退；内容超出时随文档流自然撑开（min-height 不裁切） */
       min-height: 660px;
-      min-height: calc(100vh - 77px);
-      min-height: calc(100svh - 77px);
+      min-height: calc(100vh - var(--tq-header-h, 77px));
+      min-height: calc(100dvh - var(--tq-header-h, 77px));
       display: flex;
       align-items: center;
     }
     .tq-page-distributors .dist-hero-inner {
       width: min(calc(100% - 48px), 1200px);
       margin-inline: auto;
-      padding: 72px 0;
+      padding: clamp(32px, 5svh, 72px) 0;
       display: grid;
       grid-template-columns: minmax(0, 52fr) minmax(0, 48fr);
       gap: 48px;
@@ -438,17 +438,17 @@
       .tq-page-distributors .dist-copy, .tq-page-distributors .dist-media img { animation: none; }
     }
 
-    /* ---------- 1024–1199：略降高度与间距 ---------- */
+    /* ---------- 1024–1199：略降间距，保持桌面首屏统一高度 ---------- */
     @media (max-width: 1199px) {
-      .tq-page-distributors .dist-hero { min-height: 600px; }
+      .tq-page-distributors .dist-hero { min-height: calc(100vh - var(--tq-header-h, 77px)); min-height: calc(100dvh - var(--tq-header-h, 77px)); }
       .tq-page-distributors .dist-hero-inner { gap: 40px; grid-template-columns: minmax(0,50fr) minmax(0,50fr); }
       .tq-page-distributors .dist-media { aspect-ratio: 1.5; }
       .tq-page-distributors .dist-title { font-size: clamp(36px, 4.2vw, 48px); }
     }
 
-    /* ---------- 768–1023：继续双列，收紧间距 ---------- */
+    /* ---------- 768–1023：平板竖屏自然延展，收紧间距 ---------- */
     @media (max-width: 1023px) {
-      .tq-page-distributors .dist-hero { min-height: 560px; }
+      .tq-page-distributors .dist-hero { min-height: 0; }
       .tq-page-distributors .dist-hero-inner { gap: 32px; padding: 56px 0; }
       .tq-page-distributors .dist-title { font-size: clamp(32px, 4.6vw, 42px); }
       .tq-page-distributors .dist-desc { font-size: 15.5px; max-width: 100%; }
