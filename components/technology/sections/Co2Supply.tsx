@@ -25,7 +25,7 @@ export default function Co2Supply() {
             <p>Integrated ambient-air CO₂ capture.</p>
             <figure className="tx9-compare-fig">
               <div className="tx9-compare-stage">
-                <img alt="THANOSQUITO X9 tower unit" height={1496} src="/assets/images/x9-tower-unit.png" width={673} />
+                <img alt="THANOSQUITO X9 tower unit" height={1024} src="/assets/images/x9-tower-unit-dark-gray.png" width={460} />
               </div>
             </figure>
             <div aria-label="Simplified diagram: CO2 from ambient air is captured on site and released near the capture zone. No external gas cylinder is required." className="tx9-airflow" role="img">
