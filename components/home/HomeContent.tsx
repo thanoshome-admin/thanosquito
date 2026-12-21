@@ -252,31 +252,26 @@ export default function HomeContent() {
 <section aria-labelledby="x9-eng-title" className="x9-engineering" id="x9-engineering">
 <div className="container x9-eng-inner">
 <header className="x9-eng-head reveal">
-<p className="x9-eng-eyebrow">ENGINEERED AROUND HOST-SEEKING BEHAVIOR</p>
-<h2 className="x9-eng-title" id="x9-eng-title">From Understanding to Engineering.</h2>
-<p className="x9-eng-lead">THANOSQUITO X9 translates insights from mosquito host-seeking behavior into an integrated attraction and capture system.</p>
+<p className="x9-eng-eyebrow">DIRECT AIR CAPTURE TECHNOLOGY</p>
+<h2 className="x9-eng-title" id="x9-eng-title">A Different Way to Supply CO₂.</h2>
+<p className="x9-eng-lead">Our Direct Air Capture technology captures CO₂ from ambient air, concentrates it, and releases it to attract mosquitoes.</p>
+<p className="x9-eng-emphasis">No fuel to buy. No tanks to refill.</p>
 </header>
-<div className="x9-eng-block reveal">
-<div className="x9-eng-block-head">
-<h3 className="x9-eng-sub">A Different Way to Supply CO₂.</h3>
-<p className="x9-eng-desc">Instead of relying on an external gas cylinder, X9 captures CO₂ from ambient air and releases it as an attraction cue near the capture zone.</p>
-</div>
-<div className="x9-eng-steps">
+<div className="x9-eng-steps reveal">
 <div className="x9-eng-step">
 <span className="x9-eng-step-num">01</span>
-<h4>CAPTURE</h4>
+<h3>CAPTURE</h3>
 <p>Collects CO₂ from ambient air.</p>
 </div>
 <div className="x9-eng-step">
 <span className="x9-eng-step-num">02</span>
-<h4>REGENERATE</h4>
+<h3>REGENERATE</h3>
 <p>Uses controlled heating to release captured CO₂.</p>
 </div>
 <div className="x9-eng-step">
 <span className="x9-eng-step-num">03</span>
-<h4>RELEASE</h4>
+<h3>RELEASE</h3>
 <p>Delivers CO₂ as an attraction cue near the capture zone.</p>
-</div>
 </div>
 </div>
 </div>

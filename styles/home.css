@@ -1818,10 +1818,16 @@
         radial-gradient(1100px 560px at 92% 8%, rgba(52,241,199,.06), transparent 55%),
         linear-gradient(180deg, #08262B 0%, #071F23 60%);
     }
-    .tq-page-home .x9-eng-inner { padding: 104px 0 84px; }
-    .tq-page-home .x9-eng-head { margin-bottom: 52px; }
+    .tq-page-home .x9-eng-inner {
+      padding: clamp(72px, 6.2vw, 92px) 0;
+    }
+    .tq-page-home .x9-eng-head {
+      max-width: 980px;
+      margin: 0 auto clamp(56px, 5vw, 68px);
+      text-align: center;
+    }
     .tq-page-home .x9-eng-eyebrow {
-      margin: 0 0 16px;
+      margin: 0 0 22px;
       color: var(--brand-aqua);
       font-size: 12px;
       font-weight: 820;
@@ -1829,80 +1835,78 @@
       text-transform: uppercase;
     }
     .tq-page-home .x9-eng-title {
-      margin: 0 0 18px;
-      max-width: 640px;
-      font-size: clamp(36px, 4.2vw, 52px);
-      line-height: 1.05;
-      letter-spacing: -.045em;
+      margin: 0 auto 26px;
+      max-width: none;
+      color: var(--white);
+      font-size: clamp(34px, 4vw, 54px);
+      line-height: 1.08;
+      letter-spacing: -.04em;
       font-weight: 720;
       text-wrap: balance;
     }
     .tq-page-home .x9-eng-lead {
-      margin: 0;
-      max-width: 620px;
-      color: rgba(255,255,255,.68);
-      font-size: 16.5px;
-      line-height: 1.74;
-    }
-    .tq-page-home .x9-eng-block { margin-bottom: 64px; }
-    .tq-page-home .x9-eng-block:last-of-type { margin-bottom: 0; }
-    .tq-page-home .x9-eng-block-head { margin-bottom: 30px; }
-    .tq-page-home .x9-eng-block:first-of-type .x9-eng-block-head { margin-bottom: 14px; }
-    .tq-page-home .x9-eng-sub {
-      margin: 0 0 12px;
-      color: var(--white);
-      font-size: clamp(22px, 2.2vw, 27px);
-      line-height: 1.2;
-      letter-spacing: -.025em;
-      font-weight: 700;
-    }
-    .tq-page-home .x9-eng-desc {
-      margin: 0;
-      max-width: 640px;
-      color: rgba(255,255,255,.66);
-      font-size: 15.5px;
+      margin: 0 auto 28px;
+      max-width: 780px;
+      color: rgba(214, 232, 228, .76);
+      font-size: clamp(16px, 1.3vw, 18px);
       line-height: 1.72;
+      text-wrap: pretty;
+    }
+    .tq-page-home .x9-eng-emphasis {
+      margin: 0 auto;
+      color: var(--brand-aqua);
+      font-size: clamp(17px, 1.45vw, 20px);
+      font-weight: 680;
+      letter-spacing: -.015em;
+      line-height: 1.4;
     }
     .tq-page-home .x9-eng-steps {
-      --step-gap: clamp(28px, 4vw, 48px);
+      --step-gap: clamp(32px, 4.2vw, 56px);
       position: relative;
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: var(--step-gap);
-      padding-top: 12px;
+      max-width: 1120px;
+      margin-inline: auto;
     }
-    .tq-page-home .x9-eng-step { position: relative; text-align: left; padding: 0 2px 0 0; }
+    .tq-page-home .x9-eng-step {
+      position: relative;
+      text-align: left;
+      padding: 0;
+      min-width: 0;
+    }
     .tq-page-home .x9-eng-step:not(:last-child)::after {
       content: "";
       position: absolute;
-      top: 12px;
-      bottom: 12px;
+      top: 8px;
+      bottom: 8px;
       right: calc(var(--step-gap) / -2);
       width: 1px;
-      background: rgba(255,255,255,.08);
+      background: rgba(255, 255, 255, .10);
     }
     .tq-page-home .x9-eng-step-num {
       display: block;
       margin: 0 0 20px;
-      color: rgba(115,200,190,.55);
+      color: rgba(115, 200, 190, .55);
       font-size: clamp(44px, 4.4vw, 56px);
       font-weight: 350;
       line-height: 1;
       letter-spacing: 0;
       font-family: var(--font-sans);
     }
-    .tq-page-home .x9-eng-step h4 {
+    .tq-page-home .x9-eng-step h3 {
       margin: 0 0 12px;
       color: var(--white);
       font-size: 19px;
       font-weight: 650;
       letter-spacing: .1em;
+      text-transform: uppercase;
     }
     .tq-page-home .x9-eng-step p {
       margin: 0;
       max-width: 30ch;
-      color: rgba(235,245,243,.6);
-      font-size: 13.5px;
+      color: rgba(214, 232, 228, .66);
+      font-size: 14.5px;
       line-height: 1.68;
     }
     @media (prefers-reduced-motion: reduce) {
@@ -1912,24 +1916,32 @@
       .tq-page-home .x9-sci-cue, .tq-page-home .x9-sci-icon { transition: none; }
     }
     @media (max-width: 1100px) {
-      .tq-page-home .x9-sci-inner, .tq-page-home .x9-eng-inner { padding: 88px 0; }
-      .tq-page-home .x9-eng-inner { padding-bottom: 72px; }
-      .tq-page-home .x9-eng-block { margin-bottom: 56px; }
+      .tq-page-home .x9-sci-inner { padding: 88px 0; }
+      .tq-page-home .x9-eng-inner { padding: 80px 0; }
     }
     @media (max-width: 900px) {
       .tq-page-home .x9-sci-body { grid-template-columns: 1fr; gap: 36px; }
       .tq-page-home .x9-sci-visual { max-width: 340px; margin-inline: auto; }
-      .tq-page-home .x9-sci-head, .tq-page-home .x9-eng-head { margin-bottom: 40px; }
+      .tq-page-home .x9-sci-head { margin-bottom: 40px; }
+      .tq-page-home .x9-eng-head { margin-bottom: 52px; }
+    }
+    @media (max-width: 767px) {
+      .tq-page-home .x9-eng-inner { padding: 64px 0; }
+      .tq-page-home .x9-eng-head { margin-bottom: 44px; }
+      .tq-page-home .x9-eng-eyebrow { margin-bottom: 16px; }
+      .tq-page-home .x9-eng-title { margin-bottom: 18px; font-size: clamp(30px, 8vw, 38px); }
+      .tq-page-home .x9-eng-lead { margin-bottom: 20px; }
+      .tq-page-home .x9-eng-steps { grid-template-columns: 1fr; gap: 24px; }
+      .tq-page-home .x9-eng-step::after { display: none; }
+      .tq-page-home .x9-eng-step:not(:last-child) { padding-bottom: 24px; border-bottom: 1px solid rgba(255, 255, 255, .10); }
+      .tq-page-home .x9-eng-step-num { margin-bottom: 12px; font-size: 40px; }
+      .tq-page-home .x9-eng-step p { max-width: none; }
     }
     @media (max-width: 640px) {
-      .tq-page-home .x9-sci-inner, .tq-page-home .x9-eng-inner { padding: 72px 0; }
-      .tq-page-home .x9-eng-inner { padding-bottom: 58px; }
-      .tq-page-home .x9-sci-title, .tq-page-home .x9-eng-title { font-size: clamp(30px, 8.4vw, 38px); }
+      .tq-page-home .x9-sci-inner { padding: 72px 0; }
+      .tq-page-home .x9-sci-title { font-size: clamp(30px, 8.4vw, 38px); }
       .tq-page-home .x9-sci-cue { grid-template-columns: 38px 40px 1fr; gap: 12px; padding: 16px 10px; }
       .tq-page-home .x9-sci-icon { width: 40px; height: 40px; }
-      .tq-page-home .x9-eng-steps { grid-template-columns: 1fr; gap: 36px; padding-top: 4px; }
-      .tq-page-home .x9-eng-step::after { display: none; }
-      .tq-page-home .x9-eng-step { padding: 0; }
     }
   
     /* CORE PRODUCT FEATURES V5.1 — namespace: .x9-feature */
