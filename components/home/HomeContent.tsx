@@ -37,6 +37,57 @@ export default function HomeContent() {
 </figure>
 </div>
 </section>
+{/* BIOMIMETIC ATTRACTION & CAPTURE V1.0 */}
+<section aria-labelledby="x9-bio-title" className="x9-bio" id="biomimetic">
+<div className="container x9-bio-inner">
+<div className="x9-bio-part x9-bio-attraction">
+<header className="x9-bio-head reveal">
+<p className="x9-bio-eyebrow" data-bio-attraction-eyebrow="">BIOMIMETIC ATTRACTION</p>
+<h2 className="x9-bio-title" id="x9-bio-title"><span className="x9-bio-line" data-bio-title-line1="">Mosquitoes follow signals.</span>{" "}<span className="x9-bio-line" data-bio-title-line2="">We recreate them.</span></h2>
+<p className="x9-bio-desc" data-bio-attraction-desc="">X9 mimics the sensory cues of a human host to attract female mosquitoes seeking a blood meal.</p>
+</header>
+<ul aria-label="Sensory cues" className="x9-bio-cues reveal">
+<li className="x9-bio-cue">
+<span aria-hidden="true" className="x9-bio-cue-icon"><svg fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.6" viewBox="0 0 24 24"><path d="M3 8.5h10.5a2.5 2.5 0 1 0-2.5-2.5"></path><path d="M3 12h14.5a2.5 2.5 0 1 1-2.5 2.5"></path><path d="M3 15.5h7.5a2 2 0 1 1-2 2"></path></svg></span>
+<span className="x9-bio-cue-label" data-bio-cue="0">CO₂ (Breath)</span>
+</li>
+<li className="x9-bio-cue">
+<span aria-hidden="true" className="x9-bio-cue-icon"><svg fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.6" viewBox="0 0 24 24"><path d="M7.5 19c-1.2-2.2 1.2-4.2 0-6.5S6.3 8.2 7.5 5"></path><path d="M12 19c-1.2-2.2 1.2-4.2 0-6.5S10.8 8.2 12 5"></path><path d="M16.5 19c-1.2-2.2 1.2-4.2 0-6.5s-1.2-4.3 0-7.5"></path></svg></span>
+<span className="x9-bio-cue-label" data-bio-cue="1">Human Scent</span>
+</li>
+<li className="x9-bio-cue">
+<span aria-hidden="true" className="x9-bio-cue-icon"><svg fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.6" viewBox="0 0 24 24"><path d="M14 14.76V5a2 2 0 0 0-4 0v9.76a4 4 0 1 0 4 0z"></path><path d="M12 11v5"></path></svg></span>
+<span className="x9-bio-cue-label" data-bio-cue="2">Body Heat</span>
+</li>
+<li className="x9-bio-cue">
+<span aria-hidden="true" className="x9-bio-cue-icon"><svg fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.6" viewBox="0 0 24 24"><path d="M12 3.2c-3.6 4.7-6 7.8-6 11a6 6 0 0 0 12 0c0-3.2-2.4-6.3-6-11z"></path><path d="M9.6 15a2.6 2.6 0 0 0 2.4 2.3"></path></svg></span>
+<span className="x9-bio-cue-label" data-bio-cue="3">Humidity</span>
+</li>
+<li className="x9-bio-cue">
+<span aria-hidden="true" className="x9-bio-cue-icon"><svg fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.6" viewBox="0 0 24 24"><path d="M2.5 12s3.6-6.2 9.5-6.2 9.5 6.2 9.5 6.2-3.6 6.2-9.5 6.2S2.5 12 2.5 12z"></path><circle cx="12" cy="12" r="2.8"></circle></svg></span>
+<span className="x9-bio-cue-label" data-bio-cue="4">Visual Cues</span>
+</li>
+</ul>
+<figure className="x9-bio-attraction-figure reveal">
+<img alt="THANOSQUITO X9 emitting biomimetic sensory signals that attract mosquitoes" decoding="async" height={640} loading="lazy" src="/images/x9-biomimetic-attraction.jpg" width={1024}/>
+</figure>
+</div>
+<div aria-hidden="true" className="x9-bio-divider"></div>
+<div className="x9-bio-part x9-bio-capture">
+<div className="x9-bio-capture-grid">
+<figure className="x9-bio-capture-figure reveal">
+<img alt="THANOSQUITO X9 negative-pressure airflow intake drawing mosquitoes into the capture chamber" decoding="async" height={1024} loading="lazy" src="/images/x9-airflow-capture.jpg" width={768}/>
+</figure>
+<div className="x9-bio-capture-copy reveal">
+<p className="x9-bio-eyebrow" data-bio-capture-eyebrow="">AIRFLOW CAPTURE</p>
+<h3 className="x9-bio-capture-title" data-bio-capture-title="">Captured by Airflow.</h3>
+<p className="x9-bio-capture-desc" data-bio-capture-desc="">Our negative-pressure capture system draws mosquitoes into the collection chamber, where sustained airflow gradually dehydrates them.</p>
+<p className="x9-bio-emphasis" data-bio-capture-emphasis="">No spraying. No zapping.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
 {/* PRODUCT DIFFERENTIATION V3.0 */}
 <section aria-labelledby="x9-diff-title" className="x9-differentiation" id="differentiation">
 <div className="container x9-diff-inner">

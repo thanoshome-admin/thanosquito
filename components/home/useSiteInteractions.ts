@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import { HOME_HERO_TRANSLATIONS } from "./hero-translations";
 import { HOME_PRODUCT_INTRO_TRANSLATIONS } from "./product-intro-translations";
+import { HOME_BIOMIMETIC_TRANSLATIONS } from "./biomimetic-translations";
 
 type Cleanup = () => void;
 
@@ -163,6 +164,37 @@ export default function useSiteInteractions() {
       if (introKicker) introKicker.textContent = introCopy.kicker;
       if (introDescriptions[0]) introDescriptions[0].textContent = introCopy.desc1;
       if (introDescriptions[1]) introDescriptions[1].textContent = introCopy.desc2;
+
+      const bioCopy =
+        HOME_BIOMIMETIC_TRANSLATIONS[code] ?? HOME_BIOMIMETIC_TRANSLATIONS.en;
+      const bioAttractionEyebrow = document.querySelector<HTMLElement>(
+        "[data-bio-attraction-eyebrow]"
+      );
+      const bioTitleLine1 = document.querySelector<HTMLElement>("[data-bio-title-line1]");
+      const bioTitleLine2 = document.querySelector<HTMLElement>("[data-bio-title-line2]");
+      const bioAttractionDesc = document.querySelector<HTMLElement>(
+        "[data-bio-attraction-desc]"
+      );
+      if (bioAttractionEyebrow) bioAttractionEyebrow.textContent = bioCopy.attractionEyebrow;
+      if (bioTitleLine1) bioTitleLine1.textContent = bioCopy.attractionTitleLine1;
+      if (bioTitleLine2) bioTitleLine2.textContent = bioCopy.attractionTitleLine2;
+      if (bioAttractionDesc) bioAttractionDesc.textContent = bioCopy.attractionDesc;
+      bioCopy.cues.forEach((cueLabel, index) => {
+        const cueEl = document.querySelector<HTMLElement>(`[data-bio-cue="${index}"]`);
+        if (cueEl) cueEl.textContent = cueLabel;
+      });
+      const bioCaptureEyebrow = document.querySelector<HTMLElement>(
+        "[data-bio-capture-eyebrow]"
+      );
+      const bioCaptureTitle = document.querySelector<HTMLElement>("[data-bio-capture-title]");
+      const bioCaptureDesc = document.querySelector<HTMLElement>("[data-bio-capture-desc]");
+      const bioCaptureEmphasis = document.querySelector<HTMLElement>(
+        "[data-bio-capture-emphasis]"
+      );
+      if (bioCaptureEyebrow) bioCaptureEyebrow.textContent = bioCopy.captureEyebrow;
+      if (bioCaptureTitle) bioCaptureTitle.textContent = bioCopy.captureTitle;
+      if (bioCaptureDesc) bioCaptureDesc.textContent = bioCopy.captureDesc;
+      if (bioCaptureEmphasis) bioCaptureEmphasis.textContent = bioCopy.captureEmphasis;
     };
 
     listen(languageToggle, "click", (event) => {
