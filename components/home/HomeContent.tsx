@@ -387,29 +387,29 @@ export default function HomeContent() {
 <header className="x9-v7-head reveal">
 <p className="x9-v7-eyebrow">PRODUCT EXPLORER</p>
 <h2 className="x9-v7-title" id="x9-v7-title">Explore X9 Up Close.</h2>
-<p className="x9-v7-sub">Discover the controls, integrated systems, and design details that define THANOSQUITO X9.</p>
+<p className="x9-v7-sub">Select a feature to see how X9 works in everyday use.</p>
 </header>
 <div className="x9-v7-stage">
 <nav aria-label="X9 product features" className="x9-v7-nav">
 <button aria-pressed="true" className="x9-v7-nav-item is-active" data-feature="1" type="button">
 <span className="x9-v7-nav-num">01</span>
 <span className="x9-v7-nav-text">
-<span className="x9-v7-nav-name">Intuitive Control</span>
-<span className="x9-v7-nav-desc">Designed for Effortless Operation.</span>
+<span className="x9-v7-nav-name">Setup &amp; Controls</span>
+<span className="x9-v7-nav-desc">Three simple steps to get started.</span>
 </span>
 </button>
 <button aria-pressed="false" className="x9-v7-nav-item" data-feature="2" type="button">
 <span className="x9-v7-nav-num">02</span>
 <span className="x9-v7-nav-text">
-<span className="x9-v7-nav-name">Integrated CO₂ Supply System</span>
-<span className="x9-v7-nav-desc">A Three-Stage CO₂ Supply Process.</span>
+<span className="x9-v7-nav-name">Automatic Operation</span>
+<span className="x9-v7-nav-desc">Set it up and let it run.</span>
 </span>
 </button>
 <button aria-pressed="false" className="x9-v7-nav-item" data-feature="3" type="button">
 <span className="x9-v7-nav-num">03</span>
 <span className="x9-v7-nav-text">
-<span className="x9-v7-nav-name">Illuminated Capture Chamber</span>
-<span className="x9-v7-nav-desc">Designed Around the Capture Zone.</span>
+<span className="x9-v7-nav-name">Capture &amp; Maintenance</span>
+<span className="x9-v7-nav-desc">Designed for easy routine care.</span>
 </span>
 </button>
 </nav>
@@ -435,16 +435,16 @@ export default function HomeContent() {
 </div>
 </div>
 <aside className="x9-v7-detail">
-<p aria-live="polite" className="x9-v7-detail-num">01 — Intuitive Control</p>
+<p aria-live="polite" className="x9-v7-detail-num">01 — Setup &amp; Controls</p>
 <div className="x9-v7-detail-media">
 <img alt="Close-up of the THANOSQUITO X9 integrated display and four-button control panel on the top face" className="is-active" data-shot="1" decoding="async" height="1004" loading="lazy" src="/images/x9-control-panel.jpg" width="1000"/>
 <img alt="THANOSQUITO X9 integrated CO2 supply system three-stage schematic" data-shot="2" decoding="async" height="900" loading="lazy" src="/images/x9-co2-supply-system.jpg" width="1600"/>
 <img alt="Close-up of the illuminated purple capture chamber of THANOSQUITO X9" data-shot="3" decoding="async" height="1032" loading="lazy" src="/images/x9-capture-chamber.png" width="1200"/>
 </div>
-<p className="x9-v7-detail-cap" data-cap="2" hidden>CO₂ Supply System — Three-Stage Schematic</p>
-<h3 className="x9-v7-detail-title">Intuitive Control</h3>
-<p className="x9-v7-detail-desc">Explore the integrated display and four-button control interface, designed to make everyday operation clear and accessible.</p>
-<p className="x9-v7-detail-process" hidden>Capture. Regenerate. Release.</p>
+<p className="x9-v7-detail-cap" data-cap="2" hidden>CO₂ CAPTURE &amp; RELEASE</p>
+<h3 className="x9-v7-detail-title">Easy to Set Up. Easy to Use.</h3>
+<p className="x9-v7-detail-desc">Insert the lure, plug in X9, and select LOOP mode. Use the built-in display to check the current mode, cycle progress, and module replacement reminders.</p>
+<p className="x9-v7-detail-process" hidden>Approx. 2 kWh per day.</p>
 </aside>
 </div>
 </div>

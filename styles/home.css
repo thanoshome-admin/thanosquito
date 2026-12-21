@@ -2444,6 +2444,7 @@
     /* 右侧细节卡 */
     .tq-page-home .x9-v7-detail {
       align-self: start;
+      min-height: 540px;
       background: #15343A;
       border: 1px solid rgba(182,200,204,.12);
       border-radius: 16px;
@@ -2526,9 +2527,11 @@
     .tq-page-home .x9-v7-detail-process {
       margin: 12px 0 0;
       color: #5CE5CE;
-      font-size: 13px;
-      font-style: italic;
-      letter-spacing: .02em;
+      font-size: 14px;
+      font-weight: 600;
+      font-style: normal;
+      letter-spacing: .01em;
+      line-height: 1.5;
     }
     .tq-page-home .x9-v7-detail-process[hidden] { display: none; }
     .tq-page-home .x9-v7-detail-sub {
@@ -2561,7 +2564,7 @@
       .tq-page-home .x9-v7-nav-desc { display: none; }
       .tq-page-home .x9-v7-nav-name { font-size: 11.5px; line-height: 1.35; margin: 0; }
       .tq-page-home .x9-v7-nav-num { font-size: 11px; }
-      .tq-page-home .x9-v7-detail { max-width: 560px; margin-inline: auto; width: 100%; }
+      .tq-page-home .x9-v7-detail { max-width: 560px; min-height: 520px; margin-inline: auto; width: 100%; }
       .tq-page-home .x9-v7-inner { padding: 90px 0; }
       .tq-page-home .x9-v7-head { margin-bottom: 44px; }
     }

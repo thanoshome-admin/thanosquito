@@ -4,6 +4,7 @@ import { useEffect } from "react";
 import { HOME_HERO_TRANSLATIONS } from "./hero-translations";
 import { HOME_PRODUCT_INTRO_TRANSLATIONS } from "./product-intro-translations";
 import { HOME_BIOMIMETIC_TRANSLATIONS } from "./biomimetic-translations";
+import { HOME_EXPLORER_TRANSLATIONS } from "./explorer-translations";
 
 type Cleanup = () => void;
 
@@ -112,6 +113,10 @@ export default function useSiteInteractions() {
     const mobileLanguageCurrent =
       mobileLanguage?.querySelector<HTMLElement>(".mobile-lang-current");
 
+    let currentLang = "en";
+    let currentFeatureId: "1" | "2" | "3" = "1";
+    let syncExplorerFeature: (id: "1" | "2" | "3") => void = () => {};
+
     const closeLanguage = () => {
       selector?.classList.remove("is-open");
       languageToggle?.setAttribute("aria-expanded", "false");
@@ -195,6 +200,30 @@ export default function useSiteInteractions() {
       if (bioCaptureTitle) bioCaptureTitle.textContent = bioCopy.captureTitle;
       if (bioCaptureDesc) bioCaptureDesc.textContent = bioCopy.captureDesc;
       if (bioCaptureEmphasis) bioCaptureEmphasis.textContent = bioCopy.captureEmphasis;
+
+      currentLang = code;
+      const explorerCopy =
+        HOME_EXPLORER_TRANSLATIONS[code] ?? HOME_EXPLORER_TRANSLATIONS.en;
+      const explorerRoot = document.querySelector<HTMLElement>(".x9-v7");
+      if (explorerRoot) {
+        const expEyebrow = explorerRoot.querySelector<HTMLElement>(".x9-v7-eyebrow");
+        const expTitle = explorerRoot.querySelector<HTMLElement>("#x9-v7-title");
+        const expSub = explorerRoot.querySelector<HTMLElement>(".x9-v7-sub");
+        if (expEyebrow) expEyebrow.textContent = explorerCopy.eyebrow;
+        if (expTitle) expTitle.textContent = explorerCopy.title;
+        if (expSub) expSub.textContent = explorerCopy.sub;
+        (["1", "2", "3"] as const).forEach((fid) => {
+          const btn = explorerRoot.querySelector<HTMLElement>(
+            `.x9-v7-nav-item[data-feature="${fid}"]`
+          );
+          if (!btn) return;
+          const nameEl = btn.querySelector<HTMLElement>(".x9-v7-nav-name");
+          const descEl = btn.querySelector<HTMLElement>(".x9-v7-nav-desc");
+          if (nameEl) nameEl.textContent = explorerCopy.features[fid].navName;
+          if (descEl) descEl.textContent = explorerCopy.features[fid].navDesc;
+        });
+        syncExplorerFeature(currentFeatureId);
+      }
     };
 
     listen(languageToggle, "click", (event) => {
@@ -250,31 +279,6 @@ export default function useSiteInteractions() {
 
     const explorer = document.querySelector<HTMLElement>(".x9-v7");
     if (explorer) {
-      const features: Record<
-        string,
-        { title: string; description: string; shot: string; process?: string }
-      > = {
-        "1": {
-          title: "Intuitive Control",
-          description:
-            "Explore the integrated display and four-button control interface, designed to make everyday operation clear and accessible.",
-          shot: "1"
-        },
-        "2": {
-          title: "Integrated CO₂ Supply System",
-          description:
-            "THANOSQUITO X9 integrates a three-stage CO₂ supply process into its system architecture, supporting mosquito attraction without relying on an external gas cylinder.",
-          shot: "2",
-          process: "Capture. Regenerate. Release."
-        },
-        "3": {
-          title: "Illuminated Capture Chamber",
-          description:
-            "Explore the illuminated capture zone, where X9's mosquito-attraction and capture design come together.",
-          shot: "3"
-        }
-      };
-
       const navItems = explorer.querySelectorAll<HTMLButtonElement>(".x9-v7-nav-item");
       const hotspots = explorer.querySelectorAll<HTMLButtonElement>(".x9-v7-hotspot");
       const shots = explorer.querySelectorAll<HTMLImageElement>(".x9-v7-detail-media img");
@@ -285,8 +289,11 @@ export default function useSiteInteractions() {
       const descriptionElement = explorer.querySelector<HTMLElement>(".x9-v7-detail-desc");
 
       const setFeature = (id: string | null) => {
-        if (!id || !features[id]) return;
-        const feature = features[id];
+        if (id !== "1" && id !== "2" && id !== "3") return;
+        currentFeatureId = id;
+        const explorerCopy =
+          HOME_EXPLORER_TRANSLATIONS[currentLang] ?? HOME_EXPLORER_TRANSLATIONS.en;
+        const feature = explorerCopy.features[id];
 
         [...navItems, ...hotspots].forEach((button) => {
           const active = button.dataset.feature === id;
@@ -299,18 +306,23 @@ export default function useSiteInteractions() {
         });
 
         const number = id === "1" ? "01" : id === "2" ? "02" : "03";
-        if (numberElement) numberElement.textContent = `${number} — ${feature.title}`;
-        if (titleElement) titleElement.textContent = feature.title;
+        if (numberElement) numberElement.textContent = `${number} — ${feature.navName}`;
+        if (titleElement) titleElement.textContent = feature.detailTitle;
         if (descriptionElement) {
-          descriptionElement.hidden = !feature.description;
-          descriptionElement.textContent = feature.description;
+          descriptionElement.hidden = !feature.detailDesc;
+          descriptionElement.textContent = feature.detailDesc;
         }
-        if (caption) caption.hidden = id !== "2";
+        if (caption) {
+          caption.hidden = !feature.caption;
+          if (feature.caption) caption.textContent = feature.caption;
+        }
         if (processElement) {
-          processElement.hidden = !feature.process;
-          processElement.textContent = feature.process ?? "";
+          processElement.hidden = !feature.energy;
+          processElement.textContent = feature.energy ?? "";
         }
       };
+
+      syncExplorerFeature = setFeature;
 
       [...navItems, ...hotspots].forEach((button) => {
         listen(button, "click", () => setFeature(button.dataset.feature ?? null));
