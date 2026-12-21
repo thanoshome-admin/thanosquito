@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { HOME_HERO_TRANSLATIONS } from "./hero-translations";
+import { HOME_PRODUCT_INTRO_TRANSLATIONS } from "./product-intro-translations";
 
 type Cleanup = () => void;
 
@@ -148,6 +149,20 @@ export default function useSiteInteractions() {
       if (heroDescription) heroDescription.textContent = heroCopy.description;
       if (heroPrimary) heroPrimary.textContent = heroCopy.primaryCta;
       if (heroSecondary) heroSecondary.textContent = heroCopy.secondaryCta;
+
+      const introCopy =
+        HOME_PRODUCT_INTRO_TRANSLATIONS[code] ?? HOME_PRODUCT_INTRO_TRANSLATIONS.en;
+      const introEyebrow = document.querySelector<HTMLElement>(".product-intro .eyebrow");
+      const introTitle = document.querySelector<HTMLElement>(".product-intro-title");
+      const introKicker = document.querySelector<HTMLElement>(".product-intro-kicker");
+      const introDescriptions = document.querySelectorAll<HTMLElement>(
+        ".product-intro-description"
+      );
+      if (introEyebrow) introEyebrow.textContent = introCopy.eyebrow;
+      if (introTitle) introTitle.textContent = introCopy.title;
+      if (introKicker) introKicker.textContent = introCopy.kicker;
+      if (introDescriptions[0]) introDescriptions[0].textContent = introCopy.desc1;
+      if (introDescriptions[1]) introDescriptions[1].textContent = introCopy.desc2;
     };
 
     listen(languageToggle, "click", (event) => {

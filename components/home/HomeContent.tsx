@@ -26,15 +26,14 @@ export default function HomeContent() {
 <div className="product-intro-copy reveal">
 <p className="eyebrow">INTRODUCING THANOSQUITO X9</p>
 <h2 className="product-intro-title" id="product-intro-title">Meet the Artificial Host.</h2>
-<p className="product-intro-kicker">A New Approach to Mosquito Control.</p>
-<p className="product-intro-description">THANOSQUITO X9 takes a different approach to mosquito control — one inspired by how mosquitoes sense and locate their hosts.</p>
-<p className="product-intro-description">By translating insights from mosquito behavior into purposeful engineering, X9 brings a new perspective to outdoor mosquito control.</p>
+<p className="product-intro-kicker">Designed Around the Mosquito.</p>
+<p className="product-intro-description">THANOSQUITO X9 is an integrated outdoor mosquito capture system inspired by the way mosquitoes perceive and locate their hosts.</p>
+<p className="product-intro-description">By bringing together host-inspired attraction and purposeful engineering, X9 offers a different approach to mosquito control for outdoor living spaces.</p>
 </div>
 <figure className="product-intro-figure reveal">
 <div className="product-intro-frame">
 <img alt="THANOSQUITO X9 artificial host unit in a dark outdoor environment" decoding="async" height="1350" loading="lazy" src="/images/x9-product-introduction.jpg" width="2400"/>
 </div>
-<figcaption className="product-intro-caption">THANOSQUITO X9 · THE ARTIFICIAL HOST</figcaption>
 </figure>
 </div>
 </section>
