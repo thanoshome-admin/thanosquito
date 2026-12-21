@@ -408,8 +408,8 @@ export default function HomeContent() {
 <button aria-pressed="false" className="x9-v7-nav-item" data-feature="3" type="button">
 <span className="x9-v7-nav-num">03</span>
 <span className="x9-v7-nav-text">
-<span className="x9-v7-nav-name">Capture &amp; Maintenance</span>
-<span className="x9-v7-nav-desc">Designed for easy routine care.</span>
+<span className="x9-v7-nav-name">Easy Maintenance</span>
+<span className="x9-v7-nav-desc">Washable container. Replaceable consumables.</span>
 </span>
 </button>
 </nav>
@@ -420,8 +420,8 @@ export default function HomeContent() {
 <svg aria-hidden="true" className="x9-v7-leaders" preserveAspectRatio="none" viewBox="0 0 841 1870">
 <line stroke="rgba(92,229,206,.55)" strokeLinecap="round" strokeWidth="2" vectorEffect="non-scaling-stroke" x1="639" x2="437" y1="84" y2="45"></line>
 <circle cx="437" cy="45" fill="rgba(92,229,206,.65)" r="4"></circle>
-<line stroke="rgba(92,229,206,.55)" strokeLinecap="round" strokeWidth="2" vectorEffect="non-scaling-stroke" x1="101" x2="164" y1="617" y2="683"></line>
-<circle cx="164" cy="683" fill="rgba(92,229,206,.65)" r="4"></circle>
+<line stroke="rgba(92,229,206,.55)" strokeLinecap="round" strokeWidth="2" vectorEffect="non-scaling-stroke" x1="93" x2="225" y1="243" y2="265"></line>
+<circle cx="225" cy="265" fill="rgba(92,229,206,.65)" r="4"></circle>
 </svg>
 <button aria-label="Show feature 1" aria-pressed="true" className="x9-v7-hotspot is-active" data-feature="1" style={{ "--x": "76%", "--y": "4.5%" } as CSSProperties} type="button">
 <span className="x9-v7-hotspot-dot">01</span>
@@ -429,7 +429,7 @@ export default function HomeContent() {
 <button aria-label="Show feature 2" aria-pressed="false" className="x9-v7-hotspot" data-feature="2" style={{ "--x": "80%", "--y": "89%" } as CSSProperties} type="button">
 <span className="x9-v7-hotspot-dot">02</span>
 </button>
-<button aria-label="Show feature 3" aria-pressed="false" className="x9-v7-hotspot" data-feature="3" style={{ "--x": "12%", "--y": "33%" } as CSSProperties} type="button">
+<button aria-label="Show feature 3" aria-pressed="false" className="x9-v7-hotspot" data-feature="3" style={{ "--x": "11%", "--y": "13%" } as CSSProperties} type="button">
 <span className="x9-v7-hotspot-dot">03</span>
 </button>
 </div>
