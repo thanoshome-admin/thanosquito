@@ -2224,6 +2224,9 @@
       transition: opacity 320ms ease;
       pointer-events: none;
     }
+    .tq-page-home .x9-app-visual img[data-app-group="residential"] {
+      object-position: center center;
+    }
     .tq-page-home .x9-app-visual img.is-active { opacity: 1; }
     .tq-page-home .x9-app-scenes {
       display: grid;
@@ -2330,6 +2333,7 @@
       .tq-page-home .x9-app-intro { min-height: 146px; }
       .tq-page-home .x9-app-visual { aspect-ratio: 16 / 9; border-radius: 12px; }
       .tq-page-home .x9-app-visual img { object-position: center center; }
+      .tq-page-home .x9-app-visual img[data-app-group="residential"] { object-position: 66% center; }
       .tq-page-home .x9-app-foot {
         flex-direction: column;
         align-items: flex-start;

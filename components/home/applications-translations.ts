@@ -24,6 +24,10 @@ export interface HomeApplicationsCopy {
   modes: Record<AppMode, AppModeCopy>;
 }
 
+const RES_BACKYARDS = "/images/x9-res-backyards-gardens.jpg";
+const RES_PATIOS = "/images/x9-res-patios-decks.jpg";
+const RES_POOLSIDE = "/images/x9-res-poolside-areas.jpg";
+const RES_DINING = "/images/x9-res-outdoor-dining.jpg";
 const RES_GARDEN = "/images/x9-residential-garden.jpg";
 const RES_POOL = "/images/x9-poolside.jpg";
 const COM_PLAZA = "/images/x9-commercial-plaza.jpg";
@@ -45,26 +49,26 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           {
             num: "01",
             label: "Backyards & Gardens",
-            image: RES_GARDEN,
+            image: RES_BACKYARDS,
             alt: "THANOSQUITO X9 installed beside a modern residential garden and landscaped lawn"
           },
           {
             num: "02",
             label: "Patios & Decks",
-            image: PUB_GREEN,
-            alt: "THANOSQUITO X9 on an expansive lawn in an outdoor living space"
+            image: RES_PATIOS,
+            alt: "THANOSQUITO X9 on a sunlit stone patio beside outdoor lounge seating"
           },
           {
             num: "03",
             label: "Poolside Areas",
-            image: RES_POOL,
+            image: RES_POOLSIDE,
             alt: "THANOSQUITO X9 beside a modern residential pool and outdoor relaxation area"
           },
           {
             num: "04",
             label: "Outdoor Dining",
-            image: COM_PLAZA,
-            alt: "THANOSQUITO X9 complementing a modern outdoor dining and seating environment"
+            image: RES_DINING,
+            alt: "THANOSQUITO X9 complementing a residential outdoor dining area at sunset"
           }
         ],
         footTitle: "Approx. 8,000 sq. ft. (750 m²)",
@@ -123,10 +127,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "X9 fügt sich ganz natürlich in die Orte ein, an denen Sie Ihre Zeit im Freien verbringen."
         ],
         scenes: [
-          { num: "01", label: "Gärten & Höfe", image: RES_GARDEN, alt: "THANOSQUITO X9 im modernen Garten" },
-          { num: "02", label: "Terrassen & Decks", image: PUB_GREEN, alt: "THANOSQUITO X9 auf großzügiger Rasenfläche" },
-          { num: "03", label: "Poolbereiche", image: RES_POOL, alt: "THANOSQUITO X9 am modernen Poolbereich" },
-          { num: "04", label: "Essen im Freien", image: COM_PLAZA, alt: "THANOSQUITO X9 im modernen Außenbereich" }
+          { num: "01", label: "Gärten & Höfe", image: RES_BACKYARDS, alt: "THANOSQUITO X9 im modernen Garten" },
+          { num: "02", label: "Terrassen & Decks", image: RES_PATIOS, alt: "THANOSQUITO X9 auf sonniger Terrasse" },
+          { num: "03", label: "Poolbereiche", image: RES_POOLSIDE, alt: "THANOSQUITO X9 am modernen Poolbereich" },
+          { num: "04", label: "Essen im Freien", image: RES_DINING, alt: "THANOSQUITO X9 im Essbereich im Freien" }
         ],
         footTitle: "Ca. 750 m² (8.000 sq. ft.)",
         footSub: "Nennwirkungsbereich",
@@ -164,10 +168,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "X9 s’intègre naturellement aux lieux où vous passez du temps en plein air."
         ],
         scenes: [
-          { num: "01", label: "Jardins & cours", image: RES_GARDEN, alt: "THANOSQUITO X9 dans un jardin résidentiel moderne" },
-          { num: "02", label: "Terrasses & patios", image: PUB_GREEN, alt: "THANOSQUITO X9 sur une grande pelouse" },
-          { num: "03", label: "Bords de piscine", image: RES_POOL, alt: "THANOSQUITO X9 au bord d’une piscine moderne" },
-          { num: "04", label: "Repas en plein air", image: COM_PLAZA, alt: "THANOSQUITO X9 dans un espace extérieur moderne" }
+          { num: "01", label: "Jardins & cours", image: RES_BACKYARDS, alt: "THANOSQUITO X9 dans un jardin résidentiel moderne" },
+          { num: "02", label: "Terrasses & patios", image: RES_PATIOS, alt: "THANOSQUITO X9 sur une terrasse ensoleillée" },
+          { num: "03", label: "Bords de piscine", image: RES_POOLSIDE, alt: "THANOSQUITO X9 au bord d’une piscine moderne" },
+          { num: "04", label: "Repas en plein air", image: RES_DINING, alt: "THANOSQUITO X9 dans un coin repas extérieur" }
         ],
         footTitle: "Env. 750 m² (8 000 sq. ft.)",
         footSub: "Zone de couverture nominale",
@@ -205,10 +209,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "X9 está diseñado para integrarse de forma natural en los lugares donde disfrutas del exterior."
         ],
         scenes: [
-          { num: "01", label: "Jardines y patios", image: RES_GARDEN, alt: "THANOSQUITO X9 en un jardín residencial" },
-          { num: "02", label: "Terrazas y cubiertas", image: PUB_GREEN, alt: "THANOSQUITO X9 en un jardín amplio" },
-          { num: "03", label: "Zonas de piscina", image: RES_POOL, alt: "THANOSQUITO X9 junto a una piscina" },
-          { num: "04", label: "Comedores exteriores", image: COM_PLAZA, alt: "THANOSQUITO X9 en una zona de comedor exterior" }
+          { num: "01", label: "Jardines y patios", image: RES_BACKYARDS, alt: "THANOSQUITO X9 en un jardín residencial" },
+          { num: "02", label: "Terrazas y cubiertas", image: RES_PATIOS, alt: "THANOSQUITO X9 en una terraza exterior" },
+          { num: "03", label: "Zonas de piscina", image: RES_POOLSIDE, alt: "THANOSQUITO X9 junto a una piscina" },
+          { num: "04", label: "Comedores exteriores", image: RES_DINING, alt: "THANOSQUITO X9 en una zona de comedor exterior" }
         ],
         footTitle: "Aprox. 750 m² (8.000 sq. ft.)",
         footSub: "Área de cobertura nominal",
@@ -246,10 +250,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "X9 past van nature op de plekken waar u graag buiten bent."
         ],
         scenes: [
-          { num: "01", label: "Tuinen & achtertuinen", image: RES_GARDEN, alt: "THANOSQUITO X9 in een moderne tuin" },
-          { num: "02", label: "Terrassen & vlonders", image: PUB_GREEN, alt: "THANOSQUITO X9 op een ruim gazon" },
-          { num: "03", label: "Zwembadzones", image: RES_POOL, alt: "THANOSQUITO X9 bij het zwembad" },
-          { num: "04", label: "Buiten dineren", image: COM_PLAZA, alt: "THANOSQUITO X9 bij een buitenruimte" }
+          { num: "01", label: "Tuinen & achtertuinen", image: RES_BACKYARDS, alt: "THANOSQUITO X9 in een moderne tuin" },
+          { num: "02", label: "Terrassen & vlonders", image: RES_PATIOS, alt: "THANOSQUITO X9 op een modern terras" },
+          { num: "03", label: "Zwembadzones", image: RES_POOLSIDE, alt: "THANOSQUITO X9 bij het zwembad" },
+          { num: "04", label: "Buiten dineren", image: RES_DINING, alt: "THANOSQUITO X9 bij een eethoek buiten" }
         ],
         footTitle: "Ca. 750 m² (8.000 sq. ft.)",
         footSub: "Nominaal dekkingsgebied",
@@ -287,10 +291,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "X9 zaprojektowano tak, by naturalnie wpisywał się w miejsca, w których spędzasz czas na zewnątrz."
         ],
         scenes: [
-          { num: "01", label: "Ogrody i podwórka", image: RES_GARDEN, alt: "THANOSQUITO X9 w nowoczesnym ogrodzie" },
-          { num: "02", label: "Tarasy i patio", image: PUB_GREEN, alt: "THANOSQUITO X9 na rozległym trawniku" },
-          { num: "03", label: "Strefy basenowe", image: RES_POOL, alt: "THANOSQUITO X9 przy basenie" },
-          { num: "04", label: "Jadalnie na zewnątrz", image: COM_PLAZA, alt: "THANOSQUITO X9 w strefie relaksu" }
+          { num: "01", label: "Ogrody i podwórka", image: RES_BACKYARDS, alt: "THANOSQUITO X9 w nowoczesnym ogrodzie" },
+          { num: "02", label: "Tarasy i patio", image: RES_PATIOS, alt: "THANOSQUITO X9 na nowoczesnym tarasie" },
+          { num: "03", label: "Strefy basenowe", image: RES_POOLSIDE, alt: "THANOSQUITO X9 przy basenie" },
+          { num: "04", label: "Jadalnie na zewnątrz", image: RES_DINING, alt: "THANOSQUITO X9 w strefie jadalnej na zewnątrz" }
         ],
         footTitle: "Ok. 750 m² (8 000 sq. ft.)",
         footSub: "Znamionowy obszar działania",
@@ -328,10 +332,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "X9 är utformad för att smälta in naturligt där du tillbringar tid utomhus."
         ],
         scenes: [
-          { num: "01", label: "Trädgårdar", image: RES_GARDEN, alt: "THANOSQUITO X9 i modern trädgård" },
-          { num: "02", label: "Uteplatser & däck", image: PUB_GREEN, alt: "THANOSQUITO X9 på stor gräsmatta" },
-          { num: "03", label: "Poolområden", image: RES_POOL, alt: "THANOSQUITO X9 vid poolen" },
-          { num: "04", label: "Utomhusservering", image: COM_PLAZA, alt: "THANOSQUITO X9 i modern utemiljö" }
+          { num: "01", label: "Trädgårdar", image: RES_BACKYARDS, alt: "THANOSQUITO X9 i modern trädgård" },
+          { num: "02", label: "Uteplatser & däck", image: RES_PATIOS, alt: "THANOSQUITO X9 på solig uteplats" },
+          { num: "03", label: "Poolområden", image: RES_POOLSIDE, alt: "THANOSQUITO X9 vid poolen" },
+          { num: "04", label: "Utomhusservering", image: RES_DINING, alt: "THANOSQUITO X9 vid matplats utomhus" }
         ],
         footTitle: "Ca 750 m² (8 000 sq. ft.)",
         footSub: "Beräknad täckningsyta",
@@ -369,10 +373,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "X9 er utformet for å passe naturlig inn der du tilbringer tid utendørs."
         ],
         scenes: [
-          { num: "01", label: "Hager og bakgårder", image: RES_GARDEN, alt: "THANOSQUITO X9 i moderne hage" },
-          { num: "02", label: "Terrasser og dekker", image: PUB_GREEN, alt: "THANOSQUITO X9 på stor plen" },
-          { num: "03", label: "Bassengområder", image: RES_POOL, alt: "THANOSQUITO X9 ved bassenget" },
-          { num: "04", label: "Utendørs servering", image: COM_PLAZA, alt: "THANOSQUITO X9 i moderne utemiljø" }
+          { num: "01", label: "Hager og bakgårder", image: RES_BACKYARDS, alt: "THANOSQUITO X9 i moderne hage" },
+          { num: "02", label: "Terrasser og dekker", image: RES_PATIOS, alt: "THANOSQUITO X9 på solrik terrasse" },
+          { num: "03", label: "Bassengområder", image: RES_POOLSIDE, alt: "THANOSQUITO X9 ved bassenget" },
+          { num: "04", label: "Utendørs servering", image: RES_DINING, alt: "THANOSQUITO X9 ved utendørs spiseplass" }
         ],
         footTitle: "Ca. 750 m² (8 000 sq. ft.)",
         footSub: "Nominelt dekningsområde",
@@ -410,10 +414,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "X9 er designet til at passe naturligt ind i de rum, hvor du tilbringer tid udendørs."
         ],
         scenes: [
-          { num: "01", label: "Haver & baggårde", image: RES_GARDEN, alt: "THANOSQUITO X9 i moderne have" },
-          { num: "02", label: "Terrasser & dæk", image: PUB_GREEN, alt: "THANOSQUITO X9 på stor græsplæne" },
-          { num: "03", label: "Poolområder", image: RES_POOL, alt: "THANOSQUITO X9 ved poolen" },
-          { num: "04", label: "Udendørs spisning", image: COM_PLAZA, alt: "THANOSQUITO X9 i moderne udemiljø" }
+          { num: "01", label: "Haver & baggårde", image: RES_BACKYARDS, alt: "THANOSQUITO X9 i moderne have" },
+          { num: "02", label: "Terrasser & dæk", image: RES_PATIOS, alt: "THANOSQUITO X9 på solrig terrasse" },
+          { num: "03", label: "Poolområder", image: RES_POOLSIDE, alt: "THANOSQUITO X9 ved poolen" },
+          { num: "04", label: "Udendørs spisning", image: RES_DINING, alt: "THANOSQUITO X9 ved udendørs spiseområde" }
         ],
         footTitle: "Ca. 750 m² (8.000 sq. ft.)",
         footSub: "Nominelt dækningsområde",

@@ -349,7 +349,11 @@ export default function HomeContent() {
 </div>
 </div>
 <div className="x9-app-visual">
-<img alt="THANOSQUITO X9 installed beside a modern residential garden and landscaped lawn" className="is-active" data-app-shot="/images/x9-residential-garden.jpg" decoding="async" height="1125" loading="lazy" src="/images/x9-residential-garden.jpg" width="2000"/>
+<img alt="THANOSQUITO X9 installed beside a modern residential garden and landscaped lawn" className="is-active" data-app-group="residential" data-app-shot="/images/x9-res-backyards-gardens.jpg" decoding="async" height="468" loading="lazy" src="/images/x9-res-backyards-gardens.jpg" width="1024"/>
+<img alt="THANOSQUITO X9 on a sunlit stone patio beside outdoor lounge seating" data-app-group="residential" data-app-shot="/images/x9-res-patios-decks.jpg" decoding="async" height="468" loading="lazy" src="/images/x9-res-patios-decks.jpg" width="1024"/>
+<img alt="THANOSQUITO X9 beside a modern residential pool and outdoor relaxation area" data-app-group="residential" data-app-shot="/images/x9-res-poolside-areas.jpg" decoding="async" height="468" loading="lazy" src="/images/x9-res-poolside-areas.jpg" width="1024"/>
+<img alt="THANOSQUITO X9 complementing a residential outdoor dining area at sunset" data-app-group="residential" data-app-shot="/images/x9-res-outdoor-dining.jpg" decoding="async" height="468" loading="lazy" src="/images/x9-res-outdoor-dining.jpg" width="1024"/>
+<img alt="THANOSQUITO X9 installed beside a modern residential garden and landscaped lawn" data-app-shot="/images/x9-residential-garden.jpg" decoding="async" height="1125" loading="lazy" src="/images/x9-residential-garden.jpg" width="2000"/>
 <img alt="THANOSQUITO X9 beside a modern residential pool and outdoor relaxation area" data-app-shot="/images/x9-poolside.jpg" decoding="async" height="1098" loading="lazy" src="/images/x9-poolside.jpg" width="2000"/>
 <img alt="THANOSQUITO X9 in a modern commercial outdoor plaza environment" data-app-shot="/images/x9-commercial-plaza.jpg" decoding="async" height="1097" loading="lazy" src="/images/x9-commercial-plaza.jpg" width="2000"/>
 <img alt="THANOSQUITO X9 on an expansive lawn in a public green space" data-app-shot="/images/x9-public-green-space.jpg" decoding="async" height="1097" loading="lazy" src="/images/x9-public-green-space.jpg" width="2000"/>
