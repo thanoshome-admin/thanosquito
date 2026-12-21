@@ -335,49 +335,50 @@ export default function HomeContent() {
 <header className="x9-app-head reveal">
 <p className="x9-app-eyebrow">VERSATILE OUTDOOR APPLICATIONS</p>
 <h2 className="x9-app-title" id="x9-app-title">Designed for the Spaces That Matter.</h2>
-<p className="x9-app-sub">From private gardens to commercial outdoor environments, THANOSQUITO X9 is designed to complement a variety of outdoor spaces.</p>
+<div aria-label="Application category" className="x9-app-modes" role="tablist">
+<button aria-selected="true" className="x9-app-mode is-active" data-app-mode="residential" role="tab" type="button">Residential</button>
+<button aria-selected="false" className="x9-app-mode" data-app-mode="commercial" role="tab" type="button">Commercial</button>
+</div>
 </header>
-<div className="x9-app-grid">
-<article className="x9-app-card reveal">
-<div className="x9-app-media">
-<img alt="THANOSQUITO X9 installed beside a modern residential garden and landscaped lawn" decoding="async" height="1125" loading="lazy" src="/images/x9-residential-garden.jpg" width="2000"/>
-<div aria-hidden="true" className="x9-app-shade"></div>
-<div className="x9-app-text">
-<h3>Residential Gardens</h3>
-<p>A considered addition to private gardens, landscaped yards and modern residential outdoor spaces.</p>
+<div className="x9-app-showcase reveal" data-active-mode="residential">
+<div className="x9-app-intro">
+<h3 className="x9-app-heading" data-app-heading="">Reclaim Your Outdoors.</h3>
+<div className="x9-app-copy" data-app-copy="">
+<p>Morning coffee on the patio. Afternoons by the pool. Dinner with friends.</p>
+<p>X9 is designed to fit naturally into the places you spend time outdoors.</p>
 </div>
 </div>
-</article>
-<article className="x9-app-card reveal">
-<div className="x9-app-media">
-<img alt="THANOSQUITO X9 beside a modern residential pool and outdoor relaxation area" decoding="async" height="1098" loading="lazy" src="/images/x9-poolside.jpg" width="2000"/>
-<div aria-hidden="true" className="x9-app-shade"></div>
-<div className="x9-app-text">
-<h3>Poolside &amp; Patios</h3>
-<p>Designed to complement poolside settings, patios and outdoor relaxation areas.</p>
+<div className="x9-app-visual">
+<img alt="THANOSQUITO X9 installed beside a modern residential garden and landscaped lawn" className="is-active" data-app-shot="/images/x9-residential-garden.jpg" decoding="async" height="1125" loading="lazy" src="/images/x9-residential-garden.jpg" width="2000"/>
+<img alt="THANOSQUITO X9 beside a modern residential pool and outdoor relaxation area" data-app-shot="/images/x9-poolside.jpg" decoding="async" height="1098" loading="lazy" src="/images/x9-poolside.jpg" width="2000"/>
+<img alt="THANOSQUITO X9 in a modern commercial outdoor plaza environment" data-app-shot="/images/x9-commercial-plaza.jpg" decoding="async" height="1097" loading="lazy" src="/images/x9-commercial-plaza.jpg" width="2000"/>
+<img alt="THANOSQUITO X9 on an expansive lawn in a public green space" data-app-shot="/images/x9-public-green-space.jpg" decoding="async" height="1097" loading="lazy" src="/images/x9-public-green-space.jpg" width="2000"/>
 </div>
+<div aria-label="Outdoor scenes" className="x9-app-scenes" role="tablist">
+<button aria-selected="true" className="x9-app-scene is-active" data-app-scene="0" role="tab" type="button">
+<span className="x9-app-scene-num">01</span>
+<span className="x9-app-scene-label">Backyards &amp; Gardens</span>
+</button>
+<button aria-selected="false" className="x9-app-scene" data-app-scene="1" role="tab" type="button">
+<span className="x9-app-scene-num">02</span>
+<span className="x9-app-scene-label">Patios &amp; Decks</span>
+</button>
+<button aria-selected="false" className="x9-app-scene" data-app-scene="2" role="tab" type="button">
+<span className="x9-app-scene-num">03</span>
+<span className="x9-app-scene-label">Poolside Areas</span>
+</button>
+<button aria-selected="false" className="x9-app-scene" data-app-scene="3" role="tab" type="button">
+<span className="x9-app-scene-num">04</span>
+<span className="x9-app-scene-label">Outdoor Dining</span>
+</button>
 </div>
-</article>
-<article className="x9-app-card reveal">
-<div className="x9-app-media">
-<img alt="THANOSQUITO X9 in a modern commercial outdoor plaza environment" decoding="async" height="1097" loading="lazy" src="/images/x9-commercial-plaza.jpg" width="2000"/>
-<div aria-hidden="true" className="x9-app-shade"></div>
-<div className="x9-app-text">
-<h3>Commercial Outdoor Spaces</h3>
-<p>A refined solution concept for commercial properties, landscaped courtyards and managed outdoor environments.</p>
+<div className="x9-app-foot">
+<div className="x9-app-coverage" data-app-coverage="">
+<p className="x9-app-coverage-val" data-app-coverage-val="">Approx. 8,000 sq. ft. (750 m²)</p>
+<p className="x9-app-coverage-label" data-app-coverage-label="">Rated Coverage Area</p>
 </div>
+<a className="btn btn-primary x9-app-cta" data-app-cta="" href="/products/">Shop X9</a>
 </div>
-</article>
-<article className="x9-app-card reveal">
-<div className="x9-app-media">
-<img alt="THANOSQUITO X9 on an expansive lawn in a public green space" decoding="async" height="1097" loading="lazy" src="/images/x9-public-green-space.jpg" width="2000"/>
-<div aria-hidden="true" className="x9-app-shade"></div>
-<div className="x9-app-text">
-<h3>Parks &amp; Green Spaces</h3>
-<p>Designed with expansive lawns, landscaped grounds and shared outdoor environments in mind.</p>
-</div>
-</div>
-</article>
 </div>
 </div>
 </section>

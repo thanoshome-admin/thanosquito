@@ -5,6 +5,7 @@ import { HOME_HERO_TRANSLATIONS } from "./hero-translations";
 import { HOME_PRODUCT_INTRO_TRANSLATIONS } from "./product-intro-translations";
 import { HOME_BIOMIMETIC_TRANSLATIONS } from "./biomimetic-translations";
 import { HOME_EXPLORER_TRANSLATIONS } from "./explorer-translations";
+import { HOME_APPLICATIONS_TRANSLATIONS, type AppMode } from "./applications-translations";
 
 type Cleanup = () => void;
 
@@ -116,6 +117,9 @@ export default function useSiteInteractions() {
     let currentLang = "en";
     let currentFeatureId: "1" | "2" | "3" = "1";
     let syncExplorerFeature: (id: "1" | "2" | "3") => void = () => {};
+    let currentAppMode: AppMode = "residential";
+    let currentAppSceneIndex = 0;
+    let renderApplications: () => void = () => {};
 
     const closeLanguage = () => {
       selector?.classList.remove("is-open");
@@ -224,6 +228,8 @@ export default function useSiteInteractions() {
         });
         syncExplorerFeature(currentFeatureId);
       }
+
+      renderApplications();
     };
 
     listen(languageToggle, "click", (event) => {
@@ -326,6 +332,107 @@ export default function useSiteInteractions() {
 
       [...navItems, ...hotspots].forEach((button) => {
         listen(button, "click", () => setFeature(button.dataset.feature ?? null));
+      });
+    }
+
+    const appsRoot = document.querySelector<HTMLElement>(".x9-applications");
+    if (appsRoot) {
+      const appEyebrow = appsRoot.querySelector<HTMLElement>(".x9-app-eyebrow");
+      const appTitle = appsRoot.querySelector<HTMLElement>("#x9-app-title");
+      const appShowcase = appsRoot.querySelector<HTMLElement>(".x9-app-showcase");
+      const appHeading = appsRoot.querySelector<HTMLElement>("[data-app-heading]");
+      const appCopy = appsRoot.querySelector<HTMLElement>("[data-app-copy]");
+      const appModeButtons = Array.from(
+        appsRoot.querySelectorAll<HTMLButtonElement>("[data-app-mode]")
+      );
+      const appSceneButtons = Array.from(
+        appsRoot.querySelectorAll<HTMLButtonElement>("[data-app-scene]")
+      );
+      const appShots = Array.from(
+        appsRoot.querySelectorAll<HTMLImageElement>(".x9-app-visual img[data-app-shot]")
+      );
+      const appCoverage = appsRoot.querySelector<HTMLElement>("[data-app-coverage]");
+      const appCoverageVal = appsRoot.querySelector<HTMLElement>("[data-app-coverage-val]");
+      const appCoverageLabel = appsRoot.querySelector<HTMLElement>("[data-app-coverage-label]");
+      const appCta = appsRoot.querySelector<HTMLAnchorElement>("[data-app-cta]");
+
+      renderApplications = () => {
+        const copy =
+          HOME_APPLICATIONS_TRANSLATIONS[currentLang] ?? HOME_APPLICATIONS_TRANSLATIONS.en;
+        const modeData = copy.modes[currentAppMode];
+        const scene = modeData.scenes[currentAppSceneIndex] ?? modeData.scenes[0];
+
+        if (appEyebrow) appEyebrow.textContent = copy.eyebrow;
+        if (appTitle) appTitle.textContent = copy.title;
+        if (appShowcase) appShowcase.dataset.activeMode = currentAppMode;
+
+        appModeButtons.forEach((btn) => {
+          const mode = btn.dataset.appMode as AppMode;
+          const active = mode === currentAppMode;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-selected", String(active));
+          if (copy.modes[mode]) btn.textContent = copy.modes[mode].tabLabel;
+        });
+
+        if (appHeading) appHeading.textContent = modeData.heading;
+        if (appCopy) {
+          const nodes = modeData.paragraphs.map((text) => {
+            const p = document.createElement("p");
+            p.textContent = text;
+            return p;
+          });
+          appCopy.replaceChildren(...nodes);
+        }
+
+        appSceneButtons.forEach((btn, idx) => {
+          const item = modeData.scenes[idx];
+          const active = idx === currentAppSceneIndex;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-selected", String(active));
+          const numEl = btn.querySelector<HTMLElement>(".x9-app-scene-num");
+          const labelEl = btn.querySelector<HTMLElement>(".x9-app-scene-label");
+          if (item && numEl) numEl.textContent = item.num;
+          if (item && labelEl) labelEl.textContent = item.label;
+        });
+
+        appShots.forEach((img) => {
+          const active = img.dataset.appShot === scene.image;
+          img.classList.toggle("is-active", active);
+          if (active) img.alt = scene.alt;
+        });
+
+        const showCoverage = Boolean(modeData.coverageValue && modeData.coverageLabel);
+        if (appCoverage) appCoverage.hidden = !showCoverage;
+        if (showCoverage) {
+          if (appCoverageVal) appCoverageVal.textContent = modeData.coverageValue ?? "";
+          if (appCoverageLabel) appCoverageLabel.textContent = modeData.coverageLabel ?? "";
+        }
+
+        if (appCta) {
+          appCta.textContent = modeData.ctaLabel;
+          appCta.href = modeData.ctaHref;
+        }
+      };
+
+      appModeButtons.forEach((btn) => {
+        listen(btn, "click", () => {
+          const mode = btn.dataset.appMode;
+          if (mode !== "residential" && mode !== "commercial") return;
+          if (mode === currentAppMode) return;
+          currentAppMode = mode;
+          currentAppSceneIndex = 0;
+          renderApplications();
+        });
+      });
+
+      appSceneButtons.forEach((btn) => {
+        listen(btn, "click", () => {
+          const idx = Number(btn.dataset.appScene);
+          if (!Number.isInteger(idx) || idx < 0 || idx > 3) return;
+          if (idx === currentAppSceneIndex) return;
+          currentAppSceneIndex = idx;
+          renderApplications();
+        });
       });
     }
 

@@ -1,0 +1,424 @@
+export type AppMode = "residential" | "commercial";
+
+export interface AppSceneItem {
+  num: string;
+  label: string;
+  image: string;
+  alt: string;
+}
+
+export interface AppModeCopy {
+  tabLabel: string;
+  heading: string;
+  paragraphs: string[];
+  scenes: [AppSceneItem, AppSceneItem, AppSceneItem, AppSceneItem];
+  coverageValue?: string;
+  coverageLabel?: string;
+  ctaLabel: string;
+  ctaHref: string;
+}
+
+export interface HomeApplicationsCopy {
+  eyebrow: string;
+  title: string;
+  modes: Record<AppMode, AppModeCopy>;
+}
+
+const RES_GARDEN = "/images/x9-residential-garden.jpg";
+const RES_POOL = "/images/x9-poolside.jpg";
+const COM_PLAZA = "/images/x9-commercial-plaza.jpg";
+const PUB_GREEN = "/images/x9-public-green-space.jpg";
+
+export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy> = {
+  en: {
+    eyebrow: "VERSATILE OUTDOOR APPLICATIONS",
+    title: "Designed for the Spaces That Matter.",
+    modes: {
+      residential: {
+        tabLabel: "Residential",
+        heading: "Reclaim Your Outdoors.",
+        paragraphs: [
+          "Morning coffee on the patio. Afternoons by the pool. Dinner with friends.",
+          "X9 is designed to fit naturally into the places you spend time outdoors."
+        ],
+        scenes: [
+          {
+            num: "01",
+            label: "Backyards & Gardens",
+            image: RES_GARDEN,
+            alt: "THANOSQUITO X9 installed beside a modern residential garden and landscaped lawn"
+          },
+          {
+            num: "02",
+            label: "Patios & Decks",
+            image: PUB_GREEN,
+            alt: "THANOSQUITO X9 on an expansive lawn in an outdoor living space"
+          },
+          {
+            num: "03",
+            label: "Poolside Areas",
+            image: RES_POOL,
+            alt: "THANOSQUITO X9 beside a modern residential pool and outdoor relaxation area"
+          },
+          {
+            num: "04",
+            label: "Outdoor Dining",
+            image: COM_PLAZA,
+            alt: "THANOSQUITO X9 complementing a modern outdoor dining and seating environment"
+          }
+        ],
+        coverageValue: "Approx. 8,000 sq. ft. (750 m²)",
+        coverageLabel: "Rated Coverage Area",
+        ctaLabel: "Shop X9",
+        ctaHref: "/products/"
+      },
+      commercial: {
+        tabLabel: "Commercial",
+        heading: "Outdoor Mosquito Control for Your Business.",
+        paragraphs: [
+          "For hotels, resorts, restaurants and landscaped commercial spaces where the guest experience matters."
+        ],
+        scenes: [
+          {
+            num: "01",
+            label: "Hotels & Resorts",
+            image: COM_PLAZA,
+            alt: "THANOSQUITO X9 in a modern commercial outdoor plaza environment"
+          },
+          {
+            num: "02",
+            label: "Outdoor Dining",
+            image: RES_POOL,
+            alt: "THANOSQUITO X9 beside a modern poolside hospitality relaxation area"
+          },
+          {
+            num: "03",
+            label: "Hospitality Venues",
+            image: RES_GARDEN,
+            alt: "THANOSQUITO X9 integrated into a landscaped outdoor hospitality garden"
+          },
+          {
+            num: "04",
+            label: "Commercial Landscapes",
+            image: PUB_GREEN,
+            alt: "THANOSQUITO X9 on an expansive lawn in a landscaped commercial green space"
+          }
+        ],
+        ctaLabel: "Let's Talk About Your Project",
+        ctaHref: "/contact/"
+      }
+    }
+  },
+  de: {
+    eyebrow: "VIELSEITIGE AUSSENANWENDUNGEN",
+    title: "Entwickelt für die Räume, die zählen.",
+    modes: {
+      residential: {
+        tabLabel: "Privat",
+        heading: "Erobern Sie Ihren Außenbereich zurück.",
+        paragraphs: [
+          "Morgenkaffee auf der Terrasse. Nachmittage am Pool. Abendessen mit Freunden.",
+          "X9 fügt sich ganz natürlich in die Orte ein, an denen Sie Ihre Zeit im Freien verbringen."
+        ],
+        scenes: [
+          { num: "01", label: "Gärten & Höfe", image: RES_GARDEN, alt: "THANOSQUITO X9 im modernen Garten" },
+          { num: "02", label: "Terrassen & Decks", image: PUB_GREEN, alt: "THANOSQUITO X9 auf großzügiger Rasenfläche" },
+          { num: "03", label: "Poolbereiche", image: RES_POOL, alt: "THANOSQUITO X9 am modernen Poolbereich" },
+          { num: "04", label: "Essen im Freien", image: COM_PLAZA, alt: "THANOSQUITO X9 im modernen Außenbereich" }
+        ],
+        coverageValue: "Ca. 750 m² (8.000 sq. ft.)",
+        coverageLabel: "Nennwirkungsbereich",
+        ctaLabel: "X9 kaufen",
+        ctaHref: "/products/"
+      },
+      commercial: {
+        tabLabel: "Gewerbe",
+        heading: "Mückenschutz im Freien für Ihr Unternehmen.",
+        paragraphs: [
+          "Für Hotels, Resorts, Restaurants und gestaltete Gewerbeaußenbereiche, in denen das Gästeerlebnis zählt."
+        ],
+        scenes: [
+          { num: "01", label: "Hotels & Resorts", image: COM_PLAZA, alt: "THANOSQUITO X9 in gewerblicher Außenanlage" },
+          { num: "02", label: "Außengastronomie", image: RES_POOL, alt: "THANOSQUITO X9 im Pool- und Loungebereich" },
+          { num: "03", label: "Hospitality-Bereiche", image: RES_GARDEN, alt: "THANOSQUITO X9 in gepflegter Gartenanlage" },
+          { num: "04", label: "Gewerbeflächen", image: PUB_GREEN, alt: "THANOSQUITO X9 in weitläufiger Grünanlage" }
+        ],
+        ctaLabel: "Sprechen wir über Ihr Projekt",
+        ctaHref: "/contact/"
+      }
+    }
+  },
+  fr: {
+    eyebrow: "APPLICATIONS EXTÉRIEURES POLYVALENTES",
+    title: "Conçu pour les espaces qui comptent.",
+    modes: {
+      residential: {
+        tabLabel: "Résidentiel",
+        heading: "Profitez pleinement de vos extérieurs.",
+        paragraphs: [
+          "Café du matin sur la terrasse. Après-midis au bord de la piscine. Dîners entre amis.",
+          "X9 s’intègre naturellement aux lieux où vous passez du temps en plein air."
+        ],
+        scenes: [
+          { num: "01", label: "Jardins & cours", image: RES_GARDEN, alt: "THANOSQUITO X9 dans un jardin résidentiel moderne" },
+          { num: "02", label: "Terrasses & patios", image: PUB_GREEN, alt: "THANOSQUITO X9 sur une grande pelouse" },
+          { num: "03", label: "Bords de piscine", image: RES_POOL, alt: "THANOSQUITO X9 au bord d’une piscine moderne" },
+          { num: "04", label: "Repas en plein air", image: COM_PLAZA, alt: "THANOSQUITO X9 dans un espace extérieur moderne" }
+        ],
+        coverageValue: "Env. 750 m² (8 000 sq. ft.)",
+        coverageLabel: "Zone de couverture nominale",
+        ctaLabel: "Découvrir X9",
+        ctaHref: "/products/"
+      },
+      commercial: {
+        tabLabel: "Commercial",
+        heading: "Protection anti-moustiques pour votre établissement.",
+        paragraphs: [
+          "Pour les hôtels, resorts, restaurants et espaces commerciaux paysagers où l’expérience client est essentielle."
+        ],
+        scenes: [
+          { num: "01", label: "Hôtels & resorts", image: COM_PLAZA, alt: "THANOSQUITO X9 sur une place commerciale moderne" },
+          { num: "02", label: "Restauration extérieure", image: RES_POOL, alt: "THANOSQUITO X9 près d’une piscine d’hôtel" },
+          { num: "03", label: "Lieux d’accueil", image: RES_GARDEN, alt: "THANOSQUITO X9 dans un jardin d’hospitalité" },
+          { num: "04", label: "Espaces verts pros", image: PUB_GREEN, alt: "THANOSQUITO X9 dans un parc commercial" }
+        ],
+        ctaLabel: "Parlons de votre projet",
+        ctaHref: "/contact/"
+      }
+    }
+  },
+  es: {
+    eyebrow: "APLICACIONES EXTERIORES VERSÁTILES",
+    title: "Diseñado para los espacios que importan.",
+    modes: {
+      residential: {
+        tabLabel: "Residencial",
+        heading: "Recupera tus espacios al aire libre.",
+        paragraphs: [
+          "Café matutino en la terraza. Tardes junto a la piscina. Cenas con amigos.",
+          "X9 está diseñado para integrarse de forma natural en los lugares donde disfrutas del exterior."
+        ],
+        scenes: [
+          { num: "01", label: "Jardines y patios", image: RES_GARDEN, alt: "THANOSQUITO X9 en un jardín residencial" },
+          { num: "02", label: "Terrazas y cubiertas", image: PUB_GREEN, alt: "THANOSQUITO X9 en un jardín amplio" },
+          { num: "03", label: "Zonas de piscina", image: RES_POOL, alt: "THANOSQUITO X9 junto a una piscina" },
+          { num: "04", label: "Comedores exteriores", image: COM_PLAZA, alt: "THANOSQUITO X9 en una zona de comedor exterior" }
+        ],
+        coverageValue: "Aprox. 750 m² (8.000 sq. ft.)",
+        coverageLabel: "Área de cobertura nominal",
+        ctaLabel: "Comprar X9",
+        ctaHref: "/products/"
+      },
+      commercial: {
+        tabLabel: "Comercial",
+        heading: "Control de mosquitos exterior para tu negocio.",
+        paragraphs: [
+          "Para hoteles, resorts, restaurantes y espacios comerciales ajardinados donde la experiencia del huésped es prioritaria."
+        ],
+        scenes: [
+          { num: "01", label: "Hoteles y resorts", image: COM_PLAZA, alt: "THANOSQUITO X9 en una plaza comercial" },
+          { num: "02", label: "Restauración exterior", image: RES_POOL, alt: "THANOSQUITO X9 en zona de piscina comercial" },
+          { num: "03", label: "Espacios hoteleros", image: RES_GARDEN, alt: "THANOSQUITO X9 en jardín de hospitalidad" },
+          { num: "04", label: "Paisajes comerciales", image: PUB_GREEN, alt: "THANOSQUITO X9 en zona verde comercial" }
+        ],
+        ctaLabel: "Hablemos de tu proyecto",
+        ctaHref: "/contact/"
+      }
+    }
+  },
+  nl: {
+    eyebrow: "VEELZIJDIGE BUITENTOEPASSINGEN",
+    title: "Ontworpen voor de plekken die ertoe doen.",
+    modes: {
+      residential: {
+        tabLabel: "Particulier",
+        heading: "Herover uw buitenruimte.",
+        paragraphs: [
+          "Ochtendkoffie op het terras. Middagen bij het zwembad. Dineren met vrienden.",
+          "X9 past van nature op de plekken waar u graag buiten bent."
+        ],
+        scenes: [
+          { num: "01", label: "Tuinen & achtertuinen", image: RES_GARDEN, alt: "THANOSQUITO X9 in een moderne tuin" },
+          { num: "02", label: "Terrassen & vlonders", image: PUB_GREEN, alt: "THANOSQUITO X9 op een ruim gazon" },
+          { num: "03", label: "Zwembadzones", image: RES_POOL, alt: "THANOSQUITO X9 bij het zwembad" },
+          { num: "04", label: "Buiten dineren", image: COM_PLAZA, alt: "THANOSQUITO X9 bij een buitenruimte" }
+        ],
+        coverageValue: "Ca. 750 m² (8.000 sq. ft.)",
+        coverageLabel: "Nominaal dekkingsgebied",
+        ctaLabel: "Shop X9",
+        ctaHref: "/products/"
+      },
+      commercial: {
+        tabLabel: "Zakelijk",
+        heading: "Muggenbestrijding voor uw buitenlocatie.",
+        paragraphs: [
+          "Voor hotels, resorts, restaurants en verzorgde commerciële buitenruimtes waar de gastbeleving centraal staat."
+        ],
+        scenes: [
+          { num: "01", label: "Hotels & resorts", image: COM_PLAZA, alt: "THANOSQUITO X9 op een commercieel plein" },
+          { num: "02", label: "Buiten dineren", image: RES_POOL, alt: "THANOSQUITO X9 bij een hospitality-zwembad" },
+          { num: "03", label: "Horecalocaties", image: RES_GARDEN, alt: "THANOSQUITO X9 in een verzorgde binnentuin" },
+          { num: "04", label: "Zakelijke tuinen", image: PUB_GREEN, alt: "THANOSQUITO X9 op een commercieel terrein" }
+        ],
+        ctaLabel: "Laten we uw project bespreken",
+        ctaHref: "/contact/"
+      }
+    }
+  },
+  pl: {
+    eyebrow: "WSZECHSTRONNE ZASTOSOWANIA ZEWNĘTRZNE",
+    title: "Stworzony dla miejsc, które mają znaczenie.",
+    modes: {
+      residential: {
+        tabLabel: "Domowy",
+        heading: "Odzyskaj swoją przestrzeń na świeżym powietrzu.",
+        paragraphs: [
+          "Poranna kawa na tarasie. Popołudnia nad basenem. Kolacja z przyjaciółmi.",
+          "X9 zaprojektowano tak, by naturalnie wpisywał się w miejsca, w których spędzasz czas na zewnątrz."
+        ],
+        scenes: [
+          { num: "01", label: "Ogrody i podwórka", image: RES_GARDEN, alt: "THANOSQUITO X9 w nowoczesnym ogrodzie" },
+          { num: "02", label: "Tarasy i patio", image: PUB_GREEN, alt: "THANOSQUITO X9 na rozległym trawniku" },
+          { num: "03", label: "Strefy basenowe", image: RES_POOL, alt: "THANOSQUITO X9 przy basenie" },
+          { num: "04", label: "Jadalnie na zewnątrz", image: COM_PLAZA, alt: "THANOSQUITO X9 w strefie relaksu" }
+        ],
+        coverageValue: "Ok. 750 m² (8 000 sq. ft.)",
+        coverageLabel: "Znamionowy obszar działania",
+        ctaLabel: "Kup X9",
+        ctaHref: "/products/"
+      },
+      commercial: {
+        tabLabel: "Komercyjny",
+        heading: "Ochrona przed komarami dla Twojego biznesu.",
+        paragraphs: [
+          "Dla hoteli, kurortów, restauracji i zagospodarowanych przestrzeni komercyjnych, gdzie liczy się komfort gości."
+        ],
+        scenes: [
+          { num: "01", label: "Hotele i kurorty", image: COM_PLAZA, alt: "THANOSQUITO X9 na placu komercyjnym" },
+          { num: "02", label: "Strefy gastronomiczne", image: RES_POOL, alt: "THANOSQUITO X9 przy basenie hotelowym" },
+          { num: "03", label: "Obiekty gościnne", image: RES_GARDEN, alt: "THANOSQUITO X9 w ogrodzie hotelowym" },
+          { num: "04", label: "Tereny komercyjne", image: PUB_GREEN, alt: "THANOSQUITO X9 na terenie zielonym" }
+        ],
+        ctaLabel: "Porozmawiajmy o projekcie",
+        ctaHref: "/contact/"
+      }
+    }
+  },
+  sv: {
+    eyebrow: "MÅNGSIDIGA UTOMHUSMILJÖER",
+    title: "Utformad för platserna som betyder något.",
+    modes: {
+      residential: {
+        tabLabel: "Privat",
+        heading: "Ta tillbaka din uteplats.",
+        paragraphs: [
+          "Morgonkaffe på terrassen. Eftermiddagar vid poolen. Middag med vänner.",
+          "X9 är utformad för att smälta in naturligt där du tillbringar tid utomhus."
+        ],
+        scenes: [
+          { num: "01", label: "Trädgårdar", image: RES_GARDEN, alt: "THANOSQUITO X9 i modern trädgård" },
+          { num: "02", label: "Uteplatser & däck", image: PUB_GREEN, alt: "THANOSQUITO X9 på stor gräsmatta" },
+          { num: "03", label: "Poolområden", image: RES_POOL, alt: "THANOSQUITO X9 vid poolen" },
+          { num: "04", label: "Utomhusservering", image: COM_PLAZA, alt: "THANOSQUITO X9 i modern utemiljö" }
+        ],
+        coverageValue: "Ca 750 m² (8 000 sq. ft.)",
+        coverageLabel: "Beräknad täckningsyta",
+        ctaLabel: "Köp X9",
+        ctaHref: "/products/"
+      },
+      commercial: {
+        tabLabel: "Kommersiellt",
+        heading: "Myggkontroll utomhus för din verksamhet.",
+        paragraphs: [
+          "För hotell, resorter, restauranger och anlagda kommersiella miljöer där gästupplevelsen är avgörande."
+        ],
+        scenes: [
+          { num: "01", label: "Hotell & resorter", image: COM_PLAZA, alt: "THANOSQUITO X9 på kommersiell plats" },
+          { num: "02", label: "Uteserveringar", image: RES_POOL, alt: "THANOSQUITO X9 vid hotellpool" },
+          { num: "03", label: "Hospitality-miljöer", image: RES_GARDEN, alt: "THANOSQUITO X9 i välskött trädgård" },
+          { num: "04", label: "Kommersiella ytor", image: PUB_GREEN, alt: "THANOSQUITO X9 på kommersiell grönyta" }
+        ],
+        ctaLabel: "Låt oss tala om ditt projekt",
+        ctaHref: "/contact/"
+      }
+    }
+  },
+  no: {
+    eyebrow: "ALLSIDIGE UTENDØRSBRUK",
+    title: "Utformet for stedene som betyr noe.",
+    modes: {
+      residential: {
+        tabLabel: "Privat",
+        heading: "Ta tilbake uterommet ditt.",
+        paragraphs: [
+          "Morgenkaffe på terrassen. Ettermiddager ved bassenget. Middag med venner.",
+          "X9 er utformet for å passe naturlig inn der du tilbringer tid utendørs."
+        ],
+        scenes: [
+          { num: "01", label: "Hager og bakgårder", image: RES_GARDEN, alt: "THANOSQUITO X9 i moderne hage" },
+          { num: "02", label: "Terrasser og dekker", image: PUB_GREEN, alt: "THANOSQUITO X9 på stor plen" },
+          { num: "03", label: "Bassengområder", image: RES_POOL, alt: "THANOSQUITO X9 ved bassenget" },
+          { num: "04", label: "Utendørs servering", image: COM_PLAZA, alt: "THANOSQUITO X9 i moderne utemiljø" }
+        ],
+        coverageValue: "Ca. 750 m² (8 000 sq. ft.)",
+        coverageLabel: "Nominelt dekningsområde",
+        ctaLabel: "Kjøp X9",
+        ctaHref: "/products/"
+      },
+      commercial: {
+        tabLabel: "Næring",
+        heading: "Utendørs myggkontroll for bedriften din.",
+        paragraphs: [
+          "For hoteller, resorter, restauranter og kommersielle uteområder der gjesteopplevelsen er viktig."
+        ],
+        scenes: [
+          { num: "01", label: "Hoteller & resorter", image: COM_PLAZA, alt: "THANOSQUITO X9 på kommersiell plass" },
+          { num: "02", label: "Uteservering", image: RES_POOL, alt: "THANOSQUITO X9 ved hotellbasseng" },
+          { num: "03", label: "Hospitality-steder", image: RES_GARDEN, alt: "THANOSQUITO X9 i velstelt hage" },
+          { num: "04", label: "Kommersielle anlegg", image: PUB_GREEN, alt: "THANOSQUITO X9 i grøntanlegg" }
+        ],
+        ctaLabel: "La oss snakke om prosjektet ditt",
+        ctaHref: "/contact/"
+      }
+    }
+  },
+  da: {
+    eyebrow: "ALSIDIGE UDENDØRSOMRÅDER",
+    title: "Designet til de rum, der betyder noget.",
+    modes: {
+      residential: {
+        tabLabel: "Privat",
+        heading: "Generobr dit udeliv.",
+        paragraphs: [
+          "Morgenkaffe på terrassen. Eftermiddage ved poolen. Middag med venner.",
+          "X9 er designet til at passe naturligt ind i de rum, hvor du tilbringer tid udendørs."
+        ],
+        scenes: [
+          { num: "01", label: "Haver & baggårde", image: RES_GARDEN, alt: "THANOSQUITO X9 i moderne have" },
+          { num: "02", label: "Terrasser & dæk", image: PUB_GREEN, alt: "THANOSQUITO X9 på stor græsplæne" },
+          { num: "03", label: "Poolområder", image: RES_POOL, alt: "THANOSQUITO X9 ved poolen" },
+          { num: "04", label: "Udendørs spisning", image: COM_PLAZA, alt: "THANOSQUITO X9 i moderne udemiljø" }
+        ],
+        coverageValue: "Ca. 750 m² (8.000 sq. ft.)",
+        coverageLabel: "Nominelt dækningsområde",
+        ctaLabel: "Køb X9",
+        ctaHref: "/products/"
+      },
+      commercial: {
+        tabLabel: "Erhverv",
+        heading: "Udendørs myggebekæmpelse til din virksomhed.",
+        paragraphs: [
+          "Til hoteller, resorts, restauranter og erhvervsarealer, hvor gæsteoplevelsen er i fokus."
+        ],
+        scenes: [
+          { num: "01", label: "Hoteller & resorts", image: COM_PLAZA, alt: "THANOSQUITO X9 på kommerciel plads" },
+          { num: "02", label: "Udeservering", image: RES_POOL, alt: "THANOSQUITO X9 ved hotelpool" },
+          { num: "03", label: "Hospitality-steder", image: RES_GARDEN, alt: "THANOSQUITO X9 i velplejet have" },
+          { num: "04", label: "Erhvervslandskaber", image: PUB_GREEN, alt: "THANOSQUITO X9 i grønt erhvervsområde" }
+        ],
+        ctaLabel: "Lad os tale om dit projekt",
+        ctaHref: "/contact/"
+      }
+    }
+  }
+};
