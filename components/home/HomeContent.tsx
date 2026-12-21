@@ -69,10 +69,9 @@ export default function HomeContent() {
 </li>
 </ul>
 <figure className="x9-bio-attraction-figure reveal">
-<img alt="THANOSQUITO X9 emitting biomimetic sensory signals that attract mosquitoes" decoding="async" height={640} loading="lazy" src="/images/x9-biomimetic-attraction.jpg" width={1024}/>
+<img alt="THANOSQUITO X9 emitting biomimetic sensory signals that attract mosquitoes" decoding="async" height={640} loading="lazy" src="/images/s03-multi-signal-attraction-v1-1.jpg" width={1024}/>
 </figure>
 </div>
-<div aria-hidden="true" className="x9-bio-divider"></div>
 <div className="x9-bio-part x9-bio-capture">
 <div className="x9-bio-capture-grid">
 <figure className="x9-bio-capture-figure reveal">
