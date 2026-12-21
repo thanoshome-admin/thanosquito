@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { PRODUCT_FAQ_TRANSLATIONS } from "./faq-translations";
 
 export function PageInteractions() {
   useEffect(() => {
@@ -77,6 +78,23 @@ export function PageInteractions() {
         desktopToggle.firstChild.textContent = `${label} `;
       }
       if (mobileLanguageCurrent) mobileLanguageCurrent.textContent = label;
+
+      const localizedFaq =
+        PRODUCT_FAQ_TRANSLATIONS[code] ?? PRODUCT_FAQ_TRANSLATIONS.en;
+      document
+        .querySelectorAll<HTMLElement>(".pm-faq-item")
+        .forEach((item, index) => {
+          const entry = localizedFaq[index];
+          if (!entry) return;
+          const qText = item.querySelector<HTMLElement>(".pm-faq-q > span:first-child");
+          const aText = item.querySelector<HTMLElement>(".pm-faq-a > p");
+          if (qText) qText.textContent = entry.question;
+          if (aText) aText.textContent = entry.answer;
+          if (item.classList.contains("is-open")) {
+            const answer = item.querySelector<HTMLElement>(".pm-faq-a");
+            if (answer) answer.style.maxHeight = `${answer.scrollHeight}px`;
+          }
+        });
     };
 
     on(desktopToggle ?? null, "click", (event) => {
