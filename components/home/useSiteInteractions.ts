@@ -401,12 +401,9 @@ export default function useSiteInteractions() {
           if (active) img.alt = scene.alt;
         });
 
-        const showCoverage = Boolean(modeData.coverageValue && modeData.coverageLabel);
-        if (appCoverage) appCoverage.hidden = !showCoverage;
-        if (showCoverage) {
-          if (appCoverageVal) appCoverageVal.textContent = modeData.coverageValue ?? "";
-          if (appCoverageLabel) appCoverageLabel.textContent = modeData.coverageLabel ?? "";
-        }
+        if (appCoverage) appCoverage.hidden = false;
+        if (appCoverageVal) appCoverageVal.textContent = modeData.footTitle;
+        if (appCoverageLabel) appCoverageLabel.textContent = modeData.footSub;
 
         if (appCta) {
           appCta.textContent = modeData.ctaLabel;

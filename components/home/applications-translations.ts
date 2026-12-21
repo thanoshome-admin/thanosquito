@@ -12,8 +12,8 @@ export interface AppModeCopy {
   heading: string;
   paragraphs: string[];
   scenes: [AppSceneItem, AppSceneItem, AppSceneItem, AppSceneItem];
-  coverageValue?: string;
-  coverageLabel?: string;
+  footTitle: string;
+  footSub: string;
   ctaLabel: string;
   ctaHref: string;
 }
@@ -67,8 +67,8 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
             alt: "THANOSQUITO X9 complementing a modern outdoor dining and seating environment"
           }
         ],
-        coverageValue: "Approx. 8,000 sq. ft. (750 m²)",
-        coverageLabel: "Rated Coverage Area",
+        footTitle: "Approx. 8,000 sq. ft. (750 m²)",
+        footSub: "Rated Coverage Area",
         ctaLabel: "Shop X9",
         ctaHref: "/products/"
       },
@@ -93,9 +93,9 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           },
           {
             num: "03",
-            label: "Hospitality Venues",
+            label: "Event & Leisure Venues",
             image: RES_GARDEN,
-            alt: "THANOSQUITO X9 integrated into a landscaped outdoor hospitality garden"
+            alt: "THANOSQUITO X9 integrated into an outdoor event and leisure venue"
           },
           {
             num: "04",
@@ -104,6 +104,8 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
             alt: "THANOSQUITO X9 on an expansive lawn in a landscaped commercial green space"
           }
         ],
+        footTitle: "Planning an Outdoor Project?",
+        footSub: "Discuss your site's mosquito control needs with our team.",
         ctaLabel: "Let's Talk About Your Project",
         ctaHref: "/contact/"
       }
@@ -126,8 +128,8 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           { num: "03", label: "Poolbereiche", image: RES_POOL, alt: "THANOSQUITO X9 am modernen Poolbereich" },
           { num: "04", label: "Essen im Freien", image: COM_PLAZA, alt: "THANOSQUITO X9 im modernen Außenbereich" }
         ],
-        coverageValue: "Ca. 750 m² (8.000 sq. ft.)",
-        coverageLabel: "Nennwirkungsbereich",
+        footTitle: "Ca. 750 m² (8.000 sq. ft.)",
+        footSub: "Nennwirkungsbereich",
         ctaLabel: "X9 kaufen",
         ctaHref: "/products/"
       },
@@ -140,9 +142,11 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         scenes: [
           { num: "01", label: "Hotels & Resorts", image: COM_PLAZA, alt: "THANOSQUITO X9 in gewerblicher Außenanlage" },
           { num: "02", label: "Außengastronomie", image: RES_POOL, alt: "THANOSQUITO X9 im Pool- und Loungebereich" },
-          { num: "03", label: "Hospitality-Bereiche", image: RES_GARDEN, alt: "THANOSQUITO X9 in gepflegter Gartenanlage" },
+          { num: "03", label: "Event- & Freizeitbereiche", image: RES_GARDEN, alt: "THANOSQUITO X9 in einem Event- und Freizeitbereich" },
           { num: "04", label: "Gewerbeflächen", image: PUB_GREEN, alt: "THANOSQUITO X9 in weitläufiger Grünanlage" }
         ],
+        footTitle: "Planen Sie ein Außenprojekt?",
+        footSub: "Besprechen Sie die Anforderungen Ihres Standorts mit unserem Team.",
         ctaLabel: "Sprechen wir über Ihr Projekt",
         ctaHref: "/contact/"
       }
@@ -165,8 +169,8 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           { num: "03", label: "Bords de piscine", image: RES_POOL, alt: "THANOSQUITO X9 au bord d’une piscine moderne" },
           { num: "04", label: "Repas en plein air", image: COM_PLAZA, alt: "THANOSQUITO X9 dans un espace extérieur moderne" }
         ],
-        coverageValue: "Env. 750 m² (8 000 sq. ft.)",
-        coverageLabel: "Zone de couverture nominale",
+        footTitle: "Env. 750 m² (8 000 sq. ft.)",
+        footSub: "Zone de couverture nominale",
         ctaLabel: "Découvrir X9",
         ctaHref: "/products/"
       },
@@ -179,9 +183,11 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         scenes: [
           { num: "01", label: "Hôtels & resorts", image: COM_PLAZA, alt: "THANOSQUITO X9 sur une place commerciale moderne" },
           { num: "02", label: "Restauration extérieure", image: RES_POOL, alt: "THANOSQUITO X9 près d’une piscine d’hôtel" },
-          { num: "03", label: "Lieux d’accueil", image: RES_GARDEN, alt: "THANOSQUITO X9 dans un jardin d’hospitalité" },
+          { num: "03", label: "Lieux d’événements & loisirs", image: RES_GARDEN, alt: "THANOSQUITO X9 dans un lieu d’événements et de loisirs" },
           { num: "04", label: "Espaces verts pros", image: PUB_GREEN, alt: "THANOSQUITO X9 dans un parc commercial" }
         ],
+        footTitle: "Un projet extérieur en préparation ?",
+        footSub: "Échangez avec notre équipe sur les besoins de votre site.",
         ctaLabel: "Parlons de votre projet",
         ctaHref: "/contact/"
       }
@@ -204,8 +210,8 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           { num: "03", label: "Zonas de piscina", image: RES_POOL, alt: "THANOSQUITO X9 junto a una piscina" },
           { num: "04", label: "Comedores exteriores", image: COM_PLAZA, alt: "THANOSQUITO X9 en una zona de comedor exterior" }
         ],
-        coverageValue: "Aprox. 750 m² (8.000 sq. ft.)",
-        coverageLabel: "Área de cobertura nominal",
+        footTitle: "Aprox. 750 m² (8.000 sq. ft.)",
+        footSub: "Área de cobertura nominal",
         ctaLabel: "Comprar X9",
         ctaHref: "/products/"
       },
@@ -218,9 +224,11 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         scenes: [
           { num: "01", label: "Hoteles y resorts", image: COM_PLAZA, alt: "THANOSQUITO X9 en una plaza comercial" },
           { num: "02", label: "Restauración exterior", image: RES_POOL, alt: "THANOSQUITO X9 en zona de piscina comercial" },
-          { num: "03", label: "Espacios hoteleros", image: RES_GARDEN, alt: "THANOSQUITO X9 en jardín de hospitalidad" },
+          { num: "03", label: "Espacios de eventos y ocio", image: RES_GARDEN, alt: "THANOSQUITO X9 en un espacio de eventos y ocio" },
           { num: "04", label: "Paisajes comerciales", image: PUB_GREEN, alt: "THANOSQUITO X9 en zona verde comercial" }
         ],
+        footTitle: "¿Planificando un proyecto exterior?",
+        footSub: "Consulta las necesidades de control de mosquitos de tu espacio con nuestro equipo.",
         ctaLabel: "Hablemos de tu proyecto",
         ctaHref: "/contact/"
       }
@@ -243,8 +251,8 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           { num: "03", label: "Zwembadzones", image: RES_POOL, alt: "THANOSQUITO X9 bij het zwembad" },
           { num: "04", label: "Buiten dineren", image: COM_PLAZA, alt: "THANOSQUITO X9 bij een buitenruimte" }
         ],
-        coverageValue: "Ca. 750 m² (8.000 sq. ft.)",
-        coverageLabel: "Nominaal dekkingsgebied",
+        footTitle: "Ca. 750 m² (8.000 sq. ft.)",
+        footSub: "Nominaal dekkingsgebied",
         ctaLabel: "Shop X9",
         ctaHref: "/products/"
       },
@@ -257,9 +265,11 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         scenes: [
           { num: "01", label: "Hotels & resorts", image: COM_PLAZA, alt: "THANOSQUITO X9 op een commercieel plein" },
           { num: "02", label: "Buiten dineren", image: RES_POOL, alt: "THANOSQUITO X9 bij een hospitality-zwembad" },
-          { num: "03", label: "Horecalocaties", image: RES_GARDEN, alt: "THANOSQUITO X9 in een verzorgde binnentuin" },
+          { num: "03", label: "Evenement- & recreatielocaties", image: RES_GARDEN, alt: "THANOSQUITO X9 op een evenement- en recreatielocatie" },
           { num: "04", label: "Zakelijke tuinen", image: PUB_GREEN, alt: "THANOSQUITO X9 op een commercieel terrein" }
         ],
+        footTitle: "Een buitenproject in de planning?",
+        footSub: "Bespreek de behoeften voor muggenbestrijding op uw locatie met ons team.",
         ctaLabel: "Laten we uw project bespreken",
         ctaHref: "/contact/"
       }
@@ -282,8 +292,8 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           { num: "03", label: "Strefy basenowe", image: RES_POOL, alt: "THANOSQUITO X9 przy basenie" },
           { num: "04", label: "Jadalnie na zewnątrz", image: COM_PLAZA, alt: "THANOSQUITO X9 w strefie relaksu" }
         ],
-        coverageValue: "Ok. 750 m² (8 000 sq. ft.)",
-        coverageLabel: "Znamionowy obszar działania",
+        footTitle: "Ok. 750 m² (8 000 sq. ft.)",
+        footSub: "Znamionowy obszar działania",
         ctaLabel: "Kup X9",
         ctaHref: "/products/"
       },
@@ -296,9 +306,11 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         scenes: [
           { num: "01", label: "Hotele i kurorty", image: COM_PLAZA, alt: "THANOSQUITO X9 na placu komercyjnym" },
           { num: "02", label: "Strefy gastronomiczne", image: RES_POOL, alt: "THANOSQUITO X9 przy basenie hotelowym" },
-          { num: "03", label: "Obiekty gościnne", image: RES_GARDEN, alt: "THANOSQUITO X9 w ogrodzie hotelowym" },
+          { num: "03", label: "Obiekty eventowe i rekreacyjne", image: RES_GARDEN, alt: "THANOSQUITO X9 w obiekcie eventowym i rekreacyjnym" },
           { num: "04", label: "Tereny komercyjne", image: PUB_GREEN, alt: "THANOSQUITO X9 na terenie zielonym" }
         ],
+        footTitle: "Planujesz projekt na zewnątrz?",
+        footSub: "Omów potrzeby swojego obiektu w zakresie ochrony przed komarami z naszym zespołem.",
         ctaLabel: "Porozmawiajmy o projekcie",
         ctaHref: "/contact/"
       }
@@ -321,8 +333,8 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           { num: "03", label: "Poolområden", image: RES_POOL, alt: "THANOSQUITO X9 vid poolen" },
           { num: "04", label: "Utomhusservering", image: COM_PLAZA, alt: "THANOSQUITO X9 i modern utemiljö" }
         ],
-        coverageValue: "Ca 750 m² (8 000 sq. ft.)",
-        coverageLabel: "Beräknad täckningsyta",
+        footTitle: "Ca 750 m² (8 000 sq. ft.)",
+        footSub: "Beräknad täckningsyta",
         ctaLabel: "Köp X9",
         ctaHref: "/products/"
       },
@@ -335,9 +347,11 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         scenes: [
           { num: "01", label: "Hotell & resorter", image: COM_PLAZA, alt: "THANOSQUITO X9 på kommersiell plats" },
           { num: "02", label: "Uteserveringar", image: RES_POOL, alt: "THANOSQUITO X9 vid hotellpool" },
-          { num: "03", label: "Hospitality-miljöer", image: RES_GARDEN, alt: "THANOSQUITO X9 i välskött trädgård" },
+          { num: "03", label: "Event- & fritidsmiljöer", image: RES_GARDEN, alt: "THANOSQUITO X9 i en event- och fritidsmiljö" },
           { num: "04", label: "Kommersiella ytor", image: PUB_GREEN, alt: "THANOSQUITO X9 på kommersiell grönyta" }
         ],
+        footTitle: "Planerar du ett utomhusprojekt?",
+        footSub: "Diskutera din anläggnings behov av myggkontroll med vårt team.",
         ctaLabel: "Låt oss tala om ditt projekt",
         ctaHref: "/contact/"
       }
@@ -360,8 +374,8 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           { num: "03", label: "Bassengområder", image: RES_POOL, alt: "THANOSQUITO X9 ved bassenget" },
           { num: "04", label: "Utendørs servering", image: COM_PLAZA, alt: "THANOSQUITO X9 i moderne utemiljø" }
         ],
-        coverageValue: "Ca. 750 m² (8 000 sq. ft.)",
-        coverageLabel: "Nominelt dekningsområde",
+        footTitle: "Ca. 750 m² (8 000 sq. ft.)",
+        footSub: "Nominelt dekningsområde",
         ctaLabel: "Kjøp X9",
         ctaHref: "/products/"
       },
@@ -374,9 +388,11 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         scenes: [
           { num: "01", label: "Hoteller & resorter", image: COM_PLAZA, alt: "THANOSQUITO X9 på kommersiell plass" },
           { num: "02", label: "Uteservering", image: RES_POOL, alt: "THANOSQUITO X9 ved hotellbasseng" },
-          { num: "03", label: "Hospitality-steder", image: RES_GARDEN, alt: "THANOSQUITO X9 i velstelt hage" },
+          { num: "03", label: "Event- og fritidsområder", image: RES_GARDEN, alt: "THANOSQUITO X9 i et event- og fritidsområde" },
           { num: "04", label: "Kommersielle anlegg", image: PUB_GREEN, alt: "THANOSQUITO X9 i grøntanlegg" }
         ],
+        footTitle: "Planlegger du et utendørsprosjekt?",
+        footSub: "Diskuter stedets behov for myggkontroll med teamet vårt.",
         ctaLabel: "La oss snakke om prosjektet ditt",
         ctaHref: "/contact/"
       }
@@ -399,8 +415,8 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           { num: "03", label: "Poolområder", image: RES_POOL, alt: "THANOSQUITO X9 ved poolen" },
           { num: "04", label: "Udendørs spisning", image: COM_PLAZA, alt: "THANOSQUITO X9 i moderne udemiljø" }
         ],
-        coverageValue: "Ca. 750 m² (8.000 sq. ft.)",
-        coverageLabel: "Nominelt dækningsområde",
+        footTitle: "Ca. 750 m² (8.000 sq. ft.)",
+        footSub: "Nominelt dækningsområde",
         ctaLabel: "Køb X9",
         ctaHref: "/products/"
       },
@@ -413,9 +429,11 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         scenes: [
           { num: "01", label: "Hoteller & resorts", image: COM_PLAZA, alt: "THANOSQUITO X9 på kommerciel plads" },
           { num: "02", label: "Udeservering", image: RES_POOL, alt: "THANOSQUITO X9 ved hotelpool" },
-          { num: "03", label: "Hospitality-steder", image: RES_GARDEN, alt: "THANOSQUITO X9 i velplejet have" },
+          { num: "03", label: "Event- og fritidssteder", image: RES_GARDEN, alt: "THANOSQUITO X9 på et event- og fritidssted" },
           { num: "04", label: "Erhvervslandskaber", image: PUB_GREEN, alt: "THANOSQUITO X9 i grønt erhvervsområde" }
         ],
+        footTitle: "Planlægger du et udendørsprojekt?",
+        footSub: "Tal med vores team om dit steds behov for myggebekæmpelse.",
         ctaLabel: "Lad os tale om dit projekt",
         ctaHref: "/contact/"
       }
