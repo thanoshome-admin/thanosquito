@@ -1846,11 +1846,11 @@
     }
     .tq-page-home .x9-eng-lead {
       margin: 0 auto 28px;
-      max-width: 780px;
+      max-width: 600px;
       color: rgba(214, 232, 228, .76);
       font-size: clamp(16px, 1.3vw, 18px);
       line-height: 1.72;
-      text-wrap: pretty;
+      text-wrap: balance;
     }
     .tq-page-home .x9-eng-emphasis {
       margin: 0 auto;
@@ -1866,7 +1866,7 @@
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: var(--step-gap);
-      max-width: 1120px;
+      max-width: 1000px;
       margin-inline: auto;
     }
     .tq-page-home .x9-eng-step {
