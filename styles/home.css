@@ -2952,14 +2952,22 @@
     margin-bottom: clamp(10px, 1.7svh, 18px);
   }
   .tq-page-home .hero .hero-subtitle {
-    font-size: clamp(21px, min(2.1vw, 3.2vh), 32px);
-    font-size: clamp(21px, min(2.1vw, 3.2svh), 32px);
-    margin-bottom: clamp(10px, 1.7svh, 18px);
+    max-width: 580px;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: clamp(19px, min(1.75vw, 2.7vh), 26px);
+    font-size: clamp(19px, min(1.75vw, 2.7svh), 26px);
+    line-height: 1.28;
+    font-weight: 600;
+    text-wrap: balance;
+    margin-bottom: clamp(12px, 1.8svh, 18px);
   }
   .tq-page-home .hero .hero-description {
-    font-size: clamp(15.5px, min(1.25vw, 2vh), 17.5px);
-    font-size: clamp(15.5px, min(1.25vw, 2svh), 17.5px);
-    margin-bottom: clamp(22px, 3.6svh, 38px);
+    max-width: 580px;
+    font-size: clamp(15.5px, min(1.22vw, 2vh), 17.5px);
+    font-size: clamp(15.5px, min(1.22vw, 2svh), 17.5px);
+    line-height: 1.66;
+    text-wrap: pretty;
+    margin-bottom: clamp(22px, 3.2svh, 34px);
   }
   .tq-page-home .hero .hero-product {
     min-height: 0;
@@ -2974,5 +2982,30 @@
 @media (max-width: 1023px) {
   .tq-page-home .hero .hero-inner {
     min-height: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .tq-page-home .hero .hero-subtitle {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: clamp(19px, 2.5vw, 23px);
+    line-height: 1.3;
+    font-weight: 600;
+    text-wrap: balance;
+  }
+  .tq-page-home .hero .hero-description {
+    line-height: 1.66;
+    text-wrap: pretty;
+  }
+}
+
+@media (max-width: 760px) {
+  .tq-page-home .hero .hero-subtitle {
+    font-size: clamp(18px, 4.8vw, 22px);
+    line-height: 1.32;
+  }
+  .tq-page-home .hero .hero-description {
+    font-size: 15.5px;
+    margin-bottom: 28px;
   }
 }

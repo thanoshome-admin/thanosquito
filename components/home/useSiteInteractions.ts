@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { HOME_HERO_TRANSLATIONS } from "./hero-translations";
 
 type Cleanup = () => void;
 
@@ -96,9 +97,57 @@ export default function useSiteInteractions() {
 
     const selector = document.querySelector<HTMLElement>("[data-lang-selector]");
     const languageToggle = selector?.querySelector<HTMLButtonElement>(".lang-selector-toggle");
+    const desktopOptions = Array.from(
+      selector?.querySelectorAll<HTMLButtonElement>(".lang-option") ?? []
+    );
+    const mobileLanguage = document.querySelector<HTMLElement>("[data-mobile-lang]");
+    const mobileLanguageToggle = mobileLanguage?.querySelector<HTMLButtonElement>(
+      ".mobile-lang-toggle"
+    );
+    const mobileOptions = Array.from(
+      mobileLanguage?.querySelectorAll<HTMLButtonElement>(".mobile-lang-option") ?? []
+    );
+    const mobileLanguageCurrent =
+      mobileLanguage?.querySelector<HTMLElement>(".mobile-lang-current");
+
     const closeLanguage = () => {
       selector?.classList.remove("is-open");
       languageToggle?.setAttribute("aria-expanded", "false");
+    };
+
+    const setMobileLanguage = (open: boolean) => {
+      mobileLanguage?.classList.toggle("is-open", open);
+      mobileLanguageToggle?.setAttribute("aria-expanded", String(open));
+    };
+
+    const selectLanguage = (code: string) => {
+      const label = code.toUpperCase();
+      desktopOptions.forEach((option) => {
+        const current = option.dataset.lang === code;
+        option.classList.toggle("is-current", current);
+        if (current) option.setAttribute("aria-current", "true");
+        else option.removeAttribute("aria-current");
+      });
+      mobileOptions.forEach((option) => {
+        const current = option.dataset.mobileLangOption === code;
+        option.classList.toggle("is-current", current);
+        if (current) option.setAttribute("aria-current", "true");
+        else option.removeAttribute("aria-current");
+      });
+      if (languageToggle?.firstChild) {
+        languageToggle.firstChild.textContent = `${label} `;
+      }
+      if (mobileLanguageCurrent) mobileLanguageCurrent.textContent = label;
+
+      const heroCopy = HOME_HERO_TRANSLATIONS[code] ?? HOME_HERO_TRANSLATIONS.en;
+      const heroSubtitle = document.querySelector<HTMLElement>(".hero .hero-subtitle");
+      const heroDescription = document.querySelector<HTMLElement>(".hero .hero-description");
+      const heroPrimary = document.querySelector<HTMLElement>(".hero .hero-ctas .btn-primary");
+      const heroSecondary = document.querySelector<HTMLElement>(".hero .hero-ctas .tq-wc-hero-order");
+      if (heroSubtitle) heroSubtitle.textContent = heroCopy.subtitle;
+      if (heroDescription) heroDescription.textContent = heroCopy.description;
+      if (heroPrimary) heroPrimary.textContent = heroCopy.primaryCta;
+      if (heroSecondary) heroSecondary.textContent = heroCopy.secondaryCta;
     };
 
     listen(languageToggle, "click", (event) => {
@@ -107,9 +156,10 @@ export default function useSiteInteractions() {
       languageToggle?.setAttribute("aria-expanded", String(isOpen));
     });
 
-    selector?.querySelectorAll(".lang-option").forEach((option) => {
+    desktopOptions.forEach((option) => {
       listen(option, "click", (event) => {
         event.stopPropagation();
+        if (option.dataset.lang) selectLanguage(option.dataset.lang);
         closeLanguage();
       });
     });
@@ -120,23 +170,15 @@ export default function useSiteInteractions() {
       }
     });
 
-    const mobileLanguage = document.querySelector<HTMLElement>("[data-mobile-lang]");
-    const mobileLanguageToggle = mobileLanguage?.querySelector<HTMLButtonElement>(
-      ".mobile-lang-toggle"
-    );
-    const setMobileLanguage = (open: boolean) => {
-      mobileLanguage?.classList.toggle("is-open", open);
-      mobileLanguageToggle?.setAttribute("aria-expanded", String(open));
-    };
-
     listen(mobileLanguageToggle, "click", (event) => {
       event.stopPropagation();
       setMobileLanguage(!mobileLanguage?.classList.contains("is-open"));
     });
 
-    mobileLanguage?.querySelectorAll(".mobile-lang-option").forEach((option) => {
+    mobileOptions.forEach((option) => {
       listen(option, "click", (event) => {
         event.stopPropagation();
+        if (option.dataset.mobileLangOption) selectLanguage(option.dataset.mobileLangOption);
         setMobileLanguage(false);
       });
     });

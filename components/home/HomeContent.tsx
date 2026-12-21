@@ -8,11 +8,11 @@ export default function HomeContent() {
 <div className="hero-copy">
 <p className="eyebrow">THANOSQUITO X9 / THE ARTIFICIAL HOST</p>
 <h1 className="hero-title" id="hero-title">THINK LIKE A MOSQUITO.</h1>
-<p className="hero-subtitle">The Artificial Host.</p>
-<p className="hero-description">Rethinking mosquito control through the science of how mosquitoes find their hosts.</p>
+<p className="hero-subtitle">A New Generation of Outdoor Mosquito Control.</p>
+<p className="hero-description">Designed around how mosquitoes find their hosts, X9 combines host-inspired attraction signals with CO₂ captured directly from the air.</p>
 <div aria-label="Hero actions" className="hero-ctas">
 <a className="btn btn-primary" href="/products/">Explore X9</a>
-<a className="btn tq-wc-hero-order" href="/products/#contact">Order X9</a>
+<a className="btn tq-wc-hero-order" href="/products/#contact">Shop X9</a>
 </div>
 </div>
 <div aria-label="THANOSQUITO X9 deep gray and black product visual" className="hero-product">
