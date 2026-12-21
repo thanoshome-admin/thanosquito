@@ -42,6 +42,7 @@ export const HOME_EXPLORER_TRANSLATIONS: Record<string, HomeExplorerCopy> = {
       "3": {
         navName: "Capture & Maintenance",
         navDesc: "Designed for easy routine care.",
+        caption: "Removable & Washable Catch Container",
         detailTitle: "Easy to Care For.",
         detailDesc:
           "X9 is designed for straightforward routine maintenance. Simply remove, empty, and rinse the catch container, then allow it to dry before reinstalling. The lure and CO₂ capture module can be replaced separately.",
@@ -75,6 +76,7 @@ export const HOME_EXPLORER_TRANSLATIONS: Record<string, HomeExplorerCopy> = {
       "3": {
         navName: "Fang & Wartung",
         navDesc: "Entwickelt für unkomplizierte Pflege.",
+        caption: "Herausnehmbarer & abwaschbarer Fangbehälter",
         detailTitle: "Einfach zu pflegen.",
         detailDesc:
           "X9 ist für eine unkomplizierte Routinewartung ausgelegt. Nehmen Sie den Fangbehälter einfach heraus, leeren und spülen Sie ihn aus und lassen Sie ihn vor dem Wiedereinsetzen trocknen. Der Lockstoff und das CO₂-Erfassungsmodul lassen sich separat austauschen.",
@@ -108,6 +110,7 @@ export const HOME_EXPLORER_TRANSLATIONS: Record<string, HomeExplorerCopy> = {
       "3": {
         navName: "Capture & entretien",
         navDesc: "Conçu pour un entretien courant facile.",
+        caption: "Bac de collecte amovible et lavable",
         detailTitle: "Facile à entretenir.",
         detailDesc:
           "X9 est conçu pour un entretien courant simple. Il suffit de retirer, vider et rincer le bac de collecte, puis de le laisser sécher avant de le remettre en place. L’attractif et le module de capture de CO₂ peuvent être remplacés séparément.",
@@ -141,6 +144,7 @@ export const HOME_EXPLORER_TRANSLATIONS: Record<string, HomeExplorerCopy> = {
       "3": {
         navName: "Captura y mantenimiento",
         navDesc: "Diseñado para un cuidado sencillo.",
+        caption: "Depósito de captura extraíble y lavable",
         detailTitle: "Fácil de mantener.",
         detailDesc:
           "X9 está diseñado para un mantenimiento rutinario sencillo. Solo tienes que retirar, vaciar y enjuagar el depósito de captura, y dejarlo secar antes de volver a colocarlo. El atrayente y el módulo de captura de CO₂ se pueden sustituir por separado.",
@@ -174,6 +178,7 @@ export const HOME_EXPLORER_TRANSLATIONS: Record<string, HomeExplorerCopy> = {
       "3": {
         navName: "Vangst & onderhoud",
         navDesc: "Ontworpen voor eenvoudig dagelijks onderhoud.",
+        caption: "Uitneembaar & afwasbaar opvangbakje",
         detailTitle: "Eenvoudig te onderhouden.",
         detailDesc:
           "X9 is ontworpen voor eenvoudig routineonderhoud. Verwijder, leeg en spoel het opvangbakje af en laat het drogen voordat u het terugplaatst. Het lokmiddel en de CO₂-opvangmodule kunnen afzonderlijk worden vervangen.",
@@ -207,6 +212,7 @@ export const HOME_EXPLORER_TRANSLATIONS: Record<string, HomeExplorerCopy> = {
       "3": {
         navName: "Wyłapywanie i konserwacja",
         navDesc: "Zaprojektowany do łatwej pielęgnacji.",
+        caption: "Wyjmowany i zmywalny pojemnik zbiorczy",
         detailTitle: "Łatwy w utrzymaniu.",
         detailDesc:
           "X9 zaprojektowano z myślą o prostej rutynowej konserwacji. Wystarczy wyjąć, opróżnić i opłukać pojemnik zbiorczy, a następnie pozostawić go do wyschnięcia przed ponownym montażem. Wabik i moduł wychwytywania CO₂ można wymieniać osobno.",
@@ -240,6 +246,7 @@ export const HOME_EXPLORER_TRANSLATIONS: Record<string, HomeExplorerCopy> = {
       "3": {
         navName: "Fångst & underhåll",
         navDesc: "Utformad för enkel rutinmässig skötsel.",
+        caption: "Avtagbar & tvättbar uppsamlingsbehållare",
         detailTitle: "Enkel att sköta.",
         detailDesc:
           "X9 är utformad för enkelt löpande underhåll. Ta bara bort, töm och skölj uppsamlingsbehållaren och låt den torka innan du sätter tillbaka den. Lockmedlet och CO₂-upptagningsmodulen kan bytas ut separat.",
@@ -273,6 +280,7 @@ export const HOME_EXPLORER_TRANSLATIONS: Record<string, HomeExplorerCopy> = {
       "3": {
         navName: "Fangst og vedlikehold",
         navDesc: "Utformet for enkelt rutinemessig stell.",
+        caption: "Avtakbar og vaskbar oppsamlingsbeholder",
         detailTitle: "Enkel å ta vare på.",
         detailDesc:
           "X9 er utformet for enkelt rutinemessig vedlikehold. Bare ta ut, tøm og skyll oppsamlingsbeholderen, og la den tørke før den settes tilbake. Lokkemiddelet og CO₂-opptaksmodulen kan byttes ut separat.",
@@ -306,6 +314,7 @@ export const HOME_EXPLORER_TRANSLATIONS: Record<string, HomeExplorerCopy> = {
       "3": {
         navName: "Fangst og vedligeholdelse",
         navDesc: "Designet til nem daglig pleje.",
+        caption: "Aftagelig og vaskbar opsamlingsbeholder",
         detailTitle: "Nem at vedligeholde.",
         detailDesc:
           "X9 er designet til ligetil rutinemæssig vedligeholdelse. Du skal blot fjerne, tømme og skylle opsamlingsbeholderen og lade den tørre, før den sættes i igen. Lokkemidlet og CO₂-opsamlingsmodulet kan udskiftes separat.",

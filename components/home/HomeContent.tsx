@@ -439,7 +439,7 @@ export default function HomeContent() {
 <div className="x9-v7-detail-media">
 <img alt="Close-up of the THANOSQUITO X9 integrated display and four-button control panel on the top face" className="is-active" data-shot="1" decoding="async" height="1004" loading="lazy" src="/images/x9-control-panel.jpg" width="1000"/>
 <img alt="THANOSQUITO X9 integrated CO2 supply system three-stage schematic" data-shot="2" decoding="async" height="900" loading="lazy" src="/images/x9-co2-supply-system.jpg" width="1600"/>
-<img alt="Close-up of the illuminated purple capture chamber of THANOSQUITO X9" data-shot="3" decoding="async" height="1032" loading="lazy" src="/images/x9-capture-chamber.png" width="1200"/>
+<img alt="THANOSQUITO X9 removable and washable mosquito catch container" data-shot="3" decoding="async" height="768" loading="lazy" src="/images/x9-removable-catch-container.jpg" width="1024"/>
 </div>
 <p className="x9-v7-detail-cap" data-cap="2" hidden>CO₂ CAPTURE &amp; RELEASE</p>
 <h3 className="x9-v7-detail-title">Easy to Set Up. Easy to Use.</h3>
