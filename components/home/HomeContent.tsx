@@ -48,11 +48,11 @@ export default function HomeContent() {
 </header>
 <ul aria-label="Sensory cues" className="x9-bio-cues reveal">
 <li className="x9-bio-cue">
-<span aria-hidden="true" className="x9-bio-cue-icon"><svg fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.6" viewBox="0 0 24 24"><path d="M3 8.5h10.5a2.5 2.5 0 1 0-2.5-2.5"></path><path d="M3 12h14.5a2.5 2.5 0 1 1-2.5 2.5"></path><path d="M3 15.5h7.5a2 2 0 1 1-2 2"></path></svg></span>
+<span aria-hidden="true" className="x9-bio-cue-icon"><svg fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.6" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.1"></circle><circle cx="5.25" cy="15.9" r="2.3"></circle><circle cx="18.75" cy="8.1" r="2.3"></circle><path d="M7.7 16.04L10.13 14.64M6.35 13.71L8.78 12.31M13.87 9.36L16.3 7.96M15.22 11.69L17.65 10.29"></path></svg></span>
 <span className="x9-bio-cue-label" data-bio-cue="0">CO₂ (Breath)</span>
 </li>
 <li className="x9-bio-cue">
-<span aria-hidden="true" className="x9-bio-cue-icon"><svg fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.6" viewBox="0 0 24 24"><path d="M7.5 19c-1.2-2.2 1.2-4.2 0-6.5S6.3 8.2 7.5 5"></path><path d="M12 19c-1.2-2.2 1.2-4.2 0-6.5S10.8 8.2 12 5"></path><path d="M16.5 19c-1.2-2.2 1.2-4.2 0-6.5s-1.2-4.3 0-7.5"></path></svg></span>
+<span aria-hidden="true" className="x9-bio-cue-icon"><svg fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.6" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.1"></circle><path d="M12 6.4a5.6 5.6 0 0 1 5.3 3.8"></path><path d="M12 17.6a5.6 5.6 0 0 1-5.3-3.8"></path><path d="M4.2 7.6A9 9 0 0 1 11.2 3.1"></path><path d="M19.8 16.4A9 9 0 0 1 12.8 20.9"></path><circle cx="18.2" cy="6.2" fill="currentColor" r="1.1" stroke="none"></circle><circle cx="5.8" cy="17.8" fill="currentColor" r="1.1" stroke="none"></circle><circle cx="19.6" cy="12.2" fill="currentColor" r="0.9" stroke="none"></circle><circle cx="4.4" cy="11.8" fill="currentColor" r="0.9" stroke="none"></circle></svg></span>
 <span className="x9-bio-cue-label" data-bio-cue="1">Human Scent</span>
 </li>
 <li className="x9-bio-cue">
