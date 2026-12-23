@@ -75,7 +75,7 @@ export default function HomeContent() {
 <div className="x9-bio-part x9-bio-capture">
 <div className="x9-bio-capture-grid">
 <figure className="x9-bio-capture-figure reveal">
-<img alt="THANOSQUITO X9 negative-pressure airflow intake drawing mosquitoes into the capture chamber" decoding="async" height={768} loading="lazy" src="/images/s04-airflow-capture-v2-0.jpg" width={1024}/>
+<img alt="THANOSQUITO X9 negative-pressure airflow intake drawing mosquitoes into the capture chamber" decoding="async" height={864} loading="lazy" src="/images/s04-airflow-capture-v3-0.webp" width={1152}/>
 </figure>
 <div className="x9-bio-capture-copy reveal">
 <p className="x9-bio-eyebrow" data-bio-capture-eyebrow="">AIRFLOW CAPTURE</p>
