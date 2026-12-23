@@ -2227,6 +2227,15 @@
     .tq-page-home .x9-app-visual img[data-app-group="residential"] {
       object-position: center center;
     }
+    .tq-page-home .x9-app-visual img[data-app-shot="/images/x9-res-backyards-gardens.webp"] {
+      object-position: center 78%;
+    }
+    .tq-page-home .x9-app-visual img[data-app-shot="/images/x9-res-patios-decks.webp"] {
+      object-position: center 75%;
+    }
+    .tq-page-home .x9-app-visual img[data-app-shot="/images/x9-res-poolside-areas.webp"] {
+      object-position: center 86%;
+    }
     .tq-page-home .x9-app-visual img.is-active { opacity: 1; }
     .tq-page-home .x9-app-scenes {
       display: grid;
