@@ -24,10 +24,10 @@ export interface HomeApplicationsCopy {
   modes: Record<AppMode, AppModeCopy>;
 }
 
-const RES_BACKYARDS = "/images/x9-res-backyards-gardens.jpg";
-const RES_PATIOS = "/images/x9-res-patios-decks.jpg";
-const RES_POOLSIDE = "/images/x9-res-poolside-areas.jpg";
-const RES_DINING = "/images/x9-res-outdoor-dining.jpg";
+const RES_BACKYARDS = "/images/x9-res-backyards-gardens.webp";
+const RES_PATIOS = "/images/x9-res-patios-decks.webp";
+const RES_POOLSIDE = "/images/x9-res-poolside-areas.webp";
+const RES_DINING = "/images/x9-res-outdoor-dining.webp";
 const RES_GARDEN = "/images/x9-residential-garden.jpg";
 const RES_POOL = "/images/x9-poolside.jpg";
 const COM_PLAZA = "/images/x9-commercial-plaza.jpg";
