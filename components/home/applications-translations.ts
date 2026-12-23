@@ -28,10 +28,10 @@ const RES_BACKYARDS = "/images/x9-res-backyards-gardens.webp";
 const RES_PATIOS = "/images/x9-res-patios-decks.webp";
 const RES_POOLSIDE = "/images/x9-res-poolside-areas.webp";
 const RES_DINING = "/images/x9-res-outdoor-dining.webp";
-const RES_GARDEN = "/images/x9-residential-garden.jpg";
-const RES_POOL = "/images/x9-poolside.jpg";
-const COM_PLAZA = "/images/x9-commercial-plaza.jpg";
-const PUB_GREEN = "/images/x9-public-green-space.jpg";
+const COM_HOTELS = "/images/x9-com-hotels-resorts.webp";
+const COM_DINING = "/images/x9-com-outdoor-dining.webp";
+const COM_EVENTS = "/images/x9-com-event-venues.webp";
+const COM_LANDSCAPES = "/images/x9-com-landscapes.webp";
 
 export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy> = {
   en: {
@@ -86,26 +86,26 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           {
             num: "01",
             label: "Hotels & Resorts",
-            image: COM_PLAZA,
-            alt: "THANOSQUITO X9 in a modern commercial outdoor plaza environment"
+            image: COM_HOTELS,
+            alt: "THANOSQUITO X9 on a sunlit pale travertine terrace at a luxury resort infinity pool courtyard"
           },
           {
             num: "02",
             label: "Outdoor Dining",
-            image: RES_POOL,
-            alt: "THANOSQUITO X9 beside a modern poolside hospitality relaxation area"
+            image: COM_DINING,
+            alt: "THANOSQUITO X9 on a limestone courtyard terrace at an upscale outdoor restaurant at twilight"
           },
           {
             num: "03",
             label: "Event & Leisure Venues",
-            image: RES_GARDEN,
-            alt: "THANOSQUITO X9 integrated into an outdoor event and leisure venue"
+            image: COM_EVENTS,
+            alt: "THANOSQUITO X9 on a limestone event promenade beside a manicured lawn and hospitality pavilion"
           },
           {
             num: "04",
             label: "Commercial Landscapes",
-            image: PUB_GREEN,
-            alt: "THANOSQUITO X9 on an expansive lawn in a landscaped commercial green space"
+            image: COM_LANDSCAPES,
+            alt: "THANOSQUITO X9 on a modern architectural limestone plaza beside a dark-granite reflecting pool"
           }
         ],
         footTitle: "Planning an Outdoor Project?",
@@ -144,10 +144,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "Für Hotels, Resorts, Restaurants und gestaltete Gewerbeaußenbereiche, in denen das Gästeerlebnis zählt."
         ],
         scenes: [
-          { num: "01", label: "Hotels & Resorts", image: COM_PLAZA, alt: "THANOSQUITO X9 in gewerblicher Außenanlage" },
-          { num: "02", label: "Außengastronomie", image: RES_POOL, alt: "THANOSQUITO X9 im Pool- und Loungebereich" },
-          { num: "03", label: "Event- & Freizeitbereiche", image: RES_GARDEN, alt: "THANOSQUITO X9 in einem Event- und Freizeitbereich" },
-          { num: "04", label: "Gewerbeflächen", image: PUB_GREEN, alt: "THANOSQUITO X9 in weitläufiger Grünanlage" }
+          { num: "01", label: "Hotels & Resorts", image: COM_HOTELS, alt: "THANOSQUITO X9 in gewerblicher Außenanlage" },
+          { num: "02", label: "Außengastronomie", image: COM_DINING, alt: "THANOSQUITO X9 im Pool- und Loungebereich" },
+          { num: "03", label: "Event- & Freizeitbereiche", image: COM_EVENTS, alt: "THANOSQUITO X9 in einem Event- und Freizeitbereich" },
+          { num: "04", label: "Gewerbeflächen", image: COM_LANDSCAPES, alt: "THANOSQUITO X9 in weitläufiger Grünanlage" }
         ],
         footTitle: "Planen Sie ein Außenprojekt?",
         footSub: "Besprechen Sie die Anforderungen Ihres Standorts mit unserem Team.",
@@ -185,10 +185,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "Pour les hôtels, resorts, restaurants et espaces commerciaux paysagers où l’expérience client est essentielle."
         ],
         scenes: [
-          { num: "01", label: "Hôtels & resorts", image: COM_PLAZA, alt: "THANOSQUITO X9 sur une place commerciale moderne" },
-          { num: "02", label: "Restauration extérieure", image: RES_POOL, alt: "THANOSQUITO X9 près d’une piscine d’hôtel" },
-          { num: "03", label: "Lieux d’événements & loisirs", image: RES_GARDEN, alt: "THANOSQUITO X9 dans un lieu d’événements et de loisirs" },
-          { num: "04", label: "Espaces verts pros", image: PUB_GREEN, alt: "THANOSQUITO X9 dans un parc commercial" }
+          { num: "01", label: "Hôtels & resorts", image: COM_HOTELS, alt: "THANOSQUITO X9 sur une place commerciale moderne" },
+          { num: "02", label: "Restauration extérieure", image: COM_DINING, alt: "THANOSQUITO X9 près d’une piscine d’hôtel" },
+          { num: "03", label: "Lieux d’événements & loisirs", image: COM_EVENTS, alt: "THANOSQUITO X9 dans un lieu d’événements et de loisirs" },
+          { num: "04", label: "Espaces verts pros", image: COM_LANDSCAPES, alt: "THANOSQUITO X9 dans un parc commercial" }
         ],
         footTitle: "Un projet extérieur en préparation ?",
         footSub: "Échangez avec notre équipe sur les besoins de votre site.",
@@ -226,10 +226,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "Para hoteles, resorts, restaurantes y espacios comerciales ajardinados donde la experiencia del huésped es prioritaria."
         ],
         scenes: [
-          { num: "01", label: "Hoteles y resorts", image: COM_PLAZA, alt: "THANOSQUITO X9 en una plaza comercial" },
-          { num: "02", label: "Restauración exterior", image: RES_POOL, alt: "THANOSQUITO X9 en zona de piscina comercial" },
-          { num: "03", label: "Espacios de eventos y ocio", image: RES_GARDEN, alt: "THANOSQUITO X9 en un espacio de eventos y ocio" },
-          { num: "04", label: "Paisajes comerciales", image: PUB_GREEN, alt: "THANOSQUITO X9 en zona verde comercial" }
+          { num: "01", label: "Hoteles y resorts", image: COM_HOTELS, alt: "THANOSQUITO X9 en una plaza comercial" },
+          { num: "02", label: "Restauración exterior", image: COM_DINING, alt: "THANOSQUITO X9 en zona de piscina comercial" },
+          { num: "03", label: "Espacios de eventos y ocio", image: COM_EVENTS, alt: "THANOSQUITO X9 en un espacio de eventos y ocio" },
+          { num: "04", label: "Paisajes comerciales", image: COM_LANDSCAPES, alt: "THANOSQUITO X9 en zona verde comercial" }
         ],
         footTitle: "¿Planificando un proyecto exterior?",
         footSub: "Consulta las necesidades de control de mosquitos de tu espacio con nuestro equipo.",
@@ -267,10 +267,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "Voor hotels, resorts, restaurants en verzorgde commerciële buitenruimtes waar de gastbeleving centraal staat."
         ],
         scenes: [
-          { num: "01", label: "Hotels & resorts", image: COM_PLAZA, alt: "THANOSQUITO X9 op een commercieel plein" },
-          { num: "02", label: "Buiten dineren", image: RES_POOL, alt: "THANOSQUITO X9 bij een hospitality-zwembad" },
-          { num: "03", label: "Evenement- & recreatielocaties", image: RES_GARDEN, alt: "THANOSQUITO X9 op een evenement- en recreatielocatie" },
-          { num: "04", label: "Zakelijke tuinen", image: PUB_GREEN, alt: "THANOSQUITO X9 op een commercieel terrein" }
+          { num: "01", label: "Hotels & resorts", image: COM_HOTELS, alt: "THANOSQUITO X9 op een commercieel plein" },
+          { num: "02", label: "Buiten dineren", image: COM_DINING, alt: "THANOSQUITO X9 bij een hospitality-zwembad" },
+          { num: "03", label: "Evenement- & recreatielocaties", image: COM_EVENTS, alt: "THANOSQUITO X9 op een evenement- en recreatielocatie" },
+          { num: "04", label: "Zakelijke tuinen", image: COM_LANDSCAPES, alt: "THANOSQUITO X9 op een commercieel terrein" }
         ],
         footTitle: "Een buitenproject in de planning?",
         footSub: "Bespreek de behoeften voor muggenbestrijding op uw locatie met ons team.",
@@ -308,10 +308,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "Dla hoteli, kurortów, restauracji i zagospodarowanych przestrzeni komercyjnych, gdzie liczy się komfort gości."
         ],
         scenes: [
-          { num: "01", label: "Hotele i kurorty", image: COM_PLAZA, alt: "THANOSQUITO X9 na placu komercyjnym" },
-          { num: "02", label: "Strefy gastronomiczne", image: RES_POOL, alt: "THANOSQUITO X9 przy basenie hotelowym" },
-          { num: "03", label: "Obiekty eventowe i rekreacyjne", image: RES_GARDEN, alt: "THANOSQUITO X9 w obiekcie eventowym i rekreacyjnym" },
-          { num: "04", label: "Tereny komercyjne", image: PUB_GREEN, alt: "THANOSQUITO X9 na terenie zielonym" }
+          { num: "01", label: "Hotele i kurorty", image: COM_HOTELS, alt: "THANOSQUITO X9 na placu komercyjnym" },
+          { num: "02", label: "Strefy gastronomiczne", image: COM_DINING, alt: "THANOSQUITO X9 przy basenie hotelowym" },
+          { num: "03", label: "Obiekty eventowe i rekreacyjne", image: COM_EVENTS, alt: "THANOSQUITO X9 w obiekcie eventowym i rekreacyjnym" },
+          { num: "04", label: "Tereny komercyjne", image: COM_LANDSCAPES, alt: "THANOSQUITO X9 na terenie zielonym" }
         ],
         footTitle: "Planujesz projekt na zewnątrz?",
         footSub: "Omów potrzeby swojego obiektu w zakresie ochrony przed komarami z naszym zespołem.",
@@ -349,10 +349,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "För hotell, resorter, restauranger och anlagda kommersiella miljöer där gästupplevelsen är avgörande."
         ],
         scenes: [
-          { num: "01", label: "Hotell & resorter", image: COM_PLAZA, alt: "THANOSQUITO X9 på kommersiell plats" },
-          { num: "02", label: "Uteserveringar", image: RES_POOL, alt: "THANOSQUITO X9 vid hotellpool" },
-          { num: "03", label: "Event- & fritidsmiljöer", image: RES_GARDEN, alt: "THANOSQUITO X9 i en event- och fritidsmiljö" },
-          { num: "04", label: "Kommersiella ytor", image: PUB_GREEN, alt: "THANOSQUITO X9 på kommersiell grönyta" }
+          { num: "01", label: "Hotell & resorter", image: COM_HOTELS, alt: "THANOSQUITO X9 på kommersiell plats" },
+          { num: "02", label: "Uteserveringar", image: COM_DINING, alt: "THANOSQUITO X9 vid hotellpool" },
+          { num: "03", label: "Event- & fritidsmiljöer", image: COM_EVENTS, alt: "THANOSQUITO X9 i en event- och fritidsmiljö" },
+          { num: "04", label: "Kommersiella ytor", image: COM_LANDSCAPES, alt: "THANOSQUITO X9 på kommersiell grönyta" }
         ],
         footTitle: "Planerar du ett utomhusprojekt?",
         footSub: "Diskutera din anläggnings behov av myggkontroll med vårt team.",
@@ -390,10 +390,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "For hoteller, resorter, restauranter og kommersielle uteområder der gjesteopplevelsen er viktig."
         ],
         scenes: [
-          { num: "01", label: "Hoteller & resorter", image: COM_PLAZA, alt: "THANOSQUITO X9 på kommersiell plass" },
-          { num: "02", label: "Uteservering", image: RES_POOL, alt: "THANOSQUITO X9 ved hotellbasseng" },
-          { num: "03", label: "Event- og fritidsområder", image: RES_GARDEN, alt: "THANOSQUITO X9 i et event- og fritidsområde" },
-          { num: "04", label: "Kommersielle anlegg", image: PUB_GREEN, alt: "THANOSQUITO X9 i grøntanlegg" }
+          { num: "01", label: "Hoteller & resorter", image: COM_HOTELS, alt: "THANOSQUITO X9 på kommersiell plass" },
+          { num: "02", label: "Uteservering", image: COM_DINING, alt: "THANOSQUITO X9 ved hotellbasseng" },
+          { num: "03", label: "Event- og fritidsområder", image: COM_EVENTS, alt: "THANOSQUITO X9 i et event- og fritidsområde" },
+          { num: "04", label: "Kommersielle anlegg", image: COM_LANDSCAPES, alt: "THANOSQUITO X9 i grøntanlegg" }
         ],
         footTitle: "Planlegger du et utendørsprosjekt?",
         footSub: "Diskuter stedets behov for myggkontroll med teamet vårt.",
@@ -431,10 +431,10 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
           "Til hoteller, resorts, restauranter og erhvervsarealer, hvor gæsteoplevelsen er i fokus."
         ],
         scenes: [
-          { num: "01", label: "Hoteller & resorts", image: COM_PLAZA, alt: "THANOSQUITO X9 på kommerciel plads" },
-          { num: "02", label: "Udeservering", image: RES_POOL, alt: "THANOSQUITO X9 ved hotelpool" },
-          { num: "03", label: "Event- og fritidssteder", image: RES_GARDEN, alt: "THANOSQUITO X9 på et event- og fritidssted" },
-          { num: "04", label: "Erhvervslandskaber", image: PUB_GREEN, alt: "THANOSQUITO X9 i grønt erhvervsområde" }
+          { num: "01", label: "Hoteller & resorts", image: COM_HOTELS, alt: "THANOSQUITO X9 på kommerciel plads" },
+          { num: "02", label: "Udeservering", image: COM_DINING, alt: "THANOSQUITO X9 ved hotelpool" },
+          { num: "03", label: "Event- og fritidssteder", image: COM_EVENTS, alt: "THANOSQUITO X9 på et event- og fritidssted" },
+          { num: "04", label: "Erhvervslandskaber", image: COM_LANDSCAPES, alt: "THANOSQUITO X9 i grønt erhvervsområde" }
         ],
         footTitle: "Planlægger du et udendørsprojekt?",
         footSub: "Tal med vores team om dit steds behov for myggebekæmpelse.",
