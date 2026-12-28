@@ -6,6 +6,7 @@ import { HOME_PRODUCT_INTRO_TRANSLATIONS } from "./product-intro-translations";
 import { HOME_BIOMIMETIC_TRANSLATIONS } from "./biomimetic-translations";
 import { HOME_EXPLORER_TRANSLATIONS } from "./explorer-translations";
 import { HOME_APPLICATIONS_TRANSLATIONS, type AppMode } from "./applications-translations";
+import { HOME_EARLY_EXPERIENCES_TRANSLATIONS } from "./early-experiences-translations";
 
 type Cleanup = () => void;
 
@@ -228,6 +229,23 @@ export default function useSiteInteractions() {
         });
         syncExplorerFeature(currentFeatureId);
       }
+
+      const expCopy =
+        HOME_EARLY_EXPERIENCES_TRANSLATIONS[code] ?? HOME_EARLY_EXPERIENCES_TRANSLATIONS.en;
+      const expEyebrow = document.querySelector<HTMLElement>("[data-exp-eyebrow]");
+      const expTitle = document.querySelector<HTMLElement>("[data-exp-title]");
+      const expDesc = document.querySelector<HTMLElement>("[data-exp-desc]");
+      const expNote = document.querySelector<HTMLElement>("[data-exp-note]");
+      if (expEyebrow) expEyebrow.textContent = expCopy.eyebrow;
+      if (expTitle) expTitle.textContent = expCopy.title;
+      if (expDesc) expDesc.textContent = expCopy.description;
+      if (expNote) expNote.textContent = expCopy.previewNote;
+      expCopy.items.forEach((item, index) => {
+        const titleEl = document.querySelector<HTMLElement>(`[data-exp-card-title="${index}"]`);
+        const bodyEl = document.querySelector<HTMLElement>(`[data-exp-card-body="${index}"]`);
+        if (titleEl) titleEl.textContent = item.title;
+        if (bodyEl) bodyEl.textContent = item.body;
+      });
 
       renderApplications();
     };
