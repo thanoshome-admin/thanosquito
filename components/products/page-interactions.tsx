@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { PRODUCT_FAQ_TRANSLATIONS } from "./faq-translations";
+import { X9_SPEC_TRANSLATIONS } from "../../lib/x9-spec-translations";
 
 export function PageInteractions() {
   useEffect(() => {
@@ -95,6 +96,18 @@ export function PageInteractions() {
             if (answer) answer.style.maxHeight = `${answer.scrollHeight}px`;
           }
         });
+
+      const localizedSpec = X9_SPEC_TRANSLATIONS[code] ?? X9_SPEC_TRANSLATIONS.en;
+      const specEnergyLabel = document.querySelector<HTMLElement>("[data-spec-energy-label]");
+      const specEnergyVal = document.querySelector<HTMLElement>("[data-spec-energy-val]");
+      const specCoverageLabel = document.querySelector<HTMLElement>("[data-spec-coverage-label]");
+      const specCoverageVal = document.querySelector<HTMLElement>("[data-spec-coverage-val]");
+      const specCoverageFootnote = document.querySelector<HTMLElement>("[data-spec-coverage-footnote]");
+      if (specEnergyLabel) specEnergyLabel.textContent = localizedSpec.dailyEnergyLabel;
+      if (specEnergyVal) specEnergyVal.textContent = localizedSpec.dailyEnergyValue;
+      if (specCoverageLabel) specCoverageLabel.textContent = localizedSpec.coverageLabel;
+      if (specCoverageVal) specCoverageVal.textContent = localizedSpec.coverageValue;
+      if (specCoverageFootnote) specCoverageFootnote.textContent = localizedSpec.coverageFootnote;
     };
 
     on(desktopToggle ?? null, "click", (event) => {

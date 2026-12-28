@@ -36,7 +36,7 @@ export default function PracticalOperation() {
             <p>Values as stated in the THANOSQUITO X9 product documentation.</p>
           </div>
           <dl className="tx9-spec-table">
-            <div className="tx9-spec-cell"><dt>Rated Power</dt><dd>350 W</dd></div>
+            <div className="tx9-spec-cell"><dt data-tech-energy-label="">Daily Energy Use</dt><dd data-tech-energy-val="">Approx. 2 kWh/day</dd></div>
             <div className="tx9-spec-cell"><dt>Rated Voltage</dt><dd>48 V</dd></div>
             <div className="tx9-spec-cell"><dt>Water Resistance</dt><dd>IPX4</dd></div>
             <div className="tx9-spec-cell"><dt>Net Weight</dt><dd>23 kg</dd></div>

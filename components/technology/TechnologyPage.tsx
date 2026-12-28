@@ -11,6 +11,7 @@ import CaptureMechanism from "./sections/CaptureMechanism";
 import PracticalOperation from "./sections/PracticalOperation";
 import IntegratedSystem from "./sections/IntegratedSystem";
 import FinalCta from "./sections/FinalCta";
+import { X9_SPEC_TRANSLATIONS } from "../../lib/x9-spec-translations";
 
 export default function TechnologyPage() {
   useEffect(() => {
@@ -25,62 +26,95 @@ export default function TechnologyPage() {
     };
 
     const desktopSelector = document.querySelector<HTMLElement>("[data-lang-selector]");
-    if (desktopSelector) {
-      const toggle = desktopSelector.querySelector<HTMLButtonElement>(".lang-selector-toggle");
-      const options = desktopSelector.querySelectorAll<HTMLButtonElement>(".lang-option");
-      if (toggle) {
-        const setOpen = (open: boolean) => {
-          desktopSelector.classList.toggle("is-open", open);
-          toggle.setAttribute("aria-expanded", String(open));
-        };
-        const onToggle = (event: Event) => {
-          event.stopPropagation();
-          setOpen(!desktopSelector.classList.contains("is-open"));
-        };
-        const onDocumentClick = (event: Event) => {
-          if (event.target instanceof Node && !desktopSelector.contains(event.target)) {
-            setOpen(false);
-          }
-        };
-        const onEscape = (event: Event) => {
-          if ((event as KeyboardEvent).key === "Escape") {
-            setOpen(false);
-            toggle.focus();
-          }
-        };
-        listen(toggle, "click", onToggle);
-        options.forEach((option) => {
-          listen(option, "click", (event) => {
-            event.stopPropagation();
-            setOpen(false);
-          });
-        });
-        listen(document, "click", onDocumentClick);
-        listen(document, "keydown", onEscape);
+    const desktopToggle = desktopSelector?.querySelector<HTMLButtonElement>(".lang-selector-toggle");
+    const desktopOptions = Array.from(desktopSelector?.querySelectorAll<HTMLButtonElement>(".lang-option") ?? []);
+    const mobileLanguage = document.querySelector<HTMLElement>("[data-mobile-lang]");
+    const mobileLanguageToggle = mobileLanguage?.querySelector<HTMLButtonElement>(".mobile-lang-toggle");
+    const mobileLanguageOptions = Array.from(mobileLanguage?.querySelectorAll<HTMLButtonElement>(".mobile-lang-option") ?? []);
+    const mobileLanguageCurrent = mobileLanguage?.querySelector<HTMLElement>(".mobile-lang-current");
+
+    const setDesktopLanguageOpen = (open: boolean) => {
+      desktopSelector?.classList.toggle("is-open", open);
+      desktopToggle?.setAttribute("aria-expanded", String(open));
+    };
+
+    const setMobileLanguageOpen = (open: boolean) => {
+      mobileLanguage?.classList.toggle("is-open", open);
+      mobileLanguageToggle?.setAttribute("aria-expanded", String(open));
+    };
+
+    const selectLanguage = (code: string) => {
+      const label = code.toUpperCase();
+      desktopOptions.forEach((option) => {
+        const current = option.dataset.lang === code;
+        option.classList.toggle("is-current", current);
+        if (current) option.setAttribute("aria-current", "true");
+        else option.removeAttribute("aria-current");
+      });
+      mobileLanguageOptions.forEach((option) => {
+        const current = option.dataset.mobileLangOption === code;
+        option.classList.toggle("is-current", current);
+        if (current) option.setAttribute("aria-current", "true");
+        else option.removeAttribute("aria-current");
+      });
+      if (desktopToggle?.firstChild) {
+        desktopToggle.firstChild.textContent = `${label} `;
       }
+      if (mobileLanguageCurrent) mobileLanguageCurrent.textContent = label;
+
+      const localizedSpec = X9_SPEC_TRANSLATIONS[code] ?? X9_SPEC_TRANSLATIONS.en;
+      const energyLabel = document.querySelector<HTMLElement>("[data-tech-energy-label]");
+      const energyVal = document.querySelector<HTMLElement>("[data-tech-energy-val]");
+      if (energyLabel) energyLabel.textContent = localizedSpec.dailyEnergyLabel;
+      if (energyVal) energyVal.textContent = localizedSpec.dailyEnergyValue;
+    };
+
+    if (desktopSelector && desktopToggle) {
+      const onToggle = (event: Event) => {
+        event.stopPropagation();
+        setDesktopLanguageOpen(!desktopSelector.classList.contains("is-open"));
+      };
+      const onDocumentClick = (event: Event) => {
+        if (event.target instanceof Node && !desktopSelector.contains(event.target)) {
+          setDesktopLanguageOpen(false);
+        }
+      };
+      const onEscape = (event: Event) => {
+        if ((event as KeyboardEvent).key === "Escape") {
+          setDesktopLanguageOpen(false);
+          desktopToggle.focus();
+        }
+      };
+      listen(desktopToggle, "click", onToggle);
+      desktopOptions.forEach((option) => {
+        listen(option, "click", (event) => {
+          event.stopPropagation();
+          if (option.dataset.lang) selectLanguage(option.dataset.lang);
+          setDesktopLanguageOpen(false);
+        });
+      });
+      listen(document, "click", onDocumentClick);
+      listen(document, "keydown", onEscape);
     }
 
-    const mobileLanguage = document.querySelector<HTMLElement>("[data-mobile-lang]");
-    if (mobileLanguage) {
-      const toggle = mobileLanguage.querySelector<HTMLButtonElement>(".mobile-lang-toggle");
-      if (toggle) {
-        const setOpen = (open: boolean) => {
-          mobileLanguage.classList.toggle("is-open", open);
-          toggle.setAttribute("aria-expanded", String(open));
-        };
-        listen(toggle, "click", (event) => {
+    if (mobileLanguage && mobileLanguageToggle) {
+      listen(mobileLanguageToggle, "click", (event) => {
+        event.stopPropagation();
+        setMobileLanguageOpen(!mobileLanguage.classList.contains("is-open"));
+      });
+      mobileLanguageOptions.forEach((option) => {
+        listen(option, "click", (event) => {
           event.stopPropagation();
-          setOpen(!mobileLanguage.classList.contains("is-open"));
+          const code = option.dataset.mobileLangOption;
+          if (code) selectLanguage(code);
+          setMobileLanguageOpen(false);
         });
-        mobileLanguage.querySelectorAll<HTMLButtonElement>(".mobile-lang-option").forEach((option) => {
-          listen(option, "click", (event) => event.stopPropagation());
-        });
-        listen(document, "click", (event) => {
-          if (event.target instanceof Node && !mobileLanguage.contains(event.target)) {
-            setOpen(false);
-          }
-        });
-      }
+      });
+      listen(document, "click", (event) => {
+        if (event.target instanceof Node && !mobileLanguage.contains(event.target)) {
+          setMobileLanguageOpen(false);
+        }
+      });
     }
 
     const menuButton = document.querySelector<HTMLButtonElement>(".menu-toggle");

@@ -14,14 +14,14 @@ const html = `<section aria-labelledby="pm-specs-title" class="pm pm-specs" id="
 <div class="pm-specs-table-wrap">
 <table class="pm-specs-table">
 <tbody>
-<tr><th scope="row">Rated Power</th><td>350 W</td></tr>
+<tr><th data-spec-energy-label="" scope="row">Daily Energy Use</th><td data-spec-energy-val="">Approx. 2 kWh/day</td></tr>
 <tr><th scope="row">Rated Voltage</th><td>48 V</td></tr>
 <tr><th scope="row">Water Resistance</th><td>IPX4</td></tr>
 <tr><th scope="row">Net Weight</th><td>23 kg</td></tr>
 <tr><th scope="row">Dimensions (W × D × H)</th><td>300 × 300 × 868 mm</td></tr>
 <tr><th scope="row">CO₂ Capture Module</th><td>12-Month Replacement Interval*</td></tr>
 <tr><th scope="row">External Gas Supply</th><td>Not Required</td></tr>
-<tr><th scope="row">Stated Coverage Area</th><td>Up to 750 m²**</td></tr>
+<tr><th data-spec-coverage-label="" scope="row">Stated Coverage Area</th><td data-spec-coverage-val="">Approx. 8,000 sq. ft. (750 m²)**</td></tr>
 </tbody>
 </table>
 <!-- Datasheet download entry point: hidden until the official PDF URL is confirmed.
@@ -33,7 +33,7 @@ const html = `<section aria-labelledby="pm-specs-title" class="pm pm-specs" id="
 </div>
 <div class="pm-specs-footnotes">
 <p>*The replacement interval is based on the current product specification and is subject to the manufacturer's maintenance guidance.</p>
-<p>**Coverage depends on mosquito species, placement, and environmental conditions. The stated coverage area requires supporting validation before publication as a verified performance claim.</p>
+<p data-spec-coverage-footnote="">**Coverage depends on mosquito species, placement, and environmental conditions. The stated coverage area requires supporting validation before publication as a verified performance claim.</p>
 </div>
 </div>
 </section>`;
