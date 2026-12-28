@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { PRODUCT_FAQ_TRANSLATIONS } from "./faq-translations";
+import { PRODUCT_HERO_CTA_TRANSLATIONS } from "./hero-cta-translations";
 import { X9_SPEC_TRANSLATIONS } from "../../lib/x9-spec-translations";
 
 export function PageInteractions() {
@@ -108,7 +109,32 @@ export function PageInteractions() {
       if (specCoverageLabel) specCoverageLabel.textContent = localizedSpec.coverageLabel;
       if (specCoverageVal) specCoverageVal.textContent = localizedSpec.coverageValue;
       if (specCoverageFootnote) specCoverageFootnote.textContent = localizedSpec.coverageFootnote;
+
+      const heroCta = document.querySelector<HTMLElement>("[data-pxh-cta]");
+      if (heroCta) {
+        heroCta.textContent =
+          PRODUCT_HERO_CTA_TRANSLATIONS[code] ?? PRODUCT_HERO_CTA_TRANSLATIONS.en;
+      }
     };
+
+    const heroCtaLink = document.querySelector<HTMLAnchorElement>("[data-pxh-cta]");
+    on(heroCtaLink, "click", (event) => {
+      const target = document.getElementById("order-x9");
+      if (!target) return;
+      event.preventDefault();
+      const headerHeight =
+        document.querySelector(".site-header")?.getBoundingClientRect().height ?? 77;
+      const top = Math.max(
+        0,
+        target.getBoundingClientRect().top + window.scrollY - headerHeight,
+      );
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({
+        top,
+        behavior: reducedMotion ? "auto" : "smooth",
+      });
+      window.history.replaceState(null, "", "#order-x9");
+    });
 
     on(desktopToggle ?? null, "click", (event) => {
       event.stopPropagation();

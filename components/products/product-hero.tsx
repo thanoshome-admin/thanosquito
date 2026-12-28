@@ -6,6 +6,9 @@ const html = `<section aria-labelledby="pxh-title" class="pxh" id="top">
 <h1 class="pxh-title" id="pxh-title">THANOSQUITO X9</h1>
 <p class="pxh-subtitle">A New Form of Mosquito Control.</p>
 <p class="pxh-desc">An integrated outdoor mosquito capture system, designed around host-seeking behavior and engineered for everyday use.</p>
+<div class="pxh-actions">
+<a class="btn btn-primary pxh-cta" data-pxh-cta="" href="#order-x9">Buy Now</a>
+</div>
 <div class="pxh-stage">
 <div class="pxh-product-wrap">
 <div aria-hidden="true" class="pxh-glow"></div>
