@@ -9,215 +9,205 @@ export interface HomeEarlyExperiencesCopy {
   title: string;
   description: string;
   items: [EarlyExperienceItem, EarlyExperienceItem, EarlyExperienceItem];
-  previewNote: string;
 }
 
 export const HOME_EARLY_EXPERIENCES_TRANSLATIONS: Record<string, HomeEarlyExperiencesCopy> = {
   en: {
-    eyebrow: "EARLY USER EXPERIENCES",
-    title: "Early Experiences with X9.",
-    description: "Real-world perspectives on a different approach to outdoor mosquito control.",
+    eyebrow: "THE X9 EXPERIENCE",
+    title: "Experience the Difference.",
+    description: "A different approach to mosquito control, designed around everyday outdoor living.",
     items: [
       {
         num: "01",
         title: "Mosquito Capture",
-        body: "Being able to see the mosquitoes collected inside the unit makes it easier to understand how the system works."
+        body: "See what X9 captures. The collection chamber makes it easy to check captured mosquitoes and observe the system in action."
       },
       {
         num: "02",
         title: "Setup & Everyday Use",
-        body: "The setup process is straightforward, and the controls are easy to understand, making X9 simple to incorporate into an outdoor routine."
+        body: "From initial setup to everyday operation, X9 is designed to fit naturally into your outdoor routine, with intuitive controls and straightforward maintenance."
       },
       {
         num: "03",
         title: "Life Without Gas Tanks",
-        body: "Not having to purchase, store, or replace external gas tanks makes managing the system much more convenient."
+        body: "No external gas tanks to purchase, store, or replace. An integrated CO₂ supply simplifies everyday operation."
       }
-    ],
-    previewNote: "Preview sample content — to be replaced with verified early trial feedback prior to launch."
+    ]
   },
   de: {
-    eyebrow: "ERSTE NUTZERERFAHRUNGEN",
-    title: "Erste Erfahrungen mit X9.",
-    description: "Eindrücke aus der Praxis zu einem neuen Ansatz der Mückenbekämpfung im Freien.",
+    eyebrow: "DAS X9-ERLEBNIS",
+    title: "Erleben Sie den Unterschied.",
+    description: "Ein neuer Ansatz zur Mückenbekämpfung, entwickelt für den Alltag im Freien.",
     items: [
       {
         num: "01",
         title: "Mückenfang",
-        body: "Die im Gerät gesammelten Mücken sehen zu können, macht die Funktionsweise des Systems leichter nachvollziehbar."
+        body: "Sehen Sie, was X9 einfängt. In der Auffangkammer lassen sich gefangene Mücken einfach überprüfen und die Arbeit des Systems direkt beobachten."
       },
       {
         num: "02",
         title: "Aufbau & Alltagsnutzung",
-        body: "Die Einrichtung ist unkompliziert und die Bedienung leicht verständlich, sodass sich X9 mühelos in den Alltag im Freien integrieren lässt."
+        body: "Vom ersten Aufbau bis zum täglichen Betrieb fügt sich X9 mit intuitiver Bedienung und unkomplizierter Pflege ganz natürlich in Ihren Alltag im Freien ein."
       },
       {
         num: "03",
         title: "Ohne Gasflaschen",
-        body: "Keine externen Gasflaschen kaufen, lagern oder austauschen zu müssen, macht den Umgang mit dem System deutlich komfortabler."
+        body: "Keine externen Gasflaschen zum Kaufen, Lagern oder Austauschen. Eine integrierte CO₂-Versorgung vereinfacht den täglichen Betrieb."
       }
-    ],
-    previewNote: "Vorschau-Beispielinhalt — wird vor dem offiziellen Start durch geprüfte Rückmeldungen aus dem Frühtest ersetzt."
+    ]
   },
   fr: {
-    eyebrow: "PREMIERS RETOURS D’UTILISATEURS",
-    title: "Premières expériences avec X9.",
-    description: "Des retours concrets sur une approche différente de la lutte anti-moustiques en extérieur.",
+    eyebrow: "L’EXPÉRIENCE X9",
+    title: "Découvrez la différence.",
+    description: "Une approche différente de la lutte anti-moustiques, pensée pour la vie en plein air au quotidien.",
     items: [
       {
         num: "01",
         title: "Capture des moustiques",
-        body: "Pouvoir voir les moustiques recueillis à l’intérieur de l’appareil permet de mieux comprendre le fonctionnement du système."
+        body: "Voyez ce que X9 capture. La chambre de collecte permet de vérifier facilement les moustiques capturés et d’observer le système en action."
       },
       {
         num: "02",
         title: "Installation & usage quotidien",
-        body: "L’installation est simple et les commandes sont intuitives, ce qui permet d’intégrer facilement X9 à une routine extérieure."
+        body: "De la première installation à l’utilisation quotidienne, X9 s’intègre naturellement à votre routine extérieure grâce à des commandes intuitives et un entretien simple."
       },
       {
         num: "03",
         title: "Sans bouteilles de gaz",
-        body: "Ne pas avoir à acheter, stocker ni remplacer de bouteilles de gaz externes rend la gestion du système bien plus pratique."
+        body: "Plus besoin d’acheter, de stocker ni de remplacer des bouteilles de gaz externes. Une alimentation intégrée en CO₂ simplifie le fonctionnement quotidien."
       }
-    ],
-    previewNote: "Contenu d’exemple en aperçu — à remplacer par des retours d’essai vérifiés avant le lancement."
+    ]
   },
   es: {
-    eyebrow: "PRIMERAS EXPERIENCIAS",
-    title: "Primeras experiencias con X9.",
-    description: "Perspectivas reales sobre un enfoque diferente para el control de mosquitos en exteriores.",
+    eyebrow: "LA EXPERIENCIA X9",
+    title: "Experimenta la diferencia.",
+    description: "Un enfoque diferente para el control de mosquitos, diseñado para la vida diaria al aire libre.",
     items: [
       {
         num: "01",
         title: "Captura de mosquitos",
-        body: "Poder ver los mosquitos recogidos en el interior del equipo facilita comprender cómo funciona el sistema."
+        body: "Mira lo que captura X9. La cámara de recolección facilita comprobar los mosquitos atrapados y observar el sistema en funcionamiento."
       },
       {
         num: "02",
         title: "Instalación y uso diario",
-        body: "El proceso de instalación es sencillo y los controles son fáciles de entender, lo que permite integrar X9 fácilmente en la rutina exterior."
+        body: "Desde la instalación inicial hasta el uso cotidiano, X9 está diseñado para integrarse de forma natural en tu rutina exterior, con controles intuitivos y un mantenimiento sencillo."
       },
       {
         num: "03",
         title: "Vida sin bombonas de gas",
-        body: "No tener que comprar, almacenar ni sustituir bombonas de gas externas hace que gestionar el sistema sea mucho más cómodo."
+        body: "Sin bombonas de gas externas que comprar, almacenar ni sustituir. Un suministro integrado de CO₂ simplifica la operación diaria."
       }
-    ],
-    previewNote: "Contenido de ejemplo en vista previa — se sustituirá por opiniones verificadas de pruebas iniciales antes del lanzamiento."
+    ]
   },
   nl: {
-    eyebrow: "EERSTE GEBRUIKERSERVARINGEN",
-    title: "Eerste ervaringen met X9.",
-    description: "Praktijkervaringen met een andere aanpak van muggenbestrijding buitenshuis.",
+    eyebrow: "DE X9-ERVARING",
+    title: "Ervaar het verschil.",
+    description: "Een andere aanpak van muggenbestrijding, ontworpen rond het dagelijkse buitenleven.",
     items: [
       {
         num: "01",
         title: "Muggenvangst",
-        body: "De gevangen muggen in het apparaat kunnen zien, maakt het eenvoudiger om te begrijpen hoe het systeem werkt."
+        body: "Zie wat X9 vangt. De opvangkamer maakt het eenvoudig om gevangen muggen te controleren en het systeem in werking te zien."
       },
       {
         num: "02",
         title: "Installatie & dagelijks gebruik",
-        body: "De installatie is overzichtelijk en de bediening is eenvoudig te begrijpen, waardoor X9 moeiteloos past in het dagelijkse buitenleven."
+        body: "Van de eerste installatie tot het dagelijkse gebruik past X9 van nature in uw buitenroutine, met intuïtieve bediening en eenvoudig onderhoud."
       },
       {
         num: "03",
         title: "Leven zonder gasflessen",
-        body: "Geen externe gasflessen hoeven te kopen, op te slaan of te vervangen maakt het beheer van het systeem een stuk praktischer."
+        body: "Geen externe gasflessen meer om te kopen, op te slaan of te vervangen. Een geïntegreerde CO₂-toevoer vereenvoudigt het dagelijkse gebruik."
       }
-    ],
-    previewNote: "Voorbeeldinhoud voor voorvertoning — wordt vóór de lancering vervangen door geverifieerde feedback uit de eerste testfase."
+    ]
   },
   pl: {
-    eyebrow: "PIERWSZE OPINIE UŻYTKOWNIKÓW",
-    title: "Pierwsze doświadczenia z X9.",
-    description: "Praktyczne spojrzenie na inne podejście do ochrony przed komarami na zewnątrz.",
+    eyebrow: "DOŚWIADCZENIE X9",
+    title: "Poczuj różnicę.",
+    description: "Inne podejście do ochrony przed komarami, zaprojektowane z myślą o codziennym życiu na świeżym powietrzu.",
     items: [
       {
         num: "01",
         title: "Odławianie komarów",
-        body: "Możliwość zobaczenia komarów zebranych wewnątrz urządzenia ułatwia zrozumienie działania całego systemu."
+        body: "Zobacz, co wyłapuje X9. Komora zbierająca ułatwia sprawdzanie odłowionych komarów i obserwowanie działania systemu w praktyce."
       },
       {
         num: "02",
         title: "Konfiguracja i codzienna obsługa",
-        body: "Proces uruchamiania jest prosty, a panel sterowania przejrzysty, dzięki czemu X9 łatwo włączyć do codziennego użytkowania na zewnątrz."
+        body: "Od pierwszego uruchomienia po codzienne działanie — X9 naturalnie wpisuje się w Twoją rutynę na zewnątrz dzięki intuicyjnemu sterowaniu i prostej konserwacji."
       },
       {
         num: "03",
         title: "Bez butli z gazem",
-        body: "Brak konieczności kupowania, przechowywania i wymiany zewnętrznych butli gazowych sprawia, że obsługa systemu jest znacznie wygodniejsza."
+        body: "Bez konieczności kupowania, przechowywania i wymiany zewnętrznych butli gazowych. Zintegrowane zasilanie CO₂ upraszcza codzienną obsługę."
       }
-    ],
-    previewNote: "Przykładowa treść podglądu — przed premierą zostanie zastąpiona zweryfikowanymi opiniami z wczesnych testów."
+    ]
   },
   sv: {
-    eyebrow: "TIDIGA ANVÄNDARUPPLEVELSER",
-    title: "Tidiga erfarenheter av X9.",
-    description: "Praktiska perspektiv på ett annorlunda sätt att hantera mygg utomhus.",
+    eyebrow: "X9-UPPLEVELSEN",
+    title: "Upplev skillnaden.",
+    description: "Ett annorlunda sätt att hantera mygg, utformat för vardagslivet utomhus.",
     items: [
       {
         num: "01",
         title: "Myggfångst",
-        body: "Att kunna se myggorna som samlas inne i enheten gör det lättare att förstå hur systemet fungerar."
+        body: "Se vad X9 fångar. Uppsamlingskammaren gör det enkelt att kontrollera fångade myggor och se systemet i arbete."
       },
       {
         num: "02",
         title: "Installation & vardagsanvändning",
-        body: "Installationen är smidig och reglagen är lätta att förstå, vilket gör X9 enkel att få in i en utomhusrutin."
+        body: "Från första installation till daglig drift är X9 utformad för att smälta in naturligt i din utomhusrutin med intuitiva reglage och enkelt underhåll."
       },
       {
         num: "03",
         title: "Utan gasolflaskor",
-        body: "Att slippa köpa, förvara eller byta externa gasolflaskor gör systemet betydligt bekvämare att hantera."
+        body: "Inga externa gasolflaskor att köpa, förvara eller byta ut. En integrerad CO₂-försörjning förenklar den dagliga användningen."
       }
-    ],
-    previewNote: "Förhandsvisning med exempeltext — ersätts med verifierad feedback från tidiga tester före lansering."
+    ]
   },
   no: {
-    eyebrow: "TIDLIGE BRUKERERFARINGER",
-    title: "Tidlige erfaringer med X9.",
-    description: "Praktiske perspektiver på en annen tilnærming til utendørs myggkontroll.",
+    eyebrow: "X9-OPPLEVELSEN",
+    title: "Opplev forskjellen.",
+    description: "En annen tilnærming til myggkontroll, utformet for hverdagslivet utendørs.",
     items: [
       {
         num: "01",
         title: "Myggfangst",
-        body: "Å kunne se myggene som samles inne i enheten, gjør det enklere å forstå hvordan systemet fungerer."
+        body: "Se hva X9 fanger. Oppsamlingskammeret gjør det enkelt å sjekke fangede mygg og observere systemet i bruk."
       },
       {
         num: "02",
         title: "Oppsett og daglig bruk",
-        body: "Oppsettet er enkelt og kontrollene er lette å forstå, slik at X9 enkelt passer inn i en utendørs rutine."
+        body: "Fra første oppsett til daglig drift er X9 utformet for å passe naturlig inn i uterutinen din, med intuitive kontroller og enkelt vedlikehold."
       },
       {
         num: "03",
         title: "Uten gassflasker",
-        body: "Å slippe å kjøpe, oppbevare eller bytte eksterne gassflasker gjør det langt enklere å håndtere systemet."
+        body: "Ingen eksterne gassflasker å kjøpe, oppbevare eller bytte ut. En integrert CO₂-forsyning forenkler den daglige driften."
       }
-    ],
-    previewNote: "Eksempelinnhold for forhåndsvisning — erstattes med verifiserte tilbakemeldinger fra tidlige tester før lansering."
+    ]
   },
   da: {
-    eyebrow: "TIDLIGE BRUGEROPLEVELSER",
-    title: "Tidlige erfaringer med X9.",
-    description: "Praktiske perspektiver på en anderledes tilgang til udendørs myggebekæmpelse.",
+    eyebrow: "X9-OPLEVELSEN",
+    title: "Oplev forskellen.",
+    description: "En anderledes tilgang til myggebekæmpelse, designet til hverdagen udendørs.",
     items: [
       {
         num: "01",
         title: "Myggefangst",
-        body: "At kunne se de myg, der samles inde i enheden, gør det lettere at forstå, hvordan systemet fungerer."
+        body: "Se hvad X9 fanger. Opsamlingskammeret gør det nemt at tjekke fangede myg og observere systemet i drift."
       },
       {
         num: "02",
         title: "Opsætning og hverdagsbrug",
-        body: "Opsætningen er enkel, og betjeningen er let at forstå, hvilket gør X9 nem at indpasse i en udendørs rutine."
+        body: "Fra første opsætning til daglig drift er X9 designet til at passe naturligt ind i din udendørs rutine med intuitiv betjening og enkel vedligeholdelse."
       },
       {
         num: "03",
         title: "Livet uden gasflasker",
-        body: "At slippe for at købe, opbevare eller udskifte eksterne gasflasker gør det langt mere bekvemt at håndtere systemet."
+        body: "Ingen eksterne gasflasker at købe, opbevare eller udskifte. En integreret CO₂-forsyning gør den daglige drift enklere."
       }
-    ],
-    previewNote: "Eksempelindhold til forhåndsvisning — erstattes med verificeret feedback fra tidlige tests før lancering."
+    ]
   }
 };

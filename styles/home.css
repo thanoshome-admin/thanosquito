@@ -2367,7 +2367,7 @@
       .tq-page-home .x9-app-cta { width: 100%; justify-content: center; }
     }
 
-    /* EARLY USER EXPERIENCES V1.0 — namespace: .x9-exp */
+    /* THE X9 EXPERIENCE V1.1 — namespace: .x9-exp */
     .tq-page-home .x9-exp {
       position: relative;
       overflow: hidden;
@@ -2445,11 +2445,6 @@
       letter-spacing: .16em;
       line-height: 1;
     }
-    .tq-page-home .x9-exp-quote {
-      color: rgba(12, 169, 158, .22);
-      font-size: 28px;
-      line-height: 1;
-    }
     .tq-page-home .x9-exp-card-title {
       margin: 0 0 14px;
       color: #102B2D;
@@ -2464,15 +2459,6 @@
       font-size: 15.5px;
       line-height: 1.72;
       overflow-wrap: break-word;
-    }
-    .tq-page-home .x9-exp-note {
-      margin: 24px auto 0;
-      max-width: 720px;
-      text-align: center;
-      color: rgba(74, 98, 102, .72);
-      font-size: 12.5px;
-      line-height: 1.55;
-      letter-spacing: .01em;
     }
     @media (max-width: 860px) {
       .tq-page-home .x9-exp-grid {
@@ -2498,10 +2484,6 @@
       }
       .tq-page-home .x9-exp-card-top {
         margin-bottom: 18px;
-      }
-      .tq-page-home .x9-exp-note {
-        margin-top: 20px;
-        font-size: 12px;
       }
     }
     @media (prefers-reduced-motion: reduce) {

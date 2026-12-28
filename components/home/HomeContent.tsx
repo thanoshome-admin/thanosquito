@@ -386,13 +386,13 @@ export default function HomeContent() {
 </div>
 </div>
 </section>
-{/* EARLY USER EXPERIENCES V1.0 — preview placeholder content (replace with verified trial feedback before launch) */}
-<section aria-labelledby="x9-exp-title" className="x9-exp" data-preview-placeholder="true" id="early-experiences">
+{/* THE X9 EXPERIENCE V1.1 */}
+<section aria-labelledby="x9-exp-title" className="x9-exp" id="early-experiences">
 <div className="x9-exp-inner">
 <header className="x9-exp-head reveal">
-<p className="x9-exp-eyebrow" data-exp-eyebrow="">EARLY USER EXPERIENCES</p>
-<h2 className="x9-exp-title" data-exp-title="" id="x9-exp-title">Early Experiences with X9.</h2>
-<p className="x9-exp-desc" data-exp-desc="">Real-world perspectives on a different approach to outdoor mosquito control.</p>
+<p className="x9-exp-eyebrow" data-exp-eyebrow="">THE X9 EXPERIENCE</p>
+<h2 className="x9-exp-title" data-exp-title="" id="x9-exp-title">Experience the Difference.</h2>
+<p className="x9-exp-desc" data-exp-desc="">A different approach to mosquito control, designed around everyday outdoor living.</p>
 </header>
 <div className="x9-exp-grid">
 <article className="x9-exp-card reveal">
@@ -400,24 +400,23 @@ export default function HomeContent() {
 <span className="x9-exp-num">01</span>
 </div>
 <h3 className="x9-exp-card-title" data-exp-card-title="0">Mosquito Capture</h3>
-<p className="x9-exp-card-body" data-exp-card-body="0">Being able to see the mosquitoes collected inside the unit makes it easier to understand how the system works.</p>
+<p className="x9-exp-card-body" data-exp-card-body="0">See what X9 captures. The collection chamber makes it easy to check captured mosquitoes and observe the system in action.</p>
 </article>
 <article className="x9-exp-card reveal">
 <div className="x9-exp-card-top">
 <span className="x9-exp-num">02</span>
 </div>
 <h3 className="x9-exp-card-title" data-exp-card-title="1">Setup &amp; Everyday Use</h3>
-<p className="x9-exp-card-body" data-exp-card-body="1">The setup process is straightforward, and the controls are easy to understand, making X9 simple to incorporate into an outdoor routine.</p>
+<p className="x9-exp-card-body" data-exp-card-body="1">From initial setup to everyday operation, X9 is designed to fit naturally into your outdoor routine, with intuitive controls and straightforward maintenance.</p>
 </article>
 <article className="x9-exp-card reveal">
 <div className="x9-exp-card-top">
 <span className="x9-exp-num">03</span>
 </div>
 <h3 className="x9-exp-card-title" data-exp-card-title="2">Life Without Gas Tanks</h3>
-<p className="x9-exp-card-body" data-exp-card-body="2">Not having to purchase, store, or replace external gas tanks makes managing the system much more convenient.</p>
+<p className="x9-exp-card-body" data-exp-card-body="2">No external gas tanks to purchase, store, or replace. An integrated CO₂ supply simplifies everyday operation.</p>
 </article>
 </div>
-<p className="x9-exp-note reveal" data-exp-note="">Preview sample content — to be replaced with verified early trial feedback prior to launch.</p>
 </div>
 </section>
 {/* INTERACTIVE PRODUCT EXPLORER V7.1 */}
