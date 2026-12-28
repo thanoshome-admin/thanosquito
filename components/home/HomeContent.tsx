@@ -586,19 +586,15 @@ export default function HomeContent() {
 </p>
 </div>
 </section>
-{/* MODULE 10 — GLOBAL PARTNERSHIP CTA V10.0 */}
+{/* MODULE 10 — GLOBAL PARTNERSHIP CTA V10.1 */}
 <section aria-labelledby="m10-title" className="m10" id="thanosquito-module-10">
 <div className="m10-inner">
-<p className="m10-eyebrow">GLOBAL PARTNERSHIPS</p>
-<h2 className="m10-title" id="m10-title">Bring THANOSQUITO to Your Market.</h2>
-<p className="m10-desc">Partner with THANOSQUITO to explore distribution opportunities, professional applications, and long-term market development.</p>
+<p className="m10-eyebrow" data-m10-eyebrow="">GLOBAL PARTNERSHIPS</p>
+<h2 className="m10-title" data-m10-title="" id="m10-title">Bring THANOSQUITO to Your Market.</h2>
+<p className="m10-desc" data-m10-desc="">We&apos;re seeking distribution and retail partners to bring X9 to new markets.</p>
 <div className="m10-actions">
-<a className="m10-btn m10-btn-primary" href="/contact/">
-            Contact Our Team
-            <svg aria-hidden="true" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" viewBox="0 0 24 24"><path d="M7 17L17 7"></path><path d="M9 7h8v8"></path></svg>
-</a>
+<a className="m10-btn m10-btn-primary" data-m10-cta="" href="/distributors/">Explore Partnerships</a>
 </div>
-<p className="m10-note">Open to international business inquiries.</p>
 </div>
 </section>
 </main>

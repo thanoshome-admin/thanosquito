@@ -3246,7 +3246,7 @@
       .tq-page-home #thanosquito-module-09 .tx9-m09-sig-sep { margin: 0 8px; }
     }
   
-    /* MODULE 10 — GLOBAL PARTNERSHIP CTA V10.0 — namespace: #thanosquito-module-10 / .m10- */
+    /* MODULE 10 — GLOBAL PARTNERSHIP CTA V10.1 — namespace: #thanosquito-module-10 / .m10- */
     .tq-page-home #thanosquito-module-10 {
       position: relative;
       overflow: hidden;
@@ -3258,7 +3258,7 @@
     .tq-page-home #thanosquito-module-10 .m10-inner {
       width: min(calc(100% - 48px), 900px);
       margin-inline: auto;
-      padding: 110px 0;
+      padding: 100px 0;
       text-align: center;
     }
     .tq-page-home #thanosquito-module-10 .m10-eyebrow {
@@ -3280,7 +3280,7 @@
     }
     .tq-page-home #thanosquito-module-10 .m10-desc {
       margin: 0 auto;
-      max-width: 700px;
+      max-width: 780px;
       color: rgba(214,232,229,.78);
       font-size: 17px;
       line-height: 1.66;
@@ -3296,14 +3296,14 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 9px;
-      height: 52px;
-      padding: 0 30px;
+      min-height: 52px;
+      padding: 14px 32px;
       border-radius: 12px;
       font-size: 15.5px;
       font-weight: 700;
       letter-spacing: .01em;
-      line-height: 1;
+      line-height: 1.2;
+      text-align: center;
       text-decoration: none;
       transition: background-color 200ms ease, border-color 200ms ease, color 200ms ease;
     }
@@ -3313,38 +3313,24 @@
       border: 1px solid #0D7E88;
     }
     .tq-page-home #thanosquito-module-10 .m10-btn-primary:hover { background: #0E93A0; border-color: #0E93A0; }
-    .tq-page-home #thanosquito-module-10 .m10-btn-primary svg {
-      width: 15px;
-      height: 15px;
-      transition: transform 200ms ease;
-    }
-    .tq-page-home #thanosquito-module-10 .m10-btn-primary:hover svg { transform: translate(2px, -2px); }
     .tq-page-home #thanosquito-module-10 .m10-btn:focus-visible {
       outline: 2px solid #73EF91;
       outline-offset: 3px;
     }
-    .tq-page-home #thanosquito-module-10 .m10-note {
-      margin: 26px 0 0;
-      color: rgba(214,232,229,.48);
-      font-size: 12.5px;
-      letter-spacing: .04em;
-    }
     @media (prefers-reduced-motion: reduce) {
-      .tq-page-home #thanosquito-module-10 .m10-btn, .tq-page-home #thanosquito-module-10 .m10-btn-primary svg { transition: none; }
-      .tq-page-home #thanosquito-module-10 .m10-btn-primary:hover svg { transform: none; }
+      .tq-page-home #thanosquito-module-10 .m10-btn { transition: none; }
     }
     @media (max-width: 1023px) {
-      .tq-page-home #thanosquito-module-10 .m10-inner { width: min(calc(100% - 64px), 900px); padding: 92px 0; }
+      .tq-page-home #thanosquito-module-10 .m10-inner { width: min(calc(100% - 64px), 900px); padding: 82px 0; }
       .tq-page-home #thanosquito-module-10 .m10-title { font-size: clamp(38px, 5vw, 44px); }
       .tq-page-home #thanosquito-module-10 .m10-desc { font-size: 16px; }
     }
     @media (max-width: 767px) {
-      .tq-page-home #thanosquito-module-10 .m10-inner { width: min(calc(100% - 44px), 900px); padding: 78px 0; }
+      .tq-page-home #thanosquito-module-10 .m10-inner { width: min(calc(100% - 44px), 900px); padding: 66px 0; }
       .tq-page-home #thanosquito-module-10 .m10-title { font-size: clamp(30px, 8.4vw, 34px); }
       .tq-page-home #thanosquito-module-10 .m10-desc { font-size: 15.5px; }
-      .tq-page-home #thanosquito-module-10 .m10-actions { margin-top: 34px; }
-      .tq-page-home #thanosquito-module-10 .m10-btn { height: 50px; }
-      .tq-page-home #thanosquito-module-10 .m10-note { margin-top: 24px; }
+      .tq-page-home #thanosquito-module-10 .m10-actions { margin-top: 30px; }
+      .tq-page-home #thanosquito-module-10 .m10-btn { min-height: 50px; padding: 13px 28px; }
     }
   
     /* MODULE 11 — GLOBAL FOOTER V11.0 — namespace: .x9-footer */

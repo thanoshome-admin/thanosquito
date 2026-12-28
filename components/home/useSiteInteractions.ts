@@ -8,6 +8,7 @@ import { HOME_EXPLORER_TRANSLATIONS } from "./explorer-translations";
 import { HOME_APPLICATIONS_TRANSLATIONS, type AppMode } from "./applications-translations";
 import { HOME_EARLY_EXPERIENCES_TRANSLATIONS } from "./early-experiences-translations";
 import { HOME_SHOP_CTA_TRANSLATIONS } from "./shop-cta-translations";
+import { HOME_PARTNERSHIPS_TRANSLATIONS } from "./partnerships-translations";
 
 type Cleanup = () => void;
 
@@ -260,6 +261,17 @@ export default function useSiteInteractions() {
         if (el) el.textContent = label;
       });
       if (shopCta) shopCta.textContent = shopCopy.cta;
+
+      const m10Copy =
+        HOME_PARTNERSHIPS_TRANSLATIONS[code] ?? HOME_PARTNERSHIPS_TRANSLATIONS.en;
+      const m10Eyebrow = document.querySelector<HTMLElement>("[data-m10-eyebrow]");
+      const m10Title = document.querySelector<HTMLElement>("[data-m10-title]");
+      const m10Desc = document.querySelector<HTMLElement>("[data-m10-desc]");
+      const m10Cta = document.querySelector<HTMLElement>("[data-m10-cta]");
+      if (m10Eyebrow) m10Eyebrow.textContent = m10Copy.eyebrow;
+      if (m10Title) m10Title.textContent = m10Copy.title;
+      if (m10Desc) m10Desc.textContent = m10Copy.description;
+      if (m10Cta) m10Cta.textContent = m10Copy.cta;
 
       renderApplications();
     };
