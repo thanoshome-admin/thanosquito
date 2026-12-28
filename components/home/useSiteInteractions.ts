@@ -7,6 +7,7 @@ import { HOME_BIOMIMETIC_TRANSLATIONS } from "./biomimetic-translations";
 import { HOME_EXPLORER_TRANSLATIONS } from "./explorer-translations";
 import { HOME_APPLICATIONS_TRANSLATIONS, type AppMode } from "./applications-translations";
 import { HOME_EARLY_EXPERIENCES_TRANSLATIONS } from "./early-experiences-translations";
+import { HOME_SHOP_CTA_TRANSLATIONS } from "./shop-cta-translations";
 
 type Cleanup = () => void;
 
@@ -244,6 +245,21 @@ export default function useSiteInteractions() {
         if (titleEl) titleEl.textContent = item.title;
         if (bodyEl) bodyEl.textContent = item.body;
       });
+
+      const shopCopy =
+        HOME_SHOP_CTA_TRANSLATIONS[code] ?? HOME_SHOP_CTA_TRANSLATIONS.en;
+      const shopEyebrow = document.querySelector<HTMLElement>("[data-shop-eyebrow]");
+      const shopTitle = document.querySelector<HTMLElement>("[data-shop-title]");
+      const shopDesc = document.querySelector<HTMLElement>("[data-shop-desc]");
+      const shopCta = document.querySelector<HTMLElement>("[data-shop-cta]");
+      if (shopEyebrow) shopEyebrow.textContent = shopCopy.eyebrow;
+      if (shopTitle) shopTitle.textContent = shopCopy.title;
+      if (shopDesc) shopDesc.textContent = shopCopy.description;
+      shopCopy.highlights.forEach((label, index) => {
+        const el = document.querySelector<HTMLElement>(`[data-shop-highlight="${index}"]`);
+        if (el) el.textContent = label;
+      });
+      if (shopCta) shopCta.textContent = shopCopy.cta;
 
       renderApplications();
     };

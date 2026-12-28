@@ -703,8 +703,9 @@
     .tq-page-products .pm-faq-a p { margin: 0; padding: 0 24px 24px; color: var(--body); font-size: 14.5px; line-height: 1.6; max-width: 64ch; }
 
     /* ---------- M11 final CTA (dark) ---------- */
-    .tq-page-products .pm-cta { color: var(--white); background:
+    .tq-page-products .pm-cta { position: relative; scroll-margin-top: var(--tq-header-h, 80px); color: var(--white); background:
       radial-gradient(900px 460px at 50% 0%, rgba(52,241,199,.07), transparent 62%), #072227; }
+    .tq-page-products .pm-cta-legacy-anchor { position: absolute; top: 0; left: 0; scroll-margin-top: var(--tq-header-h, 80px); }
     .tq-page-products .pm-cta-inner { width: min(calc(100% - 48px), 900px); margin-inline: auto; padding: 88px 0; text-align: center; }
     .tq-page-products .pm-cta .pm-eyebrow { justify-content: center; color: var(--brand-mint); }
     .tq-page-products .pm-cta-title { margin: 24px auto 20px; max-width: 760px; color: var(--white); font-size: clamp(32px, 4.2vw, 50px); line-height: 1.1; letter-spacing: -.04em; font-weight: 720; text-wrap: balance; }

@@ -74,7 +74,7 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         footTitle: "Approx. 8,000 sq. ft. (750 m²)",
         footSub: "Rated Coverage Area",
         ctaLabel: "Shop X9",
-        ctaHref: "/products/"
+        ctaHref: "/products/#order-x9"
       },
       commercial: {
         tabLabel: "Commercial",
@@ -135,7 +135,7 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         footTitle: "Ca. 750 m² (8.000 sq. ft.)",
         footSub: "Nennwirkungsbereich",
         ctaLabel: "X9 kaufen",
-        ctaHref: "/products/"
+        ctaHref: "/products/#order-x9"
       },
       commercial: {
         tabLabel: "Gewerbe",
@@ -176,7 +176,7 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         footTitle: "Env. 750 m² (8 000 sq. ft.)",
         footSub: "Zone de couverture nominale",
         ctaLabel: "Découvrir X9",
-        ctaHref: "/products/"
+        ctaHref: "/products/#order-x9"
       },
       commercial: {
         tabLabel: "Commercial",
@@ -217,7 +217,7 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         footTitle: "Aprox. 750 m² (8.000 sq. ft.)",
         footSub: "Área de cobertura nominal",
         ctaLabel: "Comprar X9",
-        ctaHref: "/products/"
+        ctaHref: "/products/#order-x9"
       },
       commercial: {
         tabLabel: "Comercial",
@@ -258,7 +258,7 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         footTitle: "Ca. 750 m² (8.000 sq. ft.)",
         footSub: "Nominaal dekkingsgebied",
         ctaLabel: "Shop X9",
-        ctaHref: "/products/"
+        ctaHref: "/products/#order-x9"
       },
       commercial: {
         tabLabel: "Zakelijk",
@@ -299,7 +299,7 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         footTitle: "Ok. 750 m² (8 000 sq. ft.)",
         footSub: "Znamionowy obszar działania",
         ctaLabel: "Kup X9",
-        ctaHref: "/products/"
+        ctaHref: "/products/#order-x9"
       },
       commercial: {
         tabLabel: "Komercyjny",
@@ -340,7 +340,7 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         footTitle: "Ca 750 m² (8 000 sq. ft.)",
         footSub: "Beräknad täckningsyta",
         ctaLabel: "Köp X9",
-        ctaHref: "/products/"
+        ctaHref: "/products/#order-x9"
       },
       commercial: {
         tabLabel: "Kommersiellt",
@@ -381,7 +381,7 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         footTitle: "Ca. 750 m² (8 000 sq. ft.)",
         footSub: "Nominelt dekningsområde",
         ctaLabel: "Kjøp X9",
-        ctaHref: "/products/"
+        ctaHref: "/products/#order-x9"
       },
       commercial: {
         tabLabel: "Næring",
@@ -422,7 +422,7 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         footTitle: "Ca. 750 m² (8.000 sq. ft.)",
         footSub: "Nominelt dækningsområde",
         ctaLabel: "Køb X9",
-        ctaHref: "/products/"
+        ctaHref: "/products/#order-x9"
       },
       commercial: {
         tabLabel: "Erhverv",

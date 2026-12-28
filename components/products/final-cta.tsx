@@ -21,7 +21,8 @@ export function FinalCta() {
   }
 
   return (
-    <section aria-labelledby="pm-cta-title" className="pm pm-cta pm-cta-2c" id="contact">
+    <section aria-labelledby="pm-cta-title" className="pm pm-cta pm-cta-2c" id="order-x9">
+      <span aria-hidden="true" className="pm-cta-legacy-anchor" id="contact" />
       <div className="pm-cta-inner container">
         <p className="pm-eyebrow">Discover THANOSQUITO X9</p>
         <h2 className="pm-cta-title" id="pm-cta-title">

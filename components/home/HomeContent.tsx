@@ -12,7 +12,7 @@ export default function HomeContent() {
 <p className="hero-description">Designed around how mosquitoes find their hosts, X9 combines host-inspired attraction signals with CO₂ captured directly from the air.</p>
 <div aria-label="Hero actions" className="hero-ctas">
 <a className="btn btn-primary" href="/products/">Explore X9</a>
-<a className="btn tq-wc-hero-order" href="/products/#contact">Shop X9</a>
+<a className="btn tq-wc-hero-order" href="/products/#order-x9">Shop X9</a>
 </div>
 </div>
 <div aria-label="THANOSQUITO X9 deep gray and black product visual" className="hero-product">
@@ -381,7 +381,7 @@ export default function HomeContent() {
 <p className="x9-app-coverage-val" data-app-coverage-val="">Approx. 8,000 sq. ft. (750 m²)</p>
 <p className="x9-app-coverage-label" data-app-coverage-label="">Rated Coverage Area</p>
 </div>
-<a className="btn btn-primary x9-app-cta" data-app-cta="" href="/products/">Shop X9</a>
+<a className="btn btn-primary x9-app-cta" data-app-cta="" href="/products/#order-x9">Shop X9</a>
 </div>
 </div>
 </div>
@@ -484,6 +484,27 @@ export default function HomeContent() {
 <p className="x9-v7-detail-desc">Insert the lure, plug in X9, and select LOOP mode. Use the built-in display to check the current mode, cycle progress, and module replacement reminders.</p>
 <p className="x9-v7-detail-process" hidden>Approx. 2 kWh per day.</p>
 </aside>
+</div>
+</div>
+</section>
+{/* BRING X9 HOME — C-END CONVERSION MODULE V1.0 */}
+<section aria-labelledby="x9-shop-title" className="x9-shop" id="bring-x9-home">
+<div className="x9-shop-inner">
+<div className="x9-shop-grid">
+<div className="x9-shop-media reveal">
+<img alt="THANOSQUITO X9 outdoor mosquito control system in Dark Gray finish" className="x9-shop-img" decoding="async" height={1870} loading="lazy" src="/images/x9-hero-product.png" width={841}/>
+</div>
+<div className="x9-shop-copy reveal">
+<p className="x9-shop-eyebrow" data-shop-eyebrow="">THANOSQUITO X9</p>
+<h2 className="x9-shop-title" data-shop-title="" id="x9-shop-title">Bring X9 Home.</h2>
+<p className="x9-shop-desc" data-shop-desc="">A new approach to outdoor mosquito trapping. Built around mosquito science and designed for the way you live outdoors.</p>
+<ul className="x9-shop-highlights">
+<li data-shop-highlight="0">Biomimetic Attraction</li>
+<li data-shop-highlight="1">Integrated CO₂ Supply</li>
+<li data-shop-highlight="2">Automatic Operation</li>
+</ul>
+<a className="btn btn-primary x9-shop-cta" data-shop-cta="" href="/products/#order-x9">Shop X9</a>
+</div>
 </div>
 </div>
 </section>
