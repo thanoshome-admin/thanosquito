@@ -195,17 +195,25 @@ export default function useSiteInteractions() {
         const cueEl = document.querySelector<HTMLElement>(`[data-bio-cue="${index}"]`);
         if (cueEl) cueEl.textContent = cueLabel;
       });
-      const bioCaptureEyebrow = document.querySelector<HTMLElement>(
-        "[data-bio-capture-eyebrow]"
+      const bioStep1Eyebrow = document.querySelector<HTMLElement>(
+        "[data-bio-step1-eyebrow]"
       );
-      const bioCaptureTitle = document.querySelector<HTMLElement>("[data-bio-capture-title]");
-      const bioCaptureDesc = document.querySelector<HTMLElement>("[data-bio-capture-desc]");
+      const bioStep1Title = document.querySelector<HTMLElement>("[data-bio-step1-title]");
+      const bioStep1Desc = document.querySelector<HTMLElement>("[data-bio-step1-desc]");
+      const bioStep2Eyebrow = document.querySelector<HTMLElement>(
+        "[data-bio-step2-eyebrow]"
+      );
+      const bioStep2Title = document.querySelector<HTMLElement>("[data-bio-step2-title]");
+      const bioStep2Desc = document.querySelector<HTMLElement>("[data-bio-step2-desc]");
       const bioCaptureEmphasis = document.querySelector<HTMLElement>(
         "[data-bio-capture-emphasis]"
       );
-      if (bioCaptureEyebrow) bioCaptureEyebrow.textContent = bioCopy.captureEyebrow;
-      if (bioCaptureTitle) bioCaptureTitle.textContent = bioCopy.captureTitle;
-      if (bioCaptureDesc) bioCaptureDesc.textContent = bioCopy.captureDesc;
+      if (bioStep1Eyebrow) bioStep1Eyebrow.textContent = bioCopy.step1Eyebrow;
+      if (bioStep1Title) bioStep1Title.textContent = bioCopy.step1Title;
+      if (bioStep1Desc) bioStep1Desc.textContent = bioCopy.step1Desc;
+      if (bioStep2Eyebrow) bioStep2Eyebrow.textContent = bioCopy.step2Eyebrow;
+      if (bioStep2Title) bioStep2Title.textContent = bioCopy.step2Title;
+      if (bioStep2Desc) bioStep2Desc.textContent = bioCopy.step2Desc;
       if (bioCaptureEmphasis) bioCaptureEmphasis.textContent = bioCopy.captureEmphasis;
 
       currentLang = code;

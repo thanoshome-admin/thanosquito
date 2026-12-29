@@ -4,9 +4,12 @@ export interface HomeBiomimeticCopy {
   attractionTitleLine2: string;
   attractionDesc: string;
   cues: [string, string, string, string, string];
-  captureEyebrow: string;
-  captureTitle: string;
-  captureDesc: string;
+  step1Eyebrow: string;
+  step1Title: string;
+  step1Desc: string;
+  step2Eyebrow: string;
+  step2Title: string;
+  step2Desc: string;
   captureEmphasis: string;
 }
 
@@ -24,9 +27,13 @@ export const HOME_BIOMIMETIC_TRANSLATIONS: Record<string, HomeBiomimeticCopy> = 
       "Humidity",
       "Visual Cues"
     ],
-    captureEyebrow: "AIRFLOW CAPTURE",
-    captureTitle: "Captured by Airflow.",
-    captureDesc:
+    step1Eyebrow: "01 — ATTRACTION",
+    step1Title: "Attracted by Signals.",
+    step1Desc:
+      "X9 recreates multiple host-associated sensory cues to attract host-seeking female mosquitoes.",
+    step2Eyebrow: "02 — CAPTURE",
+    step2Title: "Captured by Airflow.",
+    step2Desc:
       "Our negative-pressure capture system draws mosquitoes into the collection chamber, where sustained airflow gradually dehydrates them.",
     captureEmphasis: "No spraying. No zapping."
   },
@@ -43,9 +50,13 @@ export const HOME_BIOMIMETIC_TRANSLATIONS: Record<string, HomeBiomimeticCopy> = 
       "Feuchtigkeit",
       "Visuelle Reize"
     ],
-    captureEyebrow: "LUFTSTROM-ERFASSUNG",
-    captureTitle: "Per Luftstrom erfasst.",
-    captureDesc:
+    step1Eyebrow: "01 — ANZIEHUNG",
+    step1Title: "Durch Signale angelockt.",
+    step1Desc:
+      "X9 bildet mehrere wirtsbezogene Sinnessignale nach, um wirtssuchende weibliche Stechmücken anzulocken.",
+    step2Eyebrow: "02 — ERFASSUNG",
+    step2Title: "Per Luftstrom erfasst.",
+    step2Desc:
       "Unser Unterdrucksystem zieht Mücken in die Auffangkammer, wo ein konstanter Luftstrom sie nach und nach dehydriert.",
     captureEmphasis: "Kein Sprühen. Kein Stromstoß."
   },
@@ -62,9 +73,13 @@ export const HOME_BIOMIMETIC_TRANSLATIONS: Record<string, HomeBiomimeticCopy> = 
       "Humidité",
       "Signaux visuels"
     ],
-    captureEyebrow: "CAPTURE PAR FLUX D’AIR",
-    captureTitle: "Capturés par le flux d’air.",
-    captureDesc:
+    step1Eyebrow: "01 — ATTRACTION",
+    step1Title: "Attirés par les signaux.",
+    step1Desc:
+      "X9 recrée plusieurs signaux sensoriels associés à l’hôte pour attirer les moustiques femelles en quête d’un hôte.",
+    step2Eyebrow: "02 — CAPTURE",
+    step2Title: "Capturés par le flux d’air.",
+    step2Desc:
       "Notre système de capture par dépression attire les moustiques dans la chambre de collecte, où un flux d’air continu les déshydrate progressivement.",
     captureEmphasis: "Sans pulvérisation. Sans électrocution."
   },
@@ -81,9 +96,13 @@ export const HOME_BIOMIMETIC_TRANSLATIONS: Record<string, HomeBiomimeticCopy> = 
       "Humedad",
       "Señales visuales"
     ],
-    captureEyebrow: "CAPTURA POR FLUJO DE AIRE",
-    captureTitle: "Capturados por flujo de aire.",
-    captureDesc:
+    step1Eyebrow: "01 — ATRACCIÓN",
+    step1Title: "Atraídos por señales.",
+    step1Desc:
+      "X9 recrea múltiples señales sensoriales asociadas al huésped para atraer a los mosquitos hembra en busca de huésped.",
+    step2Eyebrow: "02 — CAPTURA",
+    step2Title: "Capturados por flujo de aire.",
+    step2Desc:
       "Nuestro sistema de captura por presión negativa atrae a los mosquitos hacia la cámara de recolección, donde el flujo de aire continuo los deshidrata gradualmente.",
     captureEmphasis: "Sin aerosoles. Sin descargas."
   },
@@ -100,9 +119,13 @@ export const HOME_BIOMIMETIC_TRANSLATIONS: Record<string, HomeBiomimeticCopy> = 
       "Vochtigheid",
       "Visuele prikkels"
     ],
-    captureEyebrow: "LUCHTSTROOMVANGST",
-    captureTitle: "Gevangen door luchtstroom.",
-    captureDesc:
+    step1Eyebrow: "01 — AANTREKKING",
+    step1Title: "Aangetrokken door signalen.",
+    step1Desc:
+      "X9 bootst meerdere gastheergerelateerde zintuiglijke signalen na om gastheerzoekende vrouwelijke muggen aan te trekken.",
+    step2Eyebrow: "02 — VANGST",
+    step2Title: "Gevangen door luchtstroom.",
+    step2Desc:
       "Ons onderdruksysteem trekt muggen in de opvangkamer, waar een aanhoudende luchtstroom ze geleidelijk uitdroogt.",
     captureEmphasis: "Geen spray. Geen schok."
   },
@@ -119,9 +142,13 @@ export const HOME_BIOMIMETIC_TRANSLATIONS: Record<string, HomeBiomimeticCopy> = 
       "Wilgotność",
       "Bodźce wzrokowe"
     ],
-    captureEyebrow: "WYŁAPYWANIE PRZEPŁYWEM POWIETRZA",
-    captureTitle: "Schwytane przez przepływ powietrza.",
-    captureDesc:
+    step1Eyebrow: "01 — WABIENIE",
+    step1Title: "Przyciągane sygnałami.",
+    step1Desc:
+      "X9 odtwarza wiele bodźców sensorycznych charakterystycznych dla gospodarza, aby przyciągać samice komarów poszukujące żywiciela.",
+    step2Eyebrow: "02 — WYŁAPYWANIE",
+    step2Title: "Schwytane przez przepływ powietrza.",
+    step2Desc:
       "System podciśnienia zasysa komary do komory zbiorczej, gdzie ciągły przepływ powietrza stopniowo je odwadnia.",
     captureEmphasis: "Bez oprysków. Bez porażenia prądem."
   },
@@ -138,9 +165,13 @@ export const HOME_BIOMIMETIC_TRANSLATIONS: Record<string, HomeBiomimeticCopy> = 
       "Luftfuktighet",
       "Visuella signaler"
     ],
-    captureEyebrow: "LUFTFLÖDESFÅNGST",
-    captureTitle: "Fångas med luftflöde.",
-    captureDesc:
+    step1Eyebrow: "01 — LOCKELSE",
+    step1Title: "Lockas av signaler.",
+    step1Desc:
+      "X9 återskapar flera värdrelaterade sinnessignaler för att locka till sig värdsökande honmyggor.",
+    step2Eyebrow: "02 — FÅNGST",
+    step2Title: "Fångas med luftflöde.",
+    step2Desc:
       "Vårt undertryckssystem drar in myggorna i uppsamlingskammaren, där ett jämnt luftflöde gradvis torkar ut dem.",
     captureEmphasis: "Ingen spray. Ingen elchock."
   },
@@ -157,9 +188,13 @@ export const HOME_BIOMIMETIC_TRANSLATIONS: Record<string, HomeBiomimeticCopy> = 
       "Luftfuktighet",
       "Visuelle signaler"
     ],
-    captureEyebrow: "LUFTSTRØMSFANGST",
-    captureTitle: "Fanget av luftstrøm.",
-    captureDesc:
+    step1Eyebrow: "01 — TILTREKNING",
+    step1Title: "Tiltrukket av signaler.",
+    step1Desc:
+      "X9 gjenskaper flere vertsrelaterte sansesignaler for å tiltrekke vertssøkende hunnmygg.",
+    step2Eyebrow: "02 — FANGST",
+    step2Title: "Fanget av luftstrøm.",
+    step2Desc:
       "Vårt undertrykkssystem trekker myggen inn i oppsamlingskammeret, der vedvarende luftstrøm gradvis tørker dem ut.",
     captureEmphasis: "Ingen spray. Ingen støt."
   },
@@ -176,9 +211,13 @@ export const HOME_BIOMIMETIC_TRANSLATIONS: Record<string, HomeBiomimeticCopy> = 
       "Luftfugtighed",
       "Visuelle signaler"
     ],
-    captureEyebrow: "LUFTSTRØMSFANGST",
-    captureTitle: "Fanget af luftstrøm.",
-    captureDesc:
+    step1Eyebrow: "01 — TILTRÆKNING",
+    step1Title: "Tiltrukket af signaler.",
+    step1Desc:
+      "X9 genskaber flere værtsrelaterede sansesignaler for at tiltrække værtssøgende hunmyg.",
+    step2Eyebrow: "02 — FANGST",
+    step2Title: "Fanget af luftstrøm.",
+    step2Desc:
       "Vores undertrykssystem trækker myggene ind i opsamlingskammeret, hvor vedvarende luftstrøm gradvist udtørrer dem.",
     captureEmphasis: "Ingen spray. Ingen stød."
   }

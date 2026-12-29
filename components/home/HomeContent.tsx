@@ -68,22 +68,29 @@ export default function HomeContent() {
 <span className="x9-bio-cue-label" data-bio-cue="4">Visual Cues</span>
 </li>
 </ul>
-<figure className="x9-bio-attraction-figure reveal">
-<img alt="THANOSQUITO X9 emitting biomimetic sensory signals that attract mosquitoes" decoding="async" height={640} loading="lazy" src="/images/s03-multi-signal-attraction-v1-1.jpg" width={1024}/>
+<div className="x9-bio-stages">
+<article className="x9-bio-stage reveal">
+<figure className="x9-bio-stage-media">
+<img alt="THANOSQUITO X9 emitting multi-signal biomimetic cues that attract mosquitoes" decoding="async" height={576} loading="lazy" src="/images/s01-x9-biomimetic-attraction.jpg" width={1024}/>
 </figure>
+<div className="x9-bio-stage-copy">
+<p className="x9-bio-stage-eyebrow" data-bio-step1-eyebrow="">01 — ATTRACTION</p>
+<h3 className="x9-bio-stage-title" data-bio-step1-title="">Attracted by Signals.</h3>
+<p className="x9-bio-stage-desc" data-bio-step1-desc="">X9 recreates multiple host-associated sensory cues to attract host-seeking female mosquitoes.</p>
 </div>
-<div className="x9-bio-part x9-bio-capture">
-<div className="x9-bio-capture-grid">
-<figure className="x9-bio-capture-figure reveal">
-<img alt="THANOSQUITO X9 negative-pressure airflow intake drawing mosquitoes into the capture chamber" decoding="async" height={864} loading="lazy" src="/images/s04-airflow-capture-v3-0.webp" width={1152}/>
+</article>
+<article className="x9-bio-stage reveal">
+<figure className="x9-bio-stage-media">
+<img alt="THANOSQUITO X9 negative-pressure airflow drawing mosquitoes upward into the collection chamber" decoding="async" height={576} loading="lazy" src="/images/s02-x9-airflow-capture.jpg" width={1024}/>
 </figure>
-<div className="x9-bio-capture-copy reveal">
-<p className="x9-bio-eyebrow" data-bio-capture-eyebrow="">AIRFLOW CAPTURE</p>
-<h3 className="x9-bio-capture-title" data-bio-capture-title="">Captured by Airflow.</h3>
-<p className="x9-bio-capture-desc" data-bio-capture-desc="">Our negative-pressure capture system draws mosquitoes into the collection chamber, where sustained airflow gradually dehydrates them.</p>
-<p className="x9-bio-emphasis" data-bio-capture-emphasis="">No spraying. No zapping.</p>
+<div className="x9-bio-stage-copy">
+<p className="x9-bio-stage-eyebrow" data-bio-step2-eyebrow="">02 — CAPTURE</p>
+<h3 className="x9-bio-stage-title" data-bio-step2-title="">Captured by Airflow.</h3>
+<p className="x9-bio-stage-desc" data-bio-step2-desc="">Our negative-pressure capture system draws mosquitoes into the collection chamber, where sustained airflow gradually dehydrates them.</p>
 </div>
+</article>
 </div>
+<p className="x9-bio-emphasis reveal" data-bio-capture-emphasis="">No spraying. No zapping.</p>
 </div>
 </div>
 </section>
