@@ -71,7 +71,7 @@ export default function HomeContent() {
 <div className="x9-bio-stages">
 <article className="x9-bio-stage reveal">
 <figure className="x9-bio-stage-media">
-<img alt="THANOSQUITO X9 emitting multi-signal biomimetic cues that attract mosquitoes" decoding="async" height={756} loading="lazy" src="/images/s01-x9-biomimetic-attraction-v2.png" width={1344}/>
+<img alt="THANOSQUITO X9 emitting multi-signal biomimetic cues that attract mosquitoes" decoding="async" height={756} loading="lazy" src="/images/s01-x9-biomimetic-attraction-v3.png" width={1344}/>
 </figure>
 <div className="x9-bio-stage-copy">
 <p className="x9-bio-stage-eyebrow" data-bio-step1-eyebrow="">01 — ATTRACTION</p>
