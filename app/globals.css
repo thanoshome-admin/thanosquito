@@ -1210,6 +1210,7 @@ html .tq-page-contact .nav-link {
   html .tq-page-about .lang-selector,
   html .tq-page-distributors .lang-selector,
   html .tq-page-contact .lang-selector,
+  html .tq-lang,
   html .tq-page-home .header-partner,
   html .tq-page-technology .header-partner,
   html .tq-page-products .header-partner,
@@ -1248,6 +1249,7 @@ html .tq-page-contact .nav-link {
   html .tq-page-about .lang-selector,
   html .tq-page-distributors .lang-selector,
   html .tq-page-contact .lang-selector,
+  html .tq-lang,
   html .tq-page-home .header-partner,
   html .tq-page-technology .header-partner,
   html .tq-page-products .header-partner,
@@ -1297,5 +1299,392 @@ html .tq-page-contact .nav-link {
   html .tq-page-distributors .mobile-drawer-inner,
   html .tq-page-contact .mobile-drawer-inner {
     padding: 18px 0 calc(26px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* =========================================================================
+   UNIFIED DARK-THEME 13-LANGUAGE SELECTOR (NO FLAGS, COMPACT 2-COLUMN)
+   ========================================================================= */
+.tq-lang {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  z-index: 60;
+}
+
+.tq-lang-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(159, 223, 201, 0.2);
+  background: rgba(10, 40, 46, 0.65);
+  color: rgba(236, 248, 245, 0.92);
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.tq-lang-trigger:hover {
+  background: rgba(15, 58, 65, 0.85);
+  border-color: rgba(159, 223, 201, 0.36);
+  color: #ffffff;
+}
+
+.tq-lang-trigger:focus-visible {
+  outline: 2px solid #34f1c7;
+  outline-offset: 2px;
+}
+
+.tq-lang.is-open .tq-lang-trigger {
+  background: rgba(14, 52, 59, 0.96);
+  border-color: rgba(115, 224, 198, 0.42);
+  color: #ffffff;
+}
+
+.tq-lang-globe {
+  opacity: 0.82;
+  flex-shrink: 0;
+}
+
+.tq-lang-code-current {
+  display: inline-block;
+  min-width: 22px;
+  text-align: center;
+}
+
+.tq-lang-chevron {
+  opacity: 0.72;
+  flex-shrink: 0;
+  transition: transform 160ms ease;
+}
+
+.tq-lang-chevron.is-open {
+  transform: rotate(180deg);
+}
+
+.tq-lang-panel {
+  position: absolute;
+  top: calc(100% + 10px);
+  inset-inline-end: 0;
+  width: 344px;
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px solid rgba(159, 223, 201, 0.16);
+  background: rgba(7, 32, 37, 0.98);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 18px 44px rgba(2, 12, 15, 0.56);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-6px);
+  transition: opacity 160ms ease, transform 160ms ease, visibility 160ms ease;
+  z-index: 80;
+}
+
+.tq-lang.is-open .tq-lang-panel {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.tq-lang-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 36px;
+  padding: 0 10px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: rgba(226, 242, 239, 0.86);
+  font-size: 13px;
+  line-height: 1.2;
+  cursor: pointer;
+  text-align: start;
+  transition: background 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.tq-lang-option:hover {
+  background: rgba(159, 223, 201, 0.09);
+  color: #ffffff;
+}
+
+.tq-lang-option:focus-visible {
+  outline: 2px solid #34f1c7;
+  outline-offset: -2px;
+}
+
+.tq-lang-option.is-active {
+  background: rgba(13, 125, 136, 0.28);
+  border-color: rgba(115, 224, 198, 0.26);
+  color: #b7efe0;
+}
+
+.tq-lang-opt-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.tq-lang-opt-code {
+  font-size: 11.5px;
+  font-weight: 750;
+  letter-spacing: 0.05em;
+  opacity: 0.9;
+  flex-shrink: 0;
+}
+
+.tq-lang-opt-sep {
+  opacity: 0.35;
+  font-size: 11px;
+  flex-shrink: 0;
+}
+
+.tq-lang-opt-name {
+  font-size: 12.5px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tq-lang-check {
+  color: #7ee3c7;
+  flex-shrink: 0;
+}
+
+/* Mobile drawer language selector */
+.tq-mlang {
+  width: 100%;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  margin: 4px 0 10px;
+}
+
+.tq-mlang-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 52px;
+  padding: 0 4px;
+  border: 0;
+  background: transparent;
+  color: rgba(236, 248, 245, 0.92);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tq-mlang-left,
+.tq-mlang-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.tq-mlang-current {
+  font-size: 12.5px;
+  font-weight: 750;
+  letter-spacing: 0.05em;
+  color: #8ee5cd;
+}
+
+.tq-mlang-panel {
+  display: none;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  padding: 4px 0 14px;
+}
+
+.tq-mlang.is-open .tq-mlang-panel {
+  display: grid;
+}
+
+.tq-mlang-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 10px;
+  border-radius: 9px;
+  border: 1px solid rgba(159, 223, 201, 0.14);
+  background: rgba(255, 255, 255, 0.035);
+  color: rgba(230, 244, 241, 0.88);
+  font-size: 13px;
+  cursor: pointer;
+  text-align: start;
+}
+
+.tq-mlang-option:hover {
+  background: rgba(159, 223, 201, 0.08);
+  color: #ffffff;
+}
+
+.tq-mlang-option.is-active {
+  background: rgba(13, 125, 136, 0.3);
+  border-color: rgba(115, 224, 198, 0.42);
+  color: #b7efe0;
+}
+
+@media (max-width: 360px) {
+  .tq-mlang-option {
+    padding: 0 8px;
+    font-size: 12px;
+  }
+}
+
+/* =========================================================================
+   ARABIC (lang="ar", dir="rtl") — FULL RTL ADAPTATION
+   Product photos, brand logos, and diagrams MUST NOT be mirrored!
+   ========================================================================= */
+html[lang="ar"],
+html[lang="ar"] body {
+  font-family: "IBM Plex Sans Arabic", "Noto Sans Arabic", "Segoe UI", "Geeza Pro", Tahoma, Arial, sans-serif;
+}
+
+html[dir="rtl"] body {
+  direction: rtl;
+  text-align: start;
+}
+
+html[dir="rtl"] .site-header,
+html[dir="rtl"] .x9-footer,
+html[dir="rtl"] main {
+  direction: rtl;
+}
+
+html[dir="rtl"] .brand-logo,
+html[dir="rtl"] .x9-footer-logo,
+html[dir="rtl"] .legal-header-logo,
+html[dir="rtl"] main img,
+html[dir="rtl"] .tq-wc-cart-thumb img,
+html[dir="rtl"] .x9-sci-field {
+  transform: none;
+}
+
+/* Flip ONLY directional arrow glyphs/icons */
+html[dir="rtl"] .ct-hero-cta svg,
+html[dir="rtl"] .ct-submit svg,
+html[dir="rtl"] .au-partner-cta svg,
+html[dir="rtl"] .x9-footer-contact svg,
+html[dir="rtl"] .tq-back-to-top svg {
+  transform: scaleX(-1);
+}
+
+html[dir="rtl"] .tq-back-to-top svg {
+  transform: none;
+}
+
+/* Header & language panel positioning */
+html[dir="rtl"] .tq-lang-panel {
+  inset-inline-end: 0;
+  inset-inline-start: auto;
+}
+
+html[dir="rtl"] .tq-header-cart-badge {
+  right: auto;
+  left: -6px;
+}
+
+/* Text alignment overrides where CSS hardcoded left */
+html[dir="rtl"] .hero-copy,
+html[dir="rtl"] .product-intro-copy,
+html[dir="rtl"] .x9-diff-card,
+html[dir="rtl"] .x9-eng-step,
+html[dir="rtl"] .x9-feature-copy,
+html[dir="rtl"] .x9-bio-stage-copy,
+html[dir="rtl"] .x9-exp-card,
+html[dir="rtl"] .x9-shop-copy,
+html[dir="rtl"] .x9-v7-nav-item,
+html[dir="rtl"] .x9-v7-detail,
+html[dir="rtl"] .x9-app-head,
+html[dir="rtl"] .x9-app-foot,
+html[dir="rtl"] .pm-cta-2c-card,
+html[dir="rtl"] .ct-intro,
+html[dir="rtl"] .ct-form-card,
+html[dir="rtl"] .ct-touch-item,
+html[dir="rtl"] .au-story-grid,
+html[dir="rtl"] .au-vision,
+html[dir="rtl"] .au-mfg-grid,
+html[dir="rtl"] .dist-copy,
+html[dir="rtl"] .x9-footer-col,
+html[dir="rtl"] .legal-main,
+html[dir="rtl"] .tq-wc-drawer {
+  text-align: right;
+}
+
+html[dir="rtl"] .x9-bio-stage-copy {
+  padding-right: 0;
+  padding-left: 8px;
+}
+
+/* Select arrow position for RTL Contact form */
+html[dir="rtl"] .tq-page-contact .ct-select {
+  background-position: left 14px center;
+  padding-left: 40px;
+  padding-right: 16px;
+}
+
+/* Cart drawer slides from left edge in RTL */
+html[dir="rtl"] .tq-wc-drawer {
+  right: auto;
+  left: 0;
+  transform: translateX(-100%);
+  border-left: none;
+  border-right: 1px solid rgba(52, 241, 199, 0.16);
+}
+
+html[dir="rtl"] .tq-wc-drawer-overlay.is-open .tq-wc-drawer {
+  transform: translateX(0);
+}
+
+/* Back-to-top button mirrors to bottom-left in RTL */
+html[dir="rtl"] .tq-back-to-top {
+  right: auto;
+  left: 24px;
+}
+
+/* Mobile full-screen drawer text alignment */
+html[dir="rtl"] .mobile-drawer-inner > a {
+  text-align: right;
+}
+
+/* Keep letter-spacing clean on Arabic script (prevents broken Arabic ligatures!) */
+html[lang="ar"] * {
+  letter-spacing: 0 !important;
+}
+
+/* Keep technical numeric badges & prices cleanly LTR */
+html[dir="rtl"] .pm-cta-2c-price-row,
+html[dir="rtl"] .tq-wc-cart-price,
+html[dir="rtl"] .tq-wc-subtotal-row strong,
+html[dir="rtl"] .x9-v7-detail-process {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+@media (max-width: 1023px) {
+  html[dir="rtl"] .tq-back-to-top {
+    left: 20px;
   }
 }

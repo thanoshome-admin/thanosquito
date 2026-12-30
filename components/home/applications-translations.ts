@@ -442,5 +442,169 @@ export const HOME_APPLICATIONS_TRANSLATIONS: Record<string, HomeApplicationsCopy
         ctaHref: "/contact/"
       }
     }
+  },
+  it: {
+    eyebrow: "APPLICAZIONI ESTERNE VERSATILI",
+    title: "Progettato per gli spazi che contano.",
+    modes: {
+      residential: {
+        tabLabel: "Residenziale",
+        heading: "Riconquista i tuoi spazi all’aperto.",
+        paragraphs: [
+          "Il caffè del mattino in terrazza. I pomeriggi a bordo piscina. Le cene con gli amici.",
+          "X9 è progettato per integrarsi con naturalezza nei luoghi in cui trascorri il tuo tempo all’aperto."
+        ],
+        scenes: [
+          { num: "01", label: "Giardini e cortili", image: RES_BACKYARDS, alt: "THANOSQUITO X9 in un giardino residenziale moderno" },
+          { num: "02", label: "Terrazze e patio", image: RES_PATIOS, alt: "THANOSQUITO X9 su una terrazza soleggiata" },
+          { num: "03", label: "Aree piscina", image: RES_POOLSIDE, alt: "THANOSQUITO X9 vicino a una piscina moderna" },
+          { num: "04", label: "Zone pranzo esterne", image: RES_DINING, alt: "THANOSQUITO X9 in una zona pranzo all’aperto" }
+        ],
+        footTitle: "Circa 750 m² (8.000 sq. ft.)",
+        footSub: "Area di copertura nominale",
+        ctaLabel: "Acquista X9",
+        ctaHref: "/products/#order-x9"
+      },
+      commercial: {
+        tabLabel: "Commerciale",
+        heading: "Controllo delle zanzare all’aperto per la tua attività.",
+        paragraphs: [
+          "Per hotel, resort, ristoranti e spazi commerciali curati dove l’esperienza degli ospiti conta davvero."
+        ],
+        scenes: [
+          { num: "01", label: "Hotel e resort", image: COM_HOTELS, alt: "THANOSQUITO X9 in un resort di lusso" },
+          { num: "02", label: "Ristorazione esterna", image: COM_DINING, alt: "THANOSQUITO X9 in un ristorante all’aperto" },
+          { num: "03", label: "Eventi e tempo libero", image: COM_EVENTS, alt: "THANOSQUITO X9 in una location per eventi" },
+          { num: "04", label: "Aree verdi commerciali", image: COM_LANDSCAPES, alt: "THANOSQUITO X9 in uno spazio commerciale" }
+        ],
+        footTitle: "Stai pianificando un progetto esterno?",
+        footSub: "Parla con il nostro team delle esigenze di controllo zanzare del tuo spazio.",
+        ctaLabel: "Parliamo del tuo progetto",
+        ctaHref: "/contact/"
+      }
+    }
+  },
+  pt: {
+    eyebrow: "APLICAÇÕES EXTERIORES VERSÁTEIS",
+    title: "Concebido para os espaços que importam.",
+    modes: {
+      residential: {
+        tabLabel: "Residencial",
+        heading: "Recupere os seus espaços exteriores.",
+        paragraphs: [
+          "O café da manhã no terraço. Tardes à beira da piscina. Jantares com amigos.",
+          "O X9 foi concebido para se integrar naturalmente nos locais onde passa tempo ao ar livre."
+        ],
+        scenes: [
+          { num: "01", label: "Jardins e quintais", image: RES_BACKYARDS, alt: "THANOSQUITO X9 num jardim residencial moderno" },
+          { num: "02", label: "Terraços e decks", image: RES_PATIOS, alt: "THANOSQUITO X9 num terraço ensolarado" },
+          { num: "03", label: "Zonas de piscina", image: RES_POOLSIDE, alt: "THANOSQUITO X9 junto a uma piscina moderna" },
+          { num: "04", label: "Refeições ao ar livre", image: RES_DINING, alt: "THANOSQUITO X9 numa área de refeições exterior" }
+        ],
+        footTitle: "Aprox. 750 m² (8 000 sq. ft.)",
+        footSub: "Área de cobertura nominal",
+        ctaLabel: "Comprar X9",
+        ctaHref: "/products/#order-x9"
+      },
+      commercial: {
+        tabLabel: "Comercial",
+        heading: "Controlo de mosquitos exterior para o seu negócio.",
+        paragraphs: [
+          "Para hotéis, resorts, restaurantes e espaços comerciais ajardinados onde a experiência do cliente é essencial."
+        ],
+        scenes: [
+          { num: "01", label: "Hotéis e resorts", image: COM_HOTELS, alt: "THANOSQUITO X9 num resort de luxo" },
+          { num: "02", label: "Restauração exterior", image: COM_DINING, alt: "THANOSQUITO X9 num restaurante ao ar livre" },
+          { num: "03", label: "Eventos e lazer", image: COM_EVENTS, alt: "THANOSQUITO X9 num espaço de eventos e lazer" },
+          { num: "04", label: "Paisagens comerciais", image: COM_LANDSCAPES, alt: "THANOSQUITO X9 num espaço comercial ajardinado" }
+        ],
+        footTitle: "Está a planear um projeto exterior?",
+        footSub: "Fale com a nossa equipa sobre as necessidades de controlo de mosquitos do seu local.",
+        ctaLabel: "Vamos falar sobre o seu projeto",
+        ctaHref: "/contact/"
+      }
+    }
+  },
+  el: {
+    eyebrow: "ΕΥΕΛΙΚΤΕΣ ΕΞΩΤΕΡΙΚΕΣ ΕΦΑΡΜΟΓΕΣ",
+    title: "Σχεδιασμένο για τους χώρους που μετρούν.",
+    modes: {
+      residential: {
+        tabLabel: "Οικιακή χρήση",
+        heading: "Ανακτήστε τον εξωτερικό σας χώρο.",
+        paragraphs: [
+          "Πρωινός καφές στη βεράντα. Απογεύματα δίπλα στην πισίνα. Δείπνο με φίλους.",
+          "Το X9 έχει σχεδιαστεί για να εντάσσεται φυσικά στα μέρη όπου περνάτε χρόνο σε εξωτερικούς χώρους."
+        ],
+        scenes: [
+          { num: "01", label: "Κήποι και αυλές", image: RES_BACKYARDS, alt: "THANOSQUITO X9 σε σύγχρονο οικιακό κήπο" },
+          { num: "02", label: "Βεράντες και ντεκ", image: RES_PATIOS, alt: "THANOSQUITO X9 σε ηλιόλουστη βεράντα" },
+          { num: "03", label: "Χώροι πισίνας", image: RES_POOLSIDE, alt: "THANOSQUITO X9 δίπλα σε σύγχρονη πισίνα" },
+          { num: "04", label: "Εξωτερική τραπεζαρία", image: RES_DINING, alt: "THANOSQUITO X9 σε εξωτερικό χώρο φαγητού" }
+        ],
+        footTitle: "Περίπου 750 m² (8.000 sq. ft.)",
+        footSub: "Ονομαστική περιοχή κάλυψης",
+        ctaLabel: "Αγοράστε το X9",
+        ctaHref: "/products/#order-x9"
+      },
+      commercial: {
+        tabLabel: "Επαγγελματική χρήση",
+        heading: "Έλεγχος κουνουπιών εξωτερικού χώρου για την επιχείρησή σας.",
+        paragraphs: [
+          "Για ξενοδοχεία, θέρετρα, εστιατόρια και διαμορφωμένους επαγγελματικούς χώρους όπου η εμπειρία του επισκέπτη έχει σημασία."
+        ],
+        scenes: [
+          { num: "01", label: "Ξενοδοχεία και θέρετρα", image: COM_HOTELS, alt: "THANOSQUITO X9 σε πολυτελές θέρετρο" },
+          { num: "02", label: "Εξωτερική εστίαση", image: COM_DINING, alt: "THANOSQUITO X9 σε υπαίθριο εστιατόριο" },
+          { num: "03", label: "Χώροι εκδηλώσεων και αναψυχής", image: COM_EVENTS, alt: "THANOSQUITO X9 σε χώρο εκδηλώσεων" },
+          { num: "04", label: "Επαγγελματικοί χώροι πρασίνου", image: COM_LANDSCAPES, alt: "THANOSQUITO X9 σε επαγγελματικό υπαίθριο χώρο" }
+        ],
+        footTitle: "Σχεδιάζετε ένα εξωτερικό έργο;",
+        footSub: "Συζητήστε με την ομάδα μας τις ανάγκες ελέγχου κουνουπιών του χώρου σας.",
+        ctaLabel: "Ας μιλήσουμε για το έργο σας",
+        ctaHref: "/contact/"
+      }
+    }
+  },
+  ar: {
+    eyebrow: "تطبيقات خارجية متعددة الاستخدامات",
+    title: "صُمم للمساحات التي تهمك.",
+    modes: {
+      residential: {
+        tabLabel: "سكني",
+        heading: "استعد مساحاتك الخارجية.",
+        paragraphs: [
+          "قهوة الصباح في الفناء. ظهيرات هادئة بجانب المسبح. عشاء مع الأصدقاء.",
+          "صُمم X9 ليندمج بشكل طبيعي في الأماكن التي تقضي فيها وقتك في الهواء الطلق."
+        ],
+        scenes: [
+          { num: "01", label: "الحدائق والأفنية", image: RES_BACKYARDS, alt: "THANOSQUITO X9 في حديقة منزلية حديثة" },
+          { num: "02", label: "التراسات والأسطح الخشبية", image: RES_PATIOS, alt: "THANOSQUITO X9 على تراس مشمس" },
+          { num: "03", label: "مناطق المسبح", image: RES_POOLSIDE, alt: "THANOSQUITO X9 بجانب مسبح منزلي حديث" },
+          { num: "04", label: "مناطق تناول الطعام الخارجية", image: RES_DINING, alt: "THANOSQUITO X9 في منطقة طعام خارجية" }
+        ],
+        footTitle: "نحو 750 m² (8,000 sq. ft.)",
+        footSub: "مساحة التغطية المقدّرة",
+        ctaLabel: "تسوّق X9",
+        ctaHref: "/products/#order-x9"
+      },
+      commercial: {
+        tabLabel: "تجاري",
+        heading: "مكافحة البعوض في الهواء الطلق لعملك.",
+        paragraphs: [
+          "للفنادق والمنتجعات والمطاعم والمساحات التجارية المنسقة حيث تكون تجربة الضيوف في مقدمة الأولويات."
+        ],
+        scenes: [
+          { num: "01", label: "الفنادق والمنتجعات", image: COM_HOTELS, alt: "THANOSQUITO X9 في منتجع فاخر" },
+          { num: "02", label: "المطاعم الخارجية", image: COM_DINING, alt: "THANOSQUITO X9 في مطعم خارجي" },
+          { num: "03", label: "الفعاليات والترفيه", image: COM_EVENTS, alt: "THANOSQUITO X9 في موقع فعاليات وترفيه" },
+          { num: "04", label: "المساحات التجارية المنسقة", image: COM_LANDSCAPES, alt: "THANOSQUITO X9 في ساحة تجارية حديثة" }
+        ],
+        footTitle: "هل تخطط لمشروع خارجي؟",
+        footSub: "ناقش احتياجات موقعك لمكافحة البعوض مع فريقنا.",
+        ctaLabel: "تحدث معنا عن مشروعك",
+        ctaHref: "/contact/"
+      }
+    }
   }
 };

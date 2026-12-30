@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect } from "react";
+import { useLanguage } from "../i18n/LanguageProvider";
+import { localizePath } from "../../lib/i18n/config";
 import { HOME_HERO_TRANSLATIONS } from "./hero-translations";
 import { HOME_PRODUCT_INTRO_TRANSLATIONS } from "./product-intro-translations";
 import { HOME_BIOMIMETIC_TRANSLATIONS } from "./biomimetic-translations";
@@ -13,6 +15,8 @@ import { HOME_PARTNERSHIPS_TRANSLATIONS } from "./partnerships-translations";
 type Cleanup = () => void;
 
 export default function useSiteInteractions() {
+  const { lang } = useLanguage();
+
   useEffect(() => {
     const cleanups: Cleanup[] = [];
     const observers: IntersectionObserver[] = [];
@@ -117,22 +121,12 @@ export default function useSiteInteractions() {
     const mobileLanguageCurrent =
       mobileLanguage?.querySelector<HTMLElement>(".mobile-lang-current");
 
-    let currentLang = "en";
+    let currentLang: string = lang;
     let currentFeatureId: "1" | "2" | "3" = "1";
     let syncExplorerFeature: (id: "1" | "2" | "3") => void = () => {};
     let currentAppMode: AppMode = "residential";
     let currentAppSceneIndex = 0;
     let renderApplications: () => void = () => {};
-
-    const closeLanguage = () => {
-      selector?.classList.remove("is-open");
-      languageToggle?.setAttribute("aria-expanded", "false");
-    };
-
-    const setMobileLanguage = (open: boolean) => {
-      mobileLanguage?.classList.toggle("is-open", open);
-      mobileLanguageToggle?.setAttribute("aria-expanded", String(open));
-    };
 
     const selectLanguage = (code: string) => {
       const label = code.toUpperCase();
@@ -284,54 +278,9 @@ export default function useSiteInteractions() {
       renderApplications();
     };
 
-    listen(languageToggle, "click", (event) => {
-      event.stopPropagation();
-      const isOpen = selector?.classList.toggle("is-open") ?? false;
-      languageToggle?.setAttribute("aria-expanded", String(isOpen));
-    });
-
-    desktopOptions.forEach((option) => {
-      listen(option, "click", (event) => {
-        event.stopPropagation();
-        if (option.dataset.lang) selectLanguage(option.dataset.lang);
-        closeLanguage();
-      });
-    });
-
-    listen(document, "click", (event) => {
-      if (event.target instanceof Node && selector && !selector.contains(event.target)) {
-        closeLanguage();
-      }
-    });
-
-    listen(mobileLanguageToggle, "click", (event) => {
-      event.stopPropagation();
-      setMobileLanguage(!mobileLanguage?.classList.contains("is-open"));
-    });
-
-    mobileOptions.forEach((option) => {
-      listen(option, "click", (event) => {
-        event.stopPropagation();
-        if (option.dataset.mobileLangOption) selectLanguage(option.dataset.mobileLangOption);
-        setMobileLanguage(false);
-      });
-    });
-
-    listen(document, "click", (event) => {
-      if (
-        event.target instanceof Node &&
-        mobileLanguage &&
-        !mobileLanguage.contains(event.target)
-      ) {
-        setMobileLanguage(false);
-      }
-    });
-
     listen(document, "keydown", (event) => {
       if ((event as KeyboardEvent).key === "Escape") {
         setMenu(false);
-        closeLanguage();
-        setMobileLanguage(false);
       }
     });
 
@@ -459,7 +408,7 @@ export default function useSiteInteractions() {
 
         if (appCta) {
           appCta.textContent = modeData.ctaLabel;
-          appCta.href = modeData.ctaHref;
+          appCta.href = localizePath(modeData.ctaHref, lang);
         }
       };
 
@@ -485,10 +434,12 @@ export default function useSiteInteractions() {
       });
     }
 
+    selectLanguage(lang);
+
     return () => {
       cleanups.forEach((cleanup) => cleanup());
       observers.forEach((observer) => observer.disconnect());
       body.classList.remove("menu-open");
     };
-  }, []);
+  }, [lang]);
 }

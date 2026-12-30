@@ -1,9 +1,12 @@
 "use client";
 
 import { useCart } from "./CartProvider";
+import { useLanguage } from "../i18n/LanguageProvider";
+import { t } from "../../lib/i18n/translate";
 
 export function HeaderCartButton() {
   const { cartCount, setIsCartOpen } = useCart();
+  const { lang } = useLanguage();
 
   return (
     <button
@@ -12,8 +15,8 @@ export function HeaderCartButton() {
       onClick={() => setIsCartOpen(true)}
       aria-label={
         cartCount > 0
-          ? `Open shopping cart with ${cartCount} ${cartCount === 1 ? "item" : "items"}`
-          : "Open shopping cart"
+          ? `${t("Open cart", lang)} (${cartCount})`
+          : t("Open cart", lang)
       }
     >
       <svg

@@ -69,4 +69,32 @@ export const HOME_HERO_TRANSLATIONS: Record<string, HomeHeroCopy> = {
     primaryCta: "Udforsk X9",
     secondaryCta: "Køb X9",
   },
+  it: {
+    subtitle: "Una nuova generazione di controllo delle zanzare per esterni.",
+    description:
+      "Progettato attorno al modo in cui le zanzare individuano i loro ospiti, X9 combina segnali attrattivi ispirati all’ospite con CO₂ catturata direttamente dall’aria.",
+    primaryCta: "Scopri X9",
+    secondaryCta: "Acquista X9",
+  },
+  pt: {
+    subtitle: "Uma nova geração de controlo de mosquitos no exterior.",
+    description:
+      "Concebido em torno da forma como os mosquitos encontram os seus hospedeiros, o X9 combina sinais de atração inspirados no hospedeiro com CO₂ captado diretamente do ar.",
+    primaryCta: "Explorar X9",
+    secondaryCta: "Comprar X9",
+  },
+  el: {
+    subtitle: "Μια νέα γενιά ελέγχου κουνουπιών εξωτερικού χώρου.",
+    description:
+      "Σχεδιασμένο με βάση τον τρόπο που τα κουνούπια εντοπίζουν τους ξενιστές τους, το X9 συνδυάζει σήματα προσέλκυσης εμπνευσμένα από τον ξενιστή με CO₂ που δεσμεύεται απευθείας από τον αέρα.",
+    primaryCta: "Εξερευνήστε το X9",
+    secondaryCta: "Αγοράστε το X9",
+  },
+  ar: {
+    subtitle: "جيل جديد لمكافحة البعوض في المساحات الخارجية.",
+    description:
+      "صُمم وفق الطريقة التي تعثر بها البعوضات على عائلها، حيث يجمع X9 بين إشارات جذب مستوحاة من العائل وغاز CO₂ الملتقَط مباشرة من الهواء.",
+    primaryCta: "استكشف X9",
+    secondaryCta: "تسوّق X9",
+  },
 };

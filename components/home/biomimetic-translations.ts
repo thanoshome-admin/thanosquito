@@ -220,5 +220,97 @@ export const HOME_BIOMIMETIC_TRANSLATIONS: Record<string, HomeBiomimeticCopy> = 
     step2Desc:
       "Vores undertrykssystem trækker myggene ind i opsamlingskammeret, hvor vedvarende luftstrøm gradvist udtørrer dem.",
     captureEmphasis: "Ingen spray. Ingen stød."
+  },
+  it: {
+    attractionEyebrow: "ATTRAZIONE BIOMIMETICA",
+    attractionTitleLine1: "Le zanzare seguono i segnali.",
+    attractionTitleLine2: "Noi li ricreiamo.",
+    attractionDesc:
+      "X9 imita i segnali sensoriali di un ospite umano per attirare le zanzare femmine in cerca di sangue.",
+    cues: [
+      "CO₂ (Respiro)",
+      "Odore umano",
+      "Calore corporeo",
+      "Umidità",
+      "Segnali visivi"
+    ],
+    step1Eyebrow: "01 — ATTRAZIONE",
+    step1Title: "Attratte dai segnali.",
+    step1Desc:
+      "X9 ricrea molteplici segnali sensoriali associati all’ospite per attirare le zanzare femmine in ricerca attiva.",
+    step2Eyebrow: "02 — CATTURA",
+    step2Title: "Catturate dal flusso d’aria.",
+    step2Desc:
+      "Il nostro sistema a pressione negativa attira le zanzare nella camera di raccolta, dove un flusso d’aria costante le disidrata gradualmente.",
+    captureEmphasis: "Nessuno spray. Nessuna scossa."
+  },
+  pt: {
+    attractionEyebrow: "ATRAÇÃO BIOMIMÉTICA",
+    attractionTitleLine1: "Os mosquitos seguem sinais.",
+    attractionTitleLine2: "Nós recriamo-los.",
+    attractionDesc:
+      "O X9 imita os sinais sensoriais de um hospedeiro humano para atrair mosquitos fêmea em busca de sangue.",
+    cues: [
+      "CO₂ (Respiração)",
+      "Odor humano",
+      "Calor corporal",
+      "Humidade",
+      "Sinais visuais"
+    ],
+    step1Eyebrow: "01 — ATRAÇÃO",
+    step1Title: "Atraídos por sinais.",
+    step1Desc:
+      "O X9 recria múltiplos sinais sensoriais associados ao hospedeiro para atrair mosquitos fêmea à procura de hospedeiro.",
+    step2Eyebrow: "02 — CAPTURA",
+    step2Title: "Capturados por fluxo de ar.",
+    step2Desc:
+      "O nosso sistema de captura por pressão negativa atrai os mosquitos para a câmara de recolha, onde um fluxo de ar contínuo os desidrata gradualmente.",
+    captureEmphasis: "Sem pulverizações. Sem choques."
+  },
+  el: {
+    attractionEyebrow: "ΒΙΟΜΙΜΗΤΙΚΗ ΠΡΟΣΕΛΚΥΣΗ",
+    attractionTitleLine1: "Τα κουνούπια ακολουθούν σήματα.",
+    attractionTitleLine2: "Εμείς τα αναπαράγουμε.",
+    attractionDesc:
+      "Το X9 μιμείται τα αισθητηριακά σήματα ενός ανθρώπινου ξενιστή για να προσελκύει θηλυκά κουνούπια που αναζητούν αίμα.",
+    cues: [
+      "CO₂ (Αναπνοή)",
+      "Ανθρώπινη οσμή",
+      "Θερμότητα σώματος",
+      "Υγρασία",
+      "Οπτικά σήματα"
+    ],
+    step1Eyebrow: "01 — ΠΡΟΣΕΛΚΥΣΗ",
+    step1Title: "Προσελκύονται από σήματα.",
+    step1Desc:
+      "Το X9 αναπαράγει πολλαπλά αισθητηριακά σήματα που σχετίζονται με τον ξενιστή για να προσελκύει θηλυκά κουνούπια σε αναζήτηση τροφής.",
+    step2Eyebrow: "02 — ΣΥΛΛΗΨΗ",
+    step2Title: "Συλλαμβάνονται με ροή αέρα.",
+    step2Desc:
+      "Το σύστημα αρνητικής πίεσης οδηγεί τα κουνούπια στον θάλαμο συλλογής, όπου η συνεχής ροή αέρα τα αφυδατώνει σταδιακά.",
+    captureEmphasis: "Χωρίς ψεκασμό. Χωρίς ηλεκτροπληξία."
+  },
+  ar: {
+    attractionEyebrow: "الجذب بالمحاكاة الحيوية",
+    attractionTitleLine1: "البعوض يتبع الإشارات.",
+    attractionTitleLine2: "ونحن نعيد ابتكارها.",
+    attractionDesc:
+      "يحاكي X9 الإشارات الحسية للعائل البشري لجذب إناث البعوض الباحثة عن وجبة دم.",
+    cues: [
+      "CO₂ (التنفس)",
+      "رائحة الإنسان",
+      "حرارة الجسم",
+      "الرطوبة",
+      "الإشارات البصرية"
+    ],
+    step1Eyebrow: "01 — الجذب",
+    step1Title: "تنجذب بالإشارات.",
+    step1Desc:
+      "يعيد X9 توليد عدة إشارات حسية مرتبطة بالعائل لجذب إناث البعوض الباحثة عن عائل.",
+    step2Eyebrow: "02 — الاصطياد",
+    step2Title: "تُصطاد بتدفق الهواء.",
+    step2Desc:
+      "يسحب نظام الضغط السلبي البعوض إلى حجرة الجمع، حيث يعمل تدفق الهواء المستمر على تجفيفه تدريجياً.",
+    captureEmphasis: "بدون رش كيميائي. بدون صعق كهربائي."
   }
 };

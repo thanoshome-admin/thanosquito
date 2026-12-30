@@ -88,4 +88,40 @@ export const HOME_PRODUCT_INTRO_TRANSLATIONS: Record<string, HomeProductIntroCop
     desc2:
       "Ved at forene værtsinspireret tiltrækning med målrettet ingeniørkunst tilbyder X9 en anderledes tilgang til myggebekæmpelse i uderum.",
   },
+  it: {
+    eyebrow: "SCOPRI THANOSQUITO X9",
+    title: "Scopri l’ospite artificiale.",
+    kicker: "Progettato attorno alla zanzara.",
+    desc1:
+      "THANOSQUITO X9 è un sistema integrato da esterno per la cattura delle zanzare ispirato al modo in cui percepiscono e individuano i loro ospiti.",
+    desc2:
+      "Unendo attrazione ispirata all’ospite e ingegneria mirata, X9 offre un approccio diverso al controllo delle zanzare negli spazi esterni.",
+  },
+  pt: {
+    eyebrow: "APRESENTAMOS O THANOSQUITO X9",
+    title: "Conheça o hospedeiro artificial.",
+    kicker: "Concebido em torno do mosquito.",
+    desc1:
+      "O THANOSQUITO X9 é um sistema exterior integrado de captura de mosquitos inspirado na forma como estes percecionam e localizam os seus hospedeiros.",
+    desc2:
+      "Ao reunir atração inspirada no hospedeiro e engenharia rigorosa, o X9 oferece uma abordagem diferente ao controlo de mosquitos em espaços exteriores.",
+  },
+  el: {
+    eyebrow: "ΠΑΡΟΥΣΙΑΖΟΥΜΕ ΤΟ THANOSQUITO X9",
+    title: "Γνωρίστε τον τεχνητό ξενιστή.",
+    kicker: "Σχεδιασμένο γύρω από το κουνούπι.",
+    desc1:
+      "Το THANOSQUITO X9 είναι ένα ολοκληρωμένο εξωτερικό σύστημα σύλληψης κουνουπιών, εμπνευσμένο από τον τρόπο με τον οποίο τα κουνούπια αντιλαμβάνονται και εντοπίζουν τους ξενιστές τους.",
+    desc2:
+      "Συνδυάζοντας την προσέλκυση εμπνευσμένη από τον ξενιστή με στοχευμένη μηχανική, το X9 προσφέρει μια διαφορετική προσέγγιση στον έλεγχο των κουνουπιών σε εξωτερικούς χώρους.",
+  },
+  ar: {
+    eyebrow: "نقدّم لك THANOSQUITO X9",
+    title: "تعرّف على العائل الاصطناعي.",
+    kicker: "صُمم حول سلوك البعوض.",
+    desc1:
+      "THANOSQUITO X9 هو نظام خارجي متكامل لاصطياد البعوض مستوحى من الطريقة التي تدرك بها البعوضات عائلها وتحدد موقعه.",
+    desc2:
+      "من خلال الجمع بين الجذب المستوحى من العائل والهندسة الدقيقة، يقدم X9 نهجاً مختلفاً لمكافحة البعوض في المساحات الخارجية.",
+  },
 };

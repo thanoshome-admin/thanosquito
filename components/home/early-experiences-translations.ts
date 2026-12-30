@@ -209,5 +209,93 @@ export const HOME_EARLY_EXPERIENCES_TRANSLATIONS: Record<string, HomeEarlyExperi
         body: "Ingen eksterne gasflasker at købe, opbevare eller udskifte. En integreret CO₂-forsyning gør den daglige drift enklere."
       }
     ]
+  },
+  it: {
+    eyebrow: "L’ESPERIENZA X9",
+    title: "Scopri la differenza.",
+    description: "Un approccio diverso al controllo delle zanzare, progettato per la vita quotidiana all’aperto.",
+    items: [
+      {
+        num: "01",
+        title: "Cattura delle zanzare",
+        body: "Osserva ciò che X9 cattura. La camera di raccolta consente di controllare facilmente le zanzare catturate e di vedere il sistema in azione."
+      },
+      {
+        num: "02",
+        title: "Configurazione e uso quotidiano",
+        body: "Dalla prima installazione all’uso di ogni giorno, X9 è progettato per integrarsi con naturalezza negli spazi esterni, con comandi intuitivi e manutenzione semplice."
+      },
+      {
+        num: "03",
+        title: "Senza bombole di gas",
+        body: "Nessuna bombola esterna da acquistare, conservare o sostituire. Un’alimentazione integrata di CO₂ semplifica la gestione quotidiana."
+      }
+    ]
+  },
+  pt: {
+    eyebrow: "A EXPERIÊNCIA X9",
+    title: "Sinta a diferença.",
+    description: "Uma abordagem diferente ao controlo de mosquitos, pensada para o dia a dia ao ar livre.",
+    items: [
+      {
+        num: "01",
+        title: "Captura de mosquitos",
+        body: "Veja o que o X9 captura. A câmara de recolha facilita verificar os mosquitos apanhados e observar o sistema em funcionamento."
+      },
+      {
+        num: "02",
+        title: "Instalação e uso diário",
+        body: "Da instalação inicial à utilização diária, o X9 foi concebido para se integrar naturalmente na sua rotina exterior, com comandos intuitivos e manutenção simples."
+      },
+      {
+        num: "03",
+        title: "Sem botijas de gás",
+        body: "Sem botijas de gás externas para comprar, guardar ou substituir. Um fornecimento integrado de CO₂ simplifica o funcionamento diário."
+      }
+    ]
+  },
+  el: {
+    eyebrow: "Η ΕΜΠΕΙΡΙΑ X9",
+    title: "Ζήστε τη διαφορά.",
+    description: "Μια διαφορετική προσέγγιση στον έλεγχο των κουνουπιών, σχεδιασμένη για την καθημερινή ζωή σε εξωτερικούς χώρους.",
+    items: [
+      {
+        num: "01",
+        title: "Σύλληψη κουνουπιών",
+        body: "Δείτε τι συλλαμβάνει το X9. Ο θάλαμος συλλογής διευκολύνει τον έλεγχο των κουνουπιών που έχουν παγιδευτεί και την παρακολούθηση του συστήματος εν δράσει."
+      },
+      {
+        num: "02",
+        title: "Εγκατάσταση και καθημερινή χρήση",
+        body: "Από την αρχική εγκατάσταση έως την καθημερινή λειτουργία, το X9 εντάσσεται φυσικά στη ρουτίνα του εξωτερικού σας χώρου με εύχρηστο έλεγχο και απλή συντήρηση."
+      },
+      {
+        num: "03",
+        title: "Ζωή χωρίς φιάλες αερίου",
+        body: "Χωρίς εξωτερικές φιάλες αερίου για αγορά, αποθήκευση ή αντικατάσταση. Η ενσωματωμένη παροχή CO₂ απλοποιεί την καθημερινή λειτουργία."
+      }
+    ]
+  },
+  ar: {
+    eyebrow: "تجربة X9",
+    title: "اختبر الفرق.",
+    description: "نهج مختلف لمكافحة البعوض، صُمم ليتناغم مع الحياة اليومية في الهواء الطلق.",
+    items: [
+      {
+        num: "01",
+        title: "اصطياد البعوض",
+        body: "شاهد ما يصطاده X9 بنفسك. تتيح حجرة الجمع فحص البعوض المجمّع بسهولة وملاحظة أداء النظام عملياً."
+      },
+      {
+        num: "02",
+        title: "الإعداد والاستخدام اليومي",
+        body: "من الإعداد الأولي إلى التشغيل اليومي، صُمم X9 ليندمج بسلاسة في روتينك الخارجي بفضل عناصر تحكم بديهية وصيانة بسيطة."
+      },
+      {
+        num: "03",
+        title: "حياة بدون أسطوانات غاز",
+        body: "لا حاجة لشراء أسطوانات غاز خارجية أو تخزينها أو استبدالها. يوفر نظام CO₂ المتكامل تشغيلاً يومياً أسهل بكثير."
+      }
+    ]
   }
 };

@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
-import LegalPage from "../../components/home/LegalPage";
+import { buildPageMetadata } from "../../../lib/i18n/seo";
+import { isValidLang } from "../../../lib/i18n/config";
+import LegalPage from "../../../components/home/LegalPage";
 
-export const metadata: Metadata = {
-  title: "Privacy Policy",
-  description: "Privacy information for the THANOSQUITO website.",
-};
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  return buildPageMetadata("privacy", isValidLang(lang) ? lang : "en");
+}
 
-export default function PrivacyPolicyPage() {
+export default function Page() {
   return (
     <LegalPage title="Privacy Policy">
       <section>

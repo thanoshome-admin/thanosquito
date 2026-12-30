@@ -1,5 +1,10 @@
+"use client";
+
+import { LocalizedTree } from "../i18n/LocalizedTree";
+
 export default function SiteFooter() {
   return (
+<LocalizedTree>
 <footer aria-label="THANOSQUITO global footer" className="x9-footer">
 <div className="x9-footer-inner">
 <div className="x9-footer-grid">
@@ -35,5 +40,6 @@ export default function SiteFooter() {
 </div>
 </div>
 </footer>
+</LocalizedTree>
   );
 }

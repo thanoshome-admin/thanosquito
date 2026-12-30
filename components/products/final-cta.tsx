@@ -2,8 +2,11 @@
 
 import { DARK_GRAY_X9_PRODUCT } from "../../lib/woocommerce";
 import { useCart, type CatalogProduct } from "../commerce/CartProvider";
+import { useLanguage } from "../i18n/LanguageProvider";
+import { t } from "../../lib/i18n/translate";
 
 export function FinalCta() {
+  const { lang } = useLanguage();
   const { getStock, addToCart, startCheckout, checkoutLoading } = useCart();
   const activeProduct = DARK_GRAY_X9_PRODUCT as CatalogProduct;
   const stock = getStock(activeProduct);
@@ -15,21 +18,32 @@ export function FinalCta() {
 
   function renderStockPill() {
     if (isOut) {
-      return <span className="pm-cta-2c-stock pm-cta-2c-stock-out">Out of Stock</span>;
+      return (
+        <span className="pm-cta-2c-stock pm-cta-2c-stock-out">
+          {t("Out of Stock", lang)}
+        </span>
+      );
     }
-    return <span className="pm-cta-2c-stock pm-cta-2c-stock-in">In Stock</span>;
+    return (
+      <span className="pm-cta-2c-stock pm-cta-2c-stock-in">
+        {t("In Stock", lang)}
+      </span>
+    );
   }
 
   return (
     <section aria-labelledby="pm-cta-title" className="pm pm-cta pm-cta-2c" id="order-x9">
       <span aria-hidden="true" className="pm-cta-legacy-anchor" id="contact" />
       <div className="pm-cta-inner container">
-        <p className="pm-eyebrow">Discover THANOSQUITO X9</p>
+        <p className="pm-eyebrow">{t("Discover THANOSQUITO X9", lang)}</p>
         <h2 className="pm-cta-title" id="pm-cta-title">
-          Bring THANOSQUITO X9 Home.
+          {t("Bring THANOSQUITO X9 Home.", lang)}
         </h2>
         <p className="pm-cta-desc">
-          Thoughtfully engineered for quiet outdoor living. Order your THANOSQUITO X9 directly.
+          {t(
+            "Thoughtfully engineered for quiet outdoor living. Order your THANOSQUITO X9 directly.",
+            lang
+          )}
         </p>
 
         <div className="pm-cta-2c-card">
@@ -42,14 +56,14 @@ export function FinalCta() {
               width={680}
               height={1512}
             />
-            <span className="pm-cta-2c-caption">{activeProduct.finish}</span>
+            <span className="pm-cta-2c-caption">{t(activeProduct.finish, lang)}</span>
           </div>
 
           <div className="pm-cta-2c-details">
             <div className="pm-cta-2c-top">
               <div>
                 <p className="pm-cta-2c-kicker">THANOSQUITO X9</p>
-                <div className="pm-cta-2c-price-row">
+                <div className="pm-cta-2c-price-row" dir="ltr">
                   <span className="pm-cta-2c-price">${formattedPrice}</span>
                   <span className="pm-cta-2c-currency">USD</span>
                 </div>
@@ -58,11 +72,15 @@ export function FinalCta() {
             </div>
 
             <p className="pm-cta-2c-spec">
-              <span className="pm-cta-2c-spec-label">Finish:</span> Dark Gray
+              <span className="pm-cta-2c-spec-label">{t("Finish:", lang)}</span>{" "}
+              {t("Dark Gray", lang)}
             </p>
 
             <p className="pm-cta-2c-included">
-              Complete X9 System · Integrated CO₂ Module &amp; Collection Chamber Included
+              {t(
+                "Complete X9 System · Integrated CO₂ Module & Collection Chamber Included",
+                lang
+              )}
             </p>
 
             <div className="pm-cta-actions pm-cta-2c-actions">
@@ -85,7 +103,9 @@ export function FinalCta() {
                   ])
                 }
               >
-                {checkoutLoading ? "Preparing Checkout..." : "Buy Now"}
+                {checkoutLoading
+                  ? t("Preparing Checkout...", lang)
+                  : t("Buy Now", lang)}
               </button>
               <button
                 type="button"
@@ -93,16 +113,16 @@ export function FinalCta() {
                 disabled={isOut}
                 onClick={() => addToCart(activeProduct, 1)}
               >
-                {isOut ? "Out of Stock" : "Add to Cart"}
+                {isOut ? t("Out of Stock", lang) : t("Add to Cart", lang)}
               </button>
             </div>
 
             <div className="pm-cta-2c-trust">
-              <span>Free Express Shipping</span>
+              <span>{t("Free Express Shipping", lang)}</span>
               <span aria-hidden="true">·</span>
-              <span>30-Day Home Trial</span>
+              <span>{t("30-Day Home Trial", lang)}</span>
               <span aria-hidden="true">·</span>
-              <span>2-Year Warranty</span>
+              <span>{t("2-Year Warranty", lang)}</span>
             </div>
           </div>
         </div>

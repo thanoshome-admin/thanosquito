@@ -321,5 +321,141 @@ export const HOME_EXPLORER_TRANSLATIONS: Record<string, HomeExplorerCopy> = {
         shot: "3"
       }
     }
+  },
+  it: {
+    eyebrow: "ESPLORATORE PRODOTTO",
+    title: "Scopri X9 da vicino.",
+    sub: "Seleziona una funzione per vedere come funziona X9 ogni giorno.",
+    features: {
+      "1": {
+        navName: "Configurazione e comandi",
+        navDesc: "Tre semplici passaggi per iniziare.",
+        detailTitle: "Facile da configurare. Facile da usare.",
+        detailDesc:
+          "Inserisci l’attrattivo, collega X9 alla corrente e seleziona la modalità LOOP. Usa il display integrato per verificare la modalità attiva, l’avanzamento del ciclo e i promemoria di sostituzione dei moduli.",
+        shot: "1"
+      },
+      "2": {
+        navName: "Funzionamento automatico",
+        navDesc: "Configuralo e lascialo lavorare.",
+        caption: "CATTURA E RILASCIO DI CO₂",
+        detailTitle: "Lascia che la modalità LOOP faccia il lavoro.",
+        detailDesc:
+          "In modalità LOOP, X9 cattura CO₂ per quattro ore e poi la rilascia nelle quattro ore successive. Il ciclo si ripete automaticamente.",
+        energy: "Circa 2 kWh al giorno.",
+        shot: "2"
+      },
+      "3": {
+        navName: "Manutenzione semplice",
+        navDesc: "Contenitore lavabile. Consumabili sostituibili.",
+        caption: "CONTENITORE DI RACCOLTA LAVABILE",
+        detailTitle: "Svuota, risciacqua e riutilizza.",
+        detailDesc:
+          "Basta rimuovere, svuotare e risciacquare il contenitore di raccolta. Lascialo asciugare prima di reinstallarlo. L’attrattivo e il modulo di cattura CO₂ possono essere sostituiti separatamente.",
+        shot: "3"
+      }
+    }
+  },
+  pt: {
+    eyebrow: "EXPLORADOR DO PRODUTO",
+    title: "Explore o X9 de perto.",
+    sub: "Selecione uma funcionalidade para ver como o X9 funciona no dia a dia.",
+    features: {
+      "1": {
+        navName: "Configuração e controlos",
+        navDesc: "Três passos simples para começar.",
+        detailTitle: "Fácil de instalar. Fácil de utilizar.",
+        detailDesc:
+          "Insira o atrativo, ligue o X9 à corrente e selecione o modo LOOP. Utilize o ecrã integrado para verificar o modo atual, o progresso do ciclo e os lembretes de substituição dos módulos.",
+        shot: "1"
+      },
+      "2": {
+        navName: "Funcionamento automático",
+        navDesc: "Configure e deixe funcionar.",
+        caption: "CAPTURA E LIBERTAÇÃO DE CO₂",
+        detailTitle: "Deixe o modo LOOP fazer o trabalho.",
+        detailDesc:
+          "No modo LOOP, o X9 capta CO₂ durante quatro horas e liberta-o nas quatro horas seguintes. O ciclo repete-se automaticamente.",
+        energy: "Aprox. 2 kWh por dia.",
+        shot: "2"
+      },
+      "3": {
+        navName: "Manutenção simples",
+        navDesc: "Recipiente lavável. Consumíveis substituíveis.",
+        caption: "RECIPIENTE DE RECOLHA LAVÁVEL",
+        detailTitle: "Esvazie, enxague e reutilize.",
+        detailDesc:
+          "Basta remover, esvaziar e enxaguar o recipiente de recolha. Deixe secar antes de voltar a colocar. O atrativo e o módulo de captura de CO₂ podem ser substituídos em separado.",
+        shot: "3"
+      }
+    }
+  },
+  el: {
+    eyebrow: "ΕΞΕΡΕΥΝΗΣΗ ΠΡΟΪΟΝΤΟΣ",
+    title: "Ανακαλύψτε το X9 από κοντά.",
+    sub: "Επιλέξτε μια λειτουργία για να δείτε πώς λειτουργεί το X9 στην καθημερινότητα.",
+    features: {
+      "1": {
+        navName: "Εγκατάσταση και έλεγχος",
+        navDesc: "Τρία απλά βήματα για να ξεκινήσετε.",
+        detailTitle: "Εύκολη εγκατάσταση. Εύκολη χρήση.",
+        detailDesc:
+          "Τοποθετήστε το προσελκυστικό, συνδέστε το X9 στο ρεύμα και επιλέξτε τη λειτουργία LOOP. Χρησιμοποιήστε την ενσωματωμένη οθόνη για να ελέγχετε την τρέχουσα λειτουργία, την πρόοδο του κύκλου και τις υπενθυμίσεις αντικατάστασης μονάδων.",
+        shot: "1"
+      },
+      "2": {
+        navName: "Αυτόματη λειτουργία",
+        navDesc: "Ρυθμίστε το και αφήστε το να δουλεύει.",
+        caption: "ΔΕΣΜΕΥΣΗ ΚΑΙ ΑΠΕΛΕΥΘΕΡΩΣΗ CO₂",
+        detailTitle: "Αφήστε τη λειτουργία LOOP να κάνει τη δουλειά.",
+        detailDesc:
+          "Στη λειτουργία LOOP, το X9 δεσμεύει CO₂ για τέσσερις ώρες και στη συνέχεια το απελευθερώνει τις επόμενες τέσσερις ώρες. Ο κύκλος επαναλαμβάνεται αυτόματα.",
+        energy: "Περίπου 2 kWh την ημέρα.",
+        shot: "2"
+      },
+      "3": {
+        navName: "Εύκολη συντήρηση",
+        navDesc: "Πλενόμενο δοχείο. Αντικαταστάσιμα αναλώσιμα.",
+        caption: "ΠΛΕΝΟΜΕΝΟ ΔΟΧΕΙΟ ΣΥΛΛΟΓΗΣ",
+        detailTitle: "Αδειάστε, ξεπλύνετε και επαναχρησιμοποιήστε.",
+        detailDesc:
+          "Απλώς αφαιρέστε, αδειάστε και ξεπλύνετε το δοχείο συλλογής. Αφήστε το να στεγνώσει πριν το επανατοποθετήσετε. Το προσελκυστικό και η μονάδα δέσμευσης CO₂ αντικαθίστανται ξεχωριστά.",
+        shot: "3"
+      }
+    }
+  },
+  ar: {
+    eyebrow: "مستكشف المنتج",
+    title: "استكشف X9 عن قرب.",
+    sub: "اختر ميزة لتتعرف على كيفية عمل X9 في الاستخدام اليومي.",
+    features: {
+      "1": {
+        navName: "الإعداد والتحكم",
+        navDesc: "ثلاث خطوات بسيطة للبدء.",
+        detailTitle: "سهل الإعداد. سهل الاستخدام.",
+        detailDesc:
+          "أدخل مادة الجذب، وصّل X9 بالكهرباء، واختر وضع LOOP. استخدم الشاشة المدمجة لمتابعة الوضع الحالي وتقدم الدورة وتذكيرات استبدال الوحدات.",
+        shot: "1"
+      },
+      "2": {
+        navName: "التشغيل التلقائي",
+        navDesc: "اضبطه ودعه يعمل.",
+        caption: "التقاط وإطلاق غاز CO₂",
+        detailTitle: "دع وضع LOOP يتولى المهمة.",
+        detailDesc:
+          "في وضع LOOP، يلتقط X9 غاز CO₂ لمدة أربع ساعات، ثم يطلقه خلال الأربع ساعات التالية. وتتكرر الدورة تلقائياً.",
+        energy: "نحو 2 kWh يومياً.",
+        shot: "2"
+      },
+      "3": {
+        navName: "صيانة سهلة",
+        navDesc: "حاوية قابلة للغسل. مستهلكات قابلة للاستبدال.",
+        caption: "حاوية جمع قابلة للغسل",
+        detailTitle: "أفرغ واشطف وأعد الاستخدام.",
+        detailDesc:
+          "ما عليك سوى إزالة حاوية الجمع وتفريغها وشطفها. اتركها تجف قبل إعادة تركيبها. يمكن استبدال مادة الجذب ووحدة التقاط CO₂ بشكل منفصل.",
+        shot: "3"
+      }
+    }
   }
 };

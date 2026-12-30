@@ -3,6 +3,8 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { PRODUCTS } from "../../lib/woocommerce";
 import { useCart, type CatalogProduct } from "./CartProvider";
+import { useLanguage } from "../i18n/LanguageProvider";
+import { t } from "../../lib/i18n/translate";
 
 type OrderResult = {
   found: boolean;
@@ -16,6 +18,7 @@ type OrderResult = {
 };
 
 export function CommerceUI() {
+  const { lang } = useLanguage();
   const {
     cart,
     cartCount,
@@ -90,7 +93,7 @@ export function CommerceUI() {
       const data = await res.json();
       setOrderResult(data);
     } catch {
-      setOrderResult({ found: false, error: "Unable to reach WooCommerce Order API." });
+      setOrderResult({ found: false, error: t("Unable to reach WooCommerce Order API.", lang) });
     } finally {
       setOrderLoading(false);
     }
@@ -107,21 +110,21 @@ export function CommerceUI() {
           className="tq-wc-drawer"
           role="dialog"
           aria-modal={isCartOpen}
-          aria-label="Shopping Cart"
+          aria-label={t("Shopping Cart", lang)}
           onClick={(e) => e.stopPropagation()}
         >
           <div className="tq-wc-drawer-header">
             <div className="tq-wc-drawer-heading">
-              <h2 className="tq-wc-drawer-title">Your Cart</h2>
+              <h2 className="tq-wc-drawer-title">{t("Your Cart", lang)}</h2>
               <span className="tq-wc-drawer-count">
-                {cartCount} {cartCount === 1 ? "item" : "items"}
+                {cartCount} {t(cartCount === 1 ? "item" : "items", lang)}
               </span>
             </div>
             <button
               type="button"
               className="tq-wc-close"
               onClick={() => setIsCartOpen(false)}
-              aria-label="Close cart"
+              aria-label={t("Close cart", lang)}
             >
               ×
             </button>
@@ -130,16 +133,16 @@ export function CommerceUI() {
           <div className="tq-wc-drawer-body">
             {cart.length === 0 ? (
               <div className="tq-wc-empty">
-                <p className="tq-wc-empty-title">Your cart is empty.</p>
+                <p className="tq-wc-empty-title">{t("Your cart is empty.", lang)}</p>
                 <p className="tq-wc-empty-text">
-                  Add THANOSQUITO X9 to your cart to proceed with checkout.
+                  {t("Add THANOSQUITO X9 to your cart to proceed with checkout.", lang)}
                 </p>
                 <button
                   type="button"
                   className="tq-wc-btn-primary"
                   onClick={() => setIsCartOpen(false)}
                 >
-                  Continue Shopping
+                  {t("Continue Shopping", lang)}
                 </button>
               </div>
             ) : (
@@ -161,7 +164,7 @@ export function CommerceUI() {
                     item.wcProductId === 14 || item.slug.startsWith("x9-")
                       ? "THANOSQUITO X9"
                       : item.name;
-                  const displayFinish = item.finish || "Dark Gray";
+                  const displayFinish = t(item.finish || "Dark Gray", lang);
 
                   return (
                     <li key={item.slug} className="tq-wc-cart-item">
@@ -172,17 +175,25 @@ export function CommerceUI() {
                       <div className="tq-wc-cart-info">
                         <div className="tq-wc-cart-top">
                           <div className="tq-wc-cart-name">{displayTitle}</div>
-                          <div className="tq-wc-cart-price">${formattedUnitPrice}</div>
+                          <div className="tq-wc-cart-price" dir="ltr">
+                            ${formattedUnitPrice}
+                          </div>
                         </div>
-                        <div className="tq-wc-cart-finish">Finish: {displayFinish}</div>
+                        <div className="tq-wc-cart-finish">
+                          {t("Finish:", lang)} {displayFinish}
+                        </div>
                         <div className="tq-wc-cart-controls">
-                          <div className="tq-wc-stepper tq-wc-cart-stepper" aria-label="Quantity">
+                          <div
+                            className="tq-wc-stepper tq-wc-cart-stepper"
+                            aria-label={t("Quantity", lang)}
+                            dir="ltr"
+                          >
                             <button
                               type="button"
                               onClick={() =>
                                 updateQty(item.slug, item.quantity - 1, stock.stockQuantity)
                               }
-                              aria-label="Decrease quantity"
+                              aria-label={t("Decrease quantity", lang)}
                             >
                               −
                             </button>
@@ -193,7 +204,7 @@ export function CommerceUI() {
                               onClick={() =>
                                 updateQty(item.slug, item.quantity + 1, stock.stockQuantity)
                               }
-                              aria-label="Increase quantity"
+                              aria-label={t("Increase quantity", lang)}
                             >
                               +
                             </button>
@@ -203,11 +214,13 @@ export function CommerceUI() {
                             className="tq-wc-remove"
                             onClick={() => removeFromCart(item.slug)}
                           >
-                            Remove
+                            {t("Remove", lang)}
                           </button>
                         </div>
                         {atMax && (
-                          <div className="tq-wc-stock-cap">Max available stock reached</div>
+                          <div className="tq-wc-stock-cap">
+                            {t("Max available stock reached", lang)}
+                          </div>
                         )}
                       </div>
                     </li>
@@ -221,26 +234,32 @@ export function CommerceUI() {
             <div className="tq-wc-drawer-footer">
               {checkoutError && <div className="tq-wc-error">{checkoutError}</div>}
               <div className="tq-wc-subtotal-row">
-                <span>Subtotal</span>
-                <strong>${formattedSubtotal}</strong>
+                <span>{t("Subtotal", lang)}</span>
+                <strong dir="ltr">${formattedSubtotal}</strong>
               </div>
-              <p className="tq-wc-note">Shipping and taxes calculated at checkout.</p>
+              <p className="tq-wc-note">
+                {t("Shipping and taxes calculated at checkout.", lang)}
+              </p>
               <button
                 type="button"
                 className="tq-wc-btn-primary tq-wc-btn-full"
                 disabled={checkoutLoading}
                 onClick={() => startCheckout()}
               >
-                {checkoutLoading ? "Preparing Checkout..." : "Proceed to Checkout"}
+                {checkoutLoading
+                  ? t("Preparing Checkout...", lang)
+                  : t("Proceed to Checkout", lang)}
               </button>
               <button
                 type="button"
                 className="tq-wc-btn-continue"
                 onClick={() => setIsCartOpen(false)}
               >
-                Continue Shopping
+                {t("Continue Shopping", lang)}
               </button>
-              <p className="tq-wc-drawer-trust">Secure Checkout · 2-Year Warranty</p>
+              <p className="tq-wc-drawer-trust">
+                {t("Secure Checkout · 2-Year Warranty", lang)}
+              </p>
             </div>
           )}
         </aside>
@@ -253,27 +272,36 @@ export function CommerceUI() {
         >
           <div className="tq-wc-modal" onClick={(e) => e.stopPropagation()}>
             <div className="tq-wc-modal-head">
-              <span className="tq-wc-pill-ok">Stock Verified · WooCommerce Handoff</span>
+              <span className="tq-wc-pill-ok">
+                {t("Stock Verified · WooCommerce Handoff", lang)}
+              </span>
               <button
                 type="button"
                 className="tq-wc-close"
                 onClick={() => setCheckoutPreview(null)}
-                aria-label="Close checkout preview"
+                aria-label={t("Close checkout preview", lang)}
               >
                 ✕
               </button>
             </div>
-            <h3 className="tq-wc-modal-title">Ready for WooCommerce Checkout</h3>
+            <h3 className="tq-wc-modal-title">
+              {t("Ready for WooCommerce Checkout", lang)}
+            </h3>
             <p className="tq-wc-modal-desc">
-              Configure <code>WC_STORE_URL</code> in Vercel Project Settings to redirect shoppers directly to your WordPress + WooCommerce checkout (Stripe / PayPal / Apple Pay) with this verified order payload:
+              {t(
+                "Configure WC_STORE_URL in Vercel Project Settings to redirect shoppers directly to your WordPress + WooCommerce checkout (Stripe / PayPal / Apple Pay) with this verified order payload:",
+                lang
+              )}
             </p>
             <div className="tq-wc-url-box">
-              <div className="tq-wc-url-label">Target Checkout Redirect URL</div>
-              <code className="tq-wc-url-code">
+              <div className="tq-wc-url-label">
+                {t("Target Checkout Redirect URL", lang)}
+              </div>
+              <code className="tq-wc-url-code" dir="ltr">
                 {checkoutPreview.simulatedCheckoutUrl || checkoutPreview.checkoutUrl}
               </code>
             </div>
-            <pre className="tq-wc-json">
+            <pre className="tq-wc-json" dir="ltr">
               {JSON.stringify(
                 {
                   verified: checkoutPreview.verified,
@@ -293,14 +321,14 @@ export function CommerceUI() {
                   setCheckoutPreview(null);
                 }}
               >
-                Reset Demo Cart
+                {t("Reset Demo Cart", lang)}
               </button>
               <button
                 type="button"
                 className="tq-wc-btn-primary"
                 onClick={() => setCheckoutPreview(null)}
               >
-                Continue Browsing
+                {t("Continue Browsing", lang)}
               </button>
             </div>
           </div>
@@ -315,25 +343,30 @@ export function CommerceUI() {
           <div className="tq-wc-modal" onClick={(e) => e.stopPropagation()}>
             <div className="tq-wc-modal-head">
               <h3 className="tq-wc-modal-title" style={{ margin: 0 }}>
-                Track WooCommerce Order
+                {t("Track WooCommerce Order", lang)}
               </h3>
               <button
                 type="button"
                 className="tq-wc-close"
                 onClick={() => setIsOrderModalOpen(false)}
-                aria-label="Close order tracker"
+                aria-label={t("Close order tracker", lang)}
               >
                 ✕
               </button>
             </div>
             <p className="tq-wc-modal-desc">
-              Query live order fulfillment status via WordPress + WooCommerce REST API. Try demo order <strong>#WC-10482</strong>.
+              {t(
+                "Query live order fulfillment status via WordPress + WooCommerce REST API. Try demo order",
+                lang
+              )}{" "}
+              <strong dir="ltr">#WC-10482</strong>.
             </p>
             <form onSubmit={handleOrderLookup} className="tq-wc-order-form">
               <label className="tq-wc-field">
-                <span>Order ID</span>
+                <span>{t("Order ID", lang)}</span>
                 <input
                   type="text"
+                  dir="ltr"
                   value={orderIdInput}
                   onChange={(e) => setOrderIdInput(e.target.value)}
                   placeholder="#WC-10482"
@@ -341,9 +374,10 @@ export function CommerceUI() {
                 />
               </label>
               <label className="tq-wc-field">
-                <span>Billing Email (optional in demo)</span>
+                <span>{t("Billing Email (optional in demo)", lang)}</span>
                 <input
                   type="email"
+                  dir="ltr"
                   value={orderEmailInput}
                   onChange={(e) => setOrderEmailInput(e.target.value)}
                   placeholder="customer@example.com"
@@ -354,7 +388,9 @@ export function CommerceUI() {
                 className="tq-wc-btn-primary tq-wc-btn-full"
                 disabled={orderLoading}
               >
-                {orderLoading ? "Checking WooCommerce..." : "Check Order Status"}
+                {orderLoading
+                  ? t("Checking WooCommerce...", lang)
+                  : t("Check Order Status", lang)}
               </button>
             </form>
 
@@ -363,20 +399,22 @@ export function CommerceUI() {
                 {orderResult.found ? (
                   <>
                     <div>
-                      <strong>{orderResult.orderId}</strong>{" "}
+                      <strong dir="ltr">{orderResult.orderId}</strong>{" "}
                       <span className="tq-wc-pill-ok">
-                        {orderResult.mode === "live" ? "Live WC" : "Preview"}
+                        {orderResult.mode === "live"
+                          ? t("Live WC", lang)
+                          : t("Preview", lang)}
                       </span>
                     </div>
                     <div>
-                      <strong>Status:</strong> {orderResult.status}
+                      <strong>{t("Status:", lang)}</strong> {orderResult.status}
                     </div>
                     <div>
-                      <strong>Tracking:</strong> {orderResult.tracking}
+                      <strong>{t("Tracking:", lang)}</strong> {orderResult.tracking}
                     </div>
                     <div>
-                      <strong>Items:</strong> {(orderResult.items || []).join(", ")} (
-                      {orderResult.total})
+                      <strong>{t("Items:", lang)}</strong>{" "}
+                      {(orderResult.items || []).join(", ")} ({orderResult.total})
                     </div>
                   </>
                 ) : (

@@ -79,4 +79,36 @@ export const X9_SPEC_TRANSLATIONS: Record<string, X9SpecTranslations> = {
     coverageFootnote:
       "**Zasięg zależy od gatunku komarów, miejsca ustawienia oraz warunków środowiskowych. Deklarowany obszar działania wymaga dodatkowej walidacji przed publikacją jako zweryfikowany parametr skuteczności.",
   },
+  it: {
+    dailyEnergyLabel: "Consumo energetico giornaliero",
+    dailyEnergyValue: "Circa 2 kWh/giorno",
+    coverageLabel: "Area di copertura dichiarata",
+    coverageValue: "Circa 8.000 sq. ft. (750 m²)**",
+    coverageFootnote:
+      "**La copertura dipende dalla specie di zanzara, dal posizionamento e dalle condizioni ambientali. L’area di copertura dichiarata richiede una validazione di supporto prima della pubblicazione come prestazione verificata.",
+  },
+  pt: {
+    dailyEnergyLabel: "Consumo energético diário",
+    dailyEnergyValue: "Aprox. 2 kWh/dia",
+    coverageLabel: "Área de cobertura indicada",
+    coverageValue: "Aprox. 8 000 sq. ft. (750 m²)**",
+    coverageFootnote:
+      "**A cobertura depende da espécie de mosquito, da colocação e das condições ambientais. A área de cobertura indicada requer validação de apoio antes da publicação como desempenho verificado.",
+  },
+  el: {
+    dailyEnergyLabel: "Ημερήσια κατανάλωση ενέργειας",
+    dailyEnergyValue: "Περίπου 2 kWh/ημέρα",
+    coverageLabel: "Δηλωμένη περιοχή κάλυψης",
+    coverageValue: "Περίπου 8.000 sq. ft. (750 m²)**",
+    coverageFootnote:
+      "**Η κάλυψη εξαρτάται από το είδος κουνουπιού, τη θέση τοποθέτησης και τις περιβαλλοντικές συνθήκες. Η δηλωμένη περιοχή κάλυψης απαιτεί συμπληρωματική επικύρωση πριν δημοσιευθεί ως επιβεβαιωμένος ισχυρισμός απόδοσης.",
+  },
+  ar: {
+    dailyEnergyLabel: "الاستهلاك اليومي للطاقة",
+    dailyEnergyValue: "نحو 2 kWh/يوم",
+    coverageLabel: "مساحة التغطية المعلنة",
+    coverageValue: "نحو 8,000 sq. ft. (750 m²)**",
+    coverageFootnote:
+      "**تعتمد التغطية على نوع البعوض وموقع التركيب والظروف البيئية. تتطلب مساحة التغطية المعلنة تحققاً داعماً قبل نشرها كادعاء أداء معتمد.",
+  },
 };

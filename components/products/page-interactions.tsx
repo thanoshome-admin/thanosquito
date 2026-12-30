@@ -4,8 +4,12 @@ import { useEffect } from "react";
 import { PRODUCT_FAQ_TRANSLATIONS } from "./faq-translations";
 import { PRODUCT_HERO_CTA_TRANSLATIONS } from "./hero-cta-translations";
 import { X9_SPEC_TRANSLATIONS } from "../../lib/x9-spec-translations";
+import { useLanguage } from "../i18n/LanguageProvider";
+import { t } from "../../lib/i18n/translate";
 
 export function PageInteractions() {
+  const { lang } = useLanguage();
+
   useEffect(() => {
     const cleanups: Array<() => void> = [];
     const timers = new Set<number>();
@@ -63,24 +67,6 @@ export function PageInteractions() {
     };
 
     const selectLanguage = (code: string) => {
-      const label = code.toUpperCase();
-      desktopOptions.forEach((option) => {
-        const current = option.dataset.lang === code;
-        option.classList.toggle("is-current", current);
-        if (current) option.setAttribute("aria-current", "true");
-        else option.removeAttribute("aria-current");
-      });
-      mobileLanguageOptions.forEach((option) => {
-        const current = option.dataset.mobileLangOption === code;
-        option.classList.toggle("is-current", current);
-        if (current) option.setAttribute("aria-current", "true");
-        else option.removeAttribute("aria-current");
-      });
-      if (desktopToggle?.firstChild) {
-        desktopToggle.firstChild.textContent = `${label} `;
-      }
-      if (mobileLanguageCurrent) mobileLanguageCurrent.textContent = label;
-
       const localizedFaq =
         PRODUCT_FAQ_TRANSLATIONS[code] ?? PRODUCT_FAQ_TRANSLATIONS.en;
       document
@@ -116,6 +102,8 @@ export function PageInteractions() {
           PRODUCT_HERO_CTA_TRANSLATIONS[code] ?? PRODUCT_HERO_CTA_TRANSLATIONS.en;
       }
     };
+
+    selectLanguage(lang);
 
     const heroCtaLink = document.querySelector<HTMLAnchorElement>("[data-pxh-cta]");
     on(heroCtaLink, "click", (event) => {
@@ -244,7 +232,7 @@ export function PageInteractions() {
       lightbox.className = "pm-lightbox";
       lightbox.setAttribute("role", "dialog");
       lightbox.setAttribute("aria-modal", "true");
-      lightbox.setAttribute("aria-label", "Full-size product preview");
+      lightbox.setAttribute("aria-label", t("Full-size product preview", lang));
 
       const fullSizeImage = document.createElement("img");
       fullSizeImage.src = galleryImage.src;
@@ -253,7 +241,7 @@ export function PageInteractions() {
       const closeButton = document.createElement("button");
       closeButton.type = "button";
       closeButton.className = "pm-lightbox-close";
-      closeButton.setAttribute("aria-label", "Close preview");
+      closeButton.setAttribute("aria-label", t("Close preview", lang));
       closeButton.textContent = "×";
       lightbox.append(fullSizeImage, closeButton);
       document.body.appendChild(lightbox);
@@ -333,7 +321,7 @@ export function PageInteractions() {
       timers.clear();
       document.body.classList.remove("menu-open");
     };
-  }, []);
+  }, [lang]);
 
   return null;
 }

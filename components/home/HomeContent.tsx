@@ -1,7 +1,11 @@
+"use client";
+
 import type { CSSProperties } from "react";
+import { LocalizedTree } from "../i18n/LocalizedTree";
 
 export default function HomeContent() {
   return (
+<LocalizedTree>
 <main id="main-content">
 <section aria-labelledby="hero-title" className="hero" id="top">
 <div className="container hero-inner">
@@ -605,5 +609,6 @@ export default function HomeContent() {
 </div>
 </section>
 </main>
+</LocalizedTree>
   );
 }

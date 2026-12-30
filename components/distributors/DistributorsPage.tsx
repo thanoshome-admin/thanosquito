@@ -1,8 +1,11 @@
+"use client";
+
 import { Footer } from "./Footer";
 import { Header } from "./Header";
 import { OpportunityIcon } from "./OpportunityIcon";
 import { ScrollReveal } from "./ScrollReveal";
 import { partnerTypes } from "./site-data";
+import { LocalizedTree } from "../i18n/LocalizedTree";
 
 const opportunities = [
   { type: "design" as const, title: "Different by Design", text: "A distinctive approach informed by mosquito host-seeking behavior." },
@@ -28,6 +31,7 @@ export function DistributorsPage() {
     <>
       <Header />
       <ScrollReveal />
+      <LocalizedTree>
       <main id="main-content">
         <section className="dist-hero" id="top" aria-labelledby="dist-title">
           <div className="dist-hero-inner">
@@ -127,6 +131,7 @@ export function DistributorsPage() {
           </div>
         </section>
       </main>
+      </LocalizedTree>
       <Footer />
     </>
   );

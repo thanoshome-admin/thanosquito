@@ -3,27 +3,26 @@
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { useCart } from "./CartProvider";
+import { useLanguage } from "../i18n/LanguageProvider";
+import { stripLangPrefix } from "../../lib/i18n/config";
+import { t } from "../../lib/i18n/translate";
 
 const ENABLED_PATHS = new Set([
   "/",
-  "/technology",
-  "/products",
-  "/about",
-  "/distributors",
-  "/contact",
+  "/technology/",
+  "/products/",
+  "/about/",
+  "/distributors/",
+  "/contact/",
 ]);
-
-function normalizePath(pathname: string | null): string {
-  if (!pathname || pathname === "/") return "/";
-  return pathname.replace(/\/+$/, "") || "/";
-}
 
 export function BackToTopButton() {
   const pathname = usePathname();
   const { isCartOpen } = useCart();
+  const { lang } = useLanguage();
   const [pastFirstScreen, setPastFirstScreen] = useState(false);
 
-  const isEnabled = ENABLED_PATHS.has(normalizePath(pathname));
+  const isEnabled = ENABLED_PATHS.has(stripLangPrefix(pathname || "/"));
 
   useEffect(() => {
     if (!isEnabled) {
@@ -62,7 +61,7 @@ export function BackToTopButton() {
     <button
       type="button"
       className={visible ? "tq-back-to-top is-visible" : "tq-back-to-top"}
-      aria-label="Back to top"
+      aria-label={t("Back to top", lang)}
       aria-hidden={!visible}
       tabIndex={visible ? 0 : -1}
       onClick={handleScrollTop}

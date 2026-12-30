@@ -3,6 +3,8 @@
 import { useState, type ChangeEvent, type FormEvent, type FocusEvent } from "react";
 import { ArrowRightIcon } from "./Icons";
 import { countries } from "../../data/countries";
+import { useLanguage } from "../i18n/LanguageProvider";
+import { t } from "../../lib/i18n/translate";
 
 type ValidatedField = "name" | "email" | "country" | "type" | "message";
 type FieldName = ValidatedField | "company" | "consent";
@@ -40,6 +42,7 @@ const validators: Record<ValidatedField, (value: string) => string> = {
 const validatedFields = Object.keys(validators) as ValidatedField[];
 
 export function ContactForm() {
+  const { lang, localizeHref } = useLanguage();
   const [values, setValues] = useState<FormValues>(initialValues);
   const [errors, setErrors] = useState<Partial<Record<FieldName, string>>>({});
   const [status, setStatus] = useState<Status>(null);
@@ -69,7 +72,7 @@ export function ContactForm() {
     const value = event.target.value;
     const message = validators[name](value);
     if (message && value.trim() !== "") {
-      setErrors((current) => ({ ...current, [name]: message }));
+      setErrors((current) => ({ ...current, [name]: t(message, lang) }));
     }
   };
 
@@ -80,23 +83,26 @@ export function ContactForm() {
 
     validatedFields.forEach((name) => {
       const message = validators[name](values[name]);
-      if (message) nextErrors[name] = message;
+      if (message) nextErrors[name] = t(message, lang);
     });
     if (!values.consent) {
-      nextErrors.consent = "Please agree to the Privacy Policy before submitting.";
+      nextErrors.consent = t("Please agree to the Privacy Policy before submitting.", lang);
     }
 
     setErrors(nextErrors);
     const firstInvalid = [...validatedFields, "consent" as const].find((name) => nextErrors[name]);
     if (firstInvalid) {
-      setStatus({ type: "error", message: "Please correct the highlighted fields and try again." });
+      setStatus({ type: "error", message: t("Please correct the highlighted fields and try again.", lang) });
       document.getElementById(`ct-${firstInvalid}`)?.focus();
       return;
     }
 
     setStatus({
       type: "demo",
-      message: "Thank you. This is a front-end demo — your inquiry has been validated but not sent. Connect a form backend or email service before going live.",
+      message: t(
+        "Thank you. This is a front-end demo — your inquiry has been validated but not sent. Connect a form backend or email service before going live.",
+        lang
+      ),
     });
     setValues(initialValues);
   };
@@ -110,47 +116,47 @@ export function ContactForm() {
   return (
     <form id="ct-inquiry-form" noValidate onSubmit={handleSubmit}>
       <div className={fieldClass("name")} data-field="name">
-        <label className="ct-label" htmlFor="ct-name">Full Name<span className="ct-req" aria-hidden="true">*</span></label>
-        <input className="ct-input" type="text" id="ct-name" name="name" placeholder="Your full name" autoComplete="name" required value={values.name} onChange={handleChange} onBlur={handleBlur} {...errorProps("name")} />
+        <label className="ct-label" htmlFor="ct-name">{t("Full Name", lang)}<span className="ct-req" aria-hidden="true">*</span></label>
+        <input className="ct-input" type="text" id="ct-name" name="name" placeholder={t("Your full name", lang)} autoComplete="name" required value={values.name} onChange={handleChange} onBlur={handleBlur} {...errorProps("name")} />
         <p className="ct-field-error" id="ct-name-error" role="alert">{errors.name}</p>
       </div>
 
       <div className="ct-field-row">
         <div className={fieldClass("email")} data-field="email">
-          <label className="ct-label" htmlFor="ct-email">Business Email<span className="ct-req" aria-hidden="true">*</span></label>
-          <input className="ct-input" type="email" id="ct-email" name="email" placeholder="name@company.com" autoComplete="email" required value={values.email} onChange={handleChange} onBlur={handleBlur} {...errorProps("email")} />
+          <label className="ct-label" htmlFor="ct-email">{t("Business Email", lang)}<span className="ct-req" aria-hidden="true">*</span></label>
+          <input className="ct-input" type="email" dir="ltr" id="ct-email" name="email" placeholder="name@company.com" autoComplete="email" required value={values.email} onChange={handleChange} onBlur={handleBlur} {...errorProps("email")} />
           <p className="ct-field-error" id="ct-email-error" role="alert">{errors.email}</p>
         </div>
         <div className={fieldClass("company")} data-field="company">
-          <label className="ct-label" htmlFor="ct-company">Company Name <span className="ct-optional">(optional)</span></label>
-          <input className="ct-input" type="text" id="ct-company" name="company" placeholder="Your company" autoComplete="organization" value={values.company} onChange={handleChange} {...errorProps("company")} />
+          <label className="ct-label" htmlFor="ct-company">{t("Company Name", lang)} <span className="ct-optional">{t("(optional)", lang)}</span></label>
+          <input className="ct-input" type="text" id="ct-company" name="company" placeholder={t("Your company", lang)} autoComplete="organization" value={values.company} onChange={handleChange} {...errorProps("company")} />
           <p className="ct-field-error" id="ct-company-error" role="alert">{errors.company}</p>
         </div>
       </div>
 
       <div className={fieldClass("country")} data-field="country">
-        <label className="ct-label" htmlFor="ct-country">Country / Region<span className="ct-req" aria-hidden="true">*</span></label>
+        <label className="ct-label" htmlFor="ct-country">{t("Country / Region", lang)}<span className="ct-req" aria-hidden="true">*</span></label>
         <select className="ct-select" id="ct-country" name="country" required value={values.country} onChange={handleChange} onBlur={handleBlur} {...errorProps("country")}>
-          <option value="" disabled>Select your country / region</option>
+          <option value="" disabled>{t("Select your country / region", lang)}</option>
           {countries.map((country) => <option key={country} value={country}>{country}</option>)}
         </select>
         <p className="ct-field-error" id="ct-country-error" role="alert">{errors.country}</p>
       </div>
 
       <div className={fieldClass("type")} data-field="type">
-        <label className="ct-label" htmlFor="ct-type">Inquiry Type<span className="ct-req" aria-hidden="true">*</span></label>
+        <label className="ct-label" htmlFor="ct-type">{t("Inquiry Type", lang)}<span className="ct-req" aria-hidden="true">*</span></label>
         <select className="ct-select" id="ct-type" name="type" required value={values.type} onChange={handleChange} onBlur={handleBlur} {...errorProps("type")}>
-          <option value="" disabled>Select an inquiry type</option>
-          <option value="general">General Inquiry</option>
-          <option value="product">Product Question</option>
-          <option value="distribution">Distribution Partnership</option>
+          <option value="" disabled>{t("Select an inquiry type", lang)}</option>
+          <option value="general">{t("General Inquiry", lang)}</option>
+          <option value="product">{t("Product Question", lang)}</option>
+          <option value="distribution">{t("Distribution Partnership", lang)}</option>
         </select>
         <p className="ct-field-error" id="ct-type-error" role="alert">{errors.type}</p>
       </div>
 
       <div className={fieldClass("message")} data-field="message">
-        <label className="ct-label" htmlFor="ct-message">Message<span className="ct-req" aria-hidden="true">*</span></label>
-        <textarea className="ct-textarea" id="ct-message" name="message" placeholder="Tell us about your inquiry, market, or project…" required value={values.message} onChange={handleChange} onBlur={handleBlur} {...errorProps("message")} />
+        <label className="ct-label" htmlFor="ct-message">{t("Message", lang)}<span className="ct-req" aria-hidden="true">*</span></label>
+        <textarea className="ct-textarea" id="ct-message" name="message" placeholder={t("Tell us about your inquiry, market, or project…", lang)} required value={values.message} onChange={handleChange} onBlur={handleBlur} {...errorProps("message")} />
         <p className="ct-field-error" id="ct-message-error" role="alert">{errors.message}</p>
       </div>
 
@@ -158,14 +164,16 @@ export function ContactForm() {
         <div className="ct-consent">
           <input type="checkbox" id="ct-consent" name="consent" required checked={values.consent} onChange={handleChange} {...errorProps("consent")} />
           <label className="ct-consent-label" htmlFor="ct-consent">
-            I agree to the processing of my personal data in accordance with the <a href="/privacy-policy/">Privacy Policy</a>.<span className="ct-req" aria-hidden="true">*</span>
+            {t("I agree to the processing of my personal data in accordance with the", lang)}{" "}
+            <a href={localizeHref("/privacy-policy/")}>{t("Privacy Policy", lang)}</a>.
+            <span className="ct-req" aria-hidden="true">*</span>
           </label>
         </div>
         <p className="ct-field-error" id="ct-consent-error" role="alert">{errors.consent}</p>
       </div>
 
       <button className="ct-submit" type="submit">
-        Submit Inquiry
+        {t("Submit Inquiry", lang)}
         <ArrowRightIcon />
       </button>
       <p className={`ct-form-status${status ? ` ct-status-${status.type}` : ""}`} id="ct-form-status" role="status" aria-live="polite">

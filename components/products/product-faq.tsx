@@ -1,15 +1,20 @@
+"use client";
+
 import { PRODUCT_FAQ_TRANSLATIONS } from "./faq-translations";
+import { useLanguage } from "../i18n/LanguageProvider";
+import { t } from "../../lib/i18n/translate";
 
 export function ProductFaq() {
-  const items = PRODUCT_FAQ_TRANSLATIONS.en;
+  const { lang } = useLanguage();
+  const items = PRODUCT_FAQ_TRANSLATIONS[lang] ?? PRODUCT_FAQ_TRANSLATIONS.en;
 
   return (
     <section aria-labelledby="pm-faq-title" className="pm pm-faq" id="faq">
       <div className="pm-inner pm-inner-narrow container">
         <div className="pm-head">
-          <p className="pm-eyebrow">Product FAQ</p>
+          <p className="pm-eyebrow">{t("Product FAQ", lang)}</p>
           <h2 className="pm-title" id="pm-faq-title">
-            Questions, Answered.
+            {t("Questions, Answered.", lang)}
           </h2>
         </div>
         <div className="pm-faq-list">

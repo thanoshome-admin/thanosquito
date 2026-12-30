@@ -1,15 +1,19 @@
+"use client";
+
 import { Header } from "./Header";
 import { Footer } from "./Footer";
 import { RevealController } from "./RevealController";
 import { PartnerInquiry } from "./PartnerInquiry";
+import { LocalizedTree } from "../i18n/LocalizedTree";
 
 export function AboutPage() {
   return (
     <>
-      <a className="skip-link" href="#main-content">Skip to content</a>
       <Header />
       <RevealController />
-      <main id="main-content">
+      <LocalizedTree>
+        <a className="skip-link" href="#main-content">Skip to content</a>
+        <main id="main-content">
         <section className="au-hero" id="top" aria-labelledby="au-hero-title">
           <div className="container au-hero-inner">
             <div className="au-hero-copy au-reveal">
@@ -175,6 +179,7 @@ export function AboutPage() {
           </div>
         </section>
       </main>
+      </LocalizedTree>
       <Footer />
     </>
   );

@@ -8,4 +8,8 @@ export const PRODUCT_HERO_CTA_TRANSLATIONS: Record<string, string> = {
   sv: "Köp nu",
   da: "Køb nu",
   pl: "Kup teraz",
+  it: "Acquista ora",
+  pt: "Comprar agora",
+  el: "Αγορά τώρα",
+  ar: "اشترِ الآن",
 };

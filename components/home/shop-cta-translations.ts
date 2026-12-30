@@ -114,5 +114,53 @@ export const HOME_SHOP_CTA_TRANSLATIONS: Record<string, HomeShopCtaCopy> = {
       "Automatisk drift"
     ],
     cta: "Køb X9"
+  },
+  it: {
+    eyebrow: "THANOSQUITO X9",
+    title: "Porta X9 a casa.",
+    description:
+      "Un nuovo approccio alla cattura delle zanzare all’aperto. Basato sulla scienza delle zanzare e progettato per il tuo modo di vivere gli spazi esterni.",
+    highlights: [
+      "Attrazione biomimetica",
+      "Alimentazione CO₂ integrata",
+      "Funzionamento automatico"
+    ],
+    cta: "Acquista X9"
+  },
+  pt: {
+    eyebrow: "THANOSQUITO X9",
+    title: "Traga o X9 para casa.",
+    description:
+      "Uma nova abordagem à captura de mosquitos no exterior. Construída em torno da ciência dos mosquitos e pensada para a forma como vive ao ar livre.",
+    highlights: [
+      "Atração biomimética",
+      "Fornecimento integrado de CO₂",
+      "Funcionamento automático"
+    ],
+    cta: "Comprar X9"
+  },
+  el: {
+    eyebrow: "THANOSQUITO X9",
+    title: "Φέρτε το X9 στο σπίτι σας.",
+    description:
+      "Μια νέα προσέγγιση στην παγίδευση κουνουπιών εξωτερικού χώρου. Βασισμένη στην επιστήμη των κουνουπιών και σχεδιασμένη για τον τρόπο που ζείτε σε εξωτερικούς χώρους.",
+    highlights: [
+      "Βιομιμητική προσέλκυση",
+      "Ενσωματωμένη παροχή CO₂",
+      "Αυτόματη λειτουργία"
+    ],
+    cta: "Αγοράστε το X9"
+  },
+  ar: {
+    eyebrow: "THANOSQUITO X9",
+    title: "اجعل X9 جزءاً من منزلك.",
+    description:
+      "نهج جديد لاصطياد البعوض في المساحات الخارجية. مبني على علم سلوك البعوض ومصمم لأسلوب حياتك في الهواء الطلق.",
+    highlights: [
+      "الجذب بالمحاكاة الحيوية",
+      "إمداد CO₂ متكامل",
+      "تشغيل تلقائي"
+    ],
+    cta: "تسوّق X9"
   }
 };

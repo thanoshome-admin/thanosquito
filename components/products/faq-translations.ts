@@ -292,4 +292,132 @@ export const PRODUCT_FAQ_TRANSLATIONS: Record<string, ProductFaqItem[]> = {
         "Nie. X9 zaprojektowano z myślą o prostym uruchomieniu. Wystarczy zamontować wabik, podłączyć zasilanie i wybrać tryb LOOP zgodnie z dołączoną instrukcją konfiguracji i ustawienia.",
     },
   ],
+  it: [
+    {
+      question: "Devo acquistare bombole di CO₂ o propano?",
+      answer:
+        "No. X9 cattura la CO₂ direttamente dall’aria circostante tramite il sistema integrato di cattura del carbonio, eliminando la necessità di bombole esterne o ricariche di propano.",
+    },
+    {
+      question: "Qual è l’area di copertura di X9?",
+      answer:
+        "X9 ha un’area di copertura nominale di circa 750 m² (8.000 sq. ft.). Le prestazioni effettive dipendono dal posizionamento, dall’attività locale delle zanzare e dalle condizioni ambientali.",
+    },
+    {
+      question: "Dopo quanto tempo X9 inizia a catturare le zanzare?",
+      answer:
+        "Consigliamo di far funzionare X9 per almeno 36 ore prima di controllare la camera di raccolta per i primi risultati. I risultati possono variare in base all’attività delle zanzare, al posizionamento e alle condizioni ambientali.",
+    },
+    {
+      question: "Quanta elettricità consuma X9?",
+      answer:
+        "Secondo test interni, X9 consuma circa 2 kWh di elettricità al giorno. Il consumo effettivo può variare in base alle condizioni di funzionamento.",
+    },
+    {
+      question: "Ogni quanto vanno sostituiti i consumabili?",
+      answer:
+        "L’attrattivo dovrebbe normalmente essere sostituito una volta al mese. Consigliamo di sostituire il modulo di cattura CO₂ dopo circa 1.000 cicli operativi, generalmente intorno ai 12 mesi a seconda dell’uso e delle condizioni operative.",
+    },
+    {
+      question: "X9 richiede un’installazione professionale?",
+      answer:
+        "No. X9 è progettato per una configurazione semplice. Basta installare l’attrattivo, collegare l’alimentazione e selezionare la modalità LOOP seguendo le istruzioni fornite.",
+    },
+  ],
+  pt: [
+    {
+      question: "Preciso de comprar botijas de CO₂ ou propano?",
+      answer:
+        "Não. O X9 capta CO₂ diretamente do ar ambiente através do seu sistema integrado de captura de carbono, eliminando a necessidade de botijas externas ou recargas de propano.",
+    },
+    {
+      question: "Qual é a área de cobertura do X9?",
+      answer:
+        "O X9 tem uma área de cobertura nominal de aproximadamente 750 m² (8 000 sq. ft.). O desempenho real depende da colocação, da atividade local de mosquitos e das condições ambientais.",
+    },
+    {
+      question: "Em quanto tempo o X9 começa a capturar mosquitos?",
+      answer:
+        "Recomendamos deixar o X9 a funcionar durante pelo menos 36 horas antes de verificar a câmara de recolha para observar os primeiros resultados. Os resultados podem variar consoante a atividade de mosquitos, a colocação e as condições ambientais.",
+    },
+    {
+      question: "Quanta eletricidade consome o X9?",
+      answer:
+        "Com base em testes internos, o X9 consome aproximadamente 2 kWh de eletricidade por dia. O consumo real pode variar consoante as condições de funcionamento.",
+    },
+    {
+      question: "Com que frequência devo substituir os consumíveis?",
+      answer:
+        "O atrativo deve habitualmente ser substituído uma vez por mês. Recomendamos a substituição do módulo de captura de CO₂ após cerca de 1 000 ciclos de funcionamento, normalmente cerca de 12 meses consoante a utilização e as condições operacionais.",
+    },
+    {
+      question: "O X9 requer instalação profissional?",
+      answer:
+        "Não. O X9 foi concebido para uma instalação simples. Basta colocar o atrativo, ligar a alimentação e selecionar o modo LOOP seguindo as instruções fornecidas.",
+    },
+  ],
+  el: [
+    {
+      question: "Χρειάζεται να αγοράζω φιάλες CO₂ ή προπάνιο;",
+      answer:
+        "Όχι. Το X9 δεσμεύει CO₂ απευθείας από τον περιβάλλοντα αέρα μέσω του ενσωματωμένου συστήματος δέσμευσης άνθρακα, καταργώντας την ανάγκη για εξωτερικές φιάλες CO₂ ή ανεφοδιασμό προπανίου.",
+    },
+    {
+      question: "Ποια είναι η περιοχή κάλυψης του X9;",
+      answer:
+        "Το X9 διαθέτει ονομαστική κάλυψη περίπου 750 m² (8.000 sq. ft.). Η πραγματική απόδοση εξαρτάται από τη θέση τοποθέτησης, την τοπική δραστηριότητα κουνουπιών και τις περιβαλλοντικές συνθήκες.",
+    },
+    {
+      question: "Πόσο σύντομα θα αρχίσει το X9 να συλλαμβάνει κουνούπια;",
+      answer:
+        "Συνιστούμε να λειτουργεί το X9 για τουλάχιστον 36 ώρες πριν ελέγξετε τον θάλαμο συλλογής για τα πρώτα αποτελέσματα. Τα αποτελέσματα ενδέχεται να διαφέρουν ανάλογα με τη δραστηριότητα κουνουπιών, την τοποθέτηση και τις περιβαλλοντικές συνθήκες.",
+    },
+    {
+      question: "Πόσο ρεύμα καταναλώνει το X9;",
+      answer:
+        "Βάσει εσωτερικών δοκιμών, το X9 καταναλώνει περίπου 2 kWh ηλεκτρικής ενέργειας την ημέρα. Η πραγματική κατανάλωση μπορεί να διαφέρει ανάλογα με τις συνθήκες λειτουργίας.",
+    },
+    {
+      question: "Κάθε πότε πρέπει να αντικαθίστανται τα αναλώσιμα;",
+      answer:
+        "Το προσελκυστικό συνήθως αντικαθίσταται μία φορά τον μήνα. Συνιστούμε αντικατάσταση της μονάδας δέσμευσης CO₂ έπειτα από περίπου 1.000 κύκλους λειτουργίας, συνήθως περίπου κάθε 12 μήνες ανάλογα με τη χρήση και τις συνθήκες.",
+    },
+    {
+      question: "Απαιτεί το X9 επαγγελματική εγκατάσταση;",
+      answer:
+        "Όχι. Το X9 έχει σχεδιαστεί για εύκολη εγκατάσταση. Απλώς τοποθετήστε το προσελκυστικό, συνδέστε το ρεύμα και επιλέξτε τη λειτουργία LOOP ακολουθώντας τις οδηγίες.",
+    },
+  ],
+  ar: [
+    {
+      question: "هل أحتاج إلى شراء أسطوانات CO₂ أو البروبان؟",
+      answer:
+        "لا. يلتقط X9 غاز CO₂ مباشرة من الهواء المحيط عبر نظامه المدمج لالتقاط الكربون، مما يلغي الحاجة إلى أسطوانات CO₂ خارجية أو إعادة تعبئة البروبان.",
+    },
+    {
+      question: "ما هي مساحة تغطية X9؟",
+      answer:
+        "يبلغ نطاق التغطية المقدّر لجهاز X9 نحو 750 m² (8,000 sq. ft.). يعتمد الأداء الفعلي على موقع الجهاز ونشاط البعوض المحلي والظروف البيئية.",
+    },
+    {
+      question: "متى يمكنني توقع بدء X9 في اصطياد البعوض؟",
+      answer:
+        "نوصي بتشغيل X9 لمدة 36 ساعة على الأقل قبل فحص حجرة الجمع لرؤية النتائج الأولية. قد تختلف النتائج حسب نشاط البعوض وموقع التركيب والظروف البيئية.",
+    },
+    {
+      question: "كم يستهلك X9 من الكهرباء؟",
+      answer:
+        "استناداً إلى الاختبارات الداخلية، يستهلك X9 نحو 2 kWh من الكهرباء يومياً. قد يختلف الاستهلاك الفعلي حسب ظروف التشغيل.",
+    },
+    {
+      question: "كم مرة أحتاج إلى استبدال المستهلكات؟",
+      answer:
+        "يُستبدل مستحضر الجذب عادةً مرة واحدة شهرياً. ونوصي باستبدال وحدة التقاط CO₂ بعد نحو 1,000 دورة تشغيل، أي قرابة 12 شهراً حسب الاستخدام وظروف التشغيل.",
+    },
+    {
+      question: "هل يتطلب X9 تركيباً احترافياً؟",
+      answer:
+        "لا. صُمم X9 ليكون سهل الإعداد. ما عليك سوى تركيب مادة الجذب وتوصيل مصدر الطاقة واختيار وضع LOOP وفق تعليمات الإعداد والتوزيع المرفقة.",
+    },
+  ],
 };

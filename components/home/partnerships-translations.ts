@@ -59,5 +59,29 @@ export const HOME_PARTNERSHIPS_TRANSLATIONS: Record<string, HomePartnershipsCopy
     title: "Bring THANOSQUITO til dit marked.",
     description: "Vi søger distributions- og detailpartnere til at bringe X9 ud på nye markeder.",
     cta: "Udforsk partnerskaber"
+  },
+  it: {
+    eyebrow: "PARTNERSHIP GLOBALI",
+    title: "Porta THANOSQUITO nel tuo mercato.",
+    description: "Cerchiamo partner di distribuzione e retail per portare X9 in nuovi mercati.",
+    cta: "Esplora le partnership"
+  },
+  pt: {
+    eyebrow: "PARCERIAS GLOBAIS",
+    title: "Leve a THANOSQUITO ao seu mercado.",
+    description: "Procuramos parceiros de distribuição e retalho para levar o X9 a novos mercados.",
+    cta: "Explorar parcerias"
+  },
+  el: {
+    eyebrow: "ΠΑΓΚΟΣΜΙΕΣ ΣΥΝΕΡΓΑΣΙΕΣ",
+    title: "Φέρτε τη THANOSQUITO στην αγορά σας.",
+    description: "Αναζητούμε συνεργάτες διανομής και λιανικής για να φέρουμε το X9 σε νέες αγορές.",
+    cta: "Εξερευνήστε συνεργασίες"
+  },
+  ar: {
+    eyebrow: "الشراكات العالمية",
+    title: "قدّم THANOSQUITO إلى سوقك.",
+    description: "نبحث عن شركاء توزيع وتجزئة لإدخال X9 إلى أسواق جديدة.",
+    cta: "استكشف الشراكات"
   }
 };
