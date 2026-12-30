@@ -2,6 +2,7 @@
 
 import type { CSSProperties } from "react";
 import { LocalizedTree } from "../i18n/LocalizedTree";
+import { BrandFilmSection } from "./BrandFilmSection";
 
 export default function HomeContent() {
   return (
@@ -287,6 +288,8 @@ export default function HomeContent() {
 </div>
 </div>
 </section>
+{/* X9 BRAND FILM MODULE */}
+<BrandFilmSection />
 {/* CORE PRODUCT FEATURES V5.0 */}
 <section aria-labelledby="x9-features-title" className="x9-features" id="x9-features">
 <div className="container x9-features-inner">

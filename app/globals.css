@@ -1600,7 +1600,9 @@ html[dir="rtl"] .x9-footer-logo,
 html[dir="rtl"] .legal-header-logo,
 html[dir="rtl"] main img,
 html[dir="rtl"] .tq-wc-cart-thumb img,
-html[dir="rtl"] .x9-sci-field {
+html[dir="rtl"] .x9-sci-field,
+html[dir="rtl"] .x9-film-video,
+html[dir="rtl"] .x9-film-play-icon {
   transform: none;
 }
 
