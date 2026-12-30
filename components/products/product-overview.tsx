@@ -15,7 +15,7 @@ const html = `<section aria-labelledby="pm-overview-title" class="pm pm-overview
 </ul>
 </div>
 <div class="pm-figure">
-<div class="pm-frame"><img alt="THANOSQUITO X9 — tower architecture with detachable top module and base component" height="1094" src="/assets/images/x9-overview.jpg" width="1400"/></div>
+<div class="pm-frame"><img alt="THANOSQUITO X9 — tower architecture with detachable top module and base component" height="1094" src="/assets/images/x9-overview.webp" width="1400"/></div>
 </div>
 </div>
 </div>

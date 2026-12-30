@@ -14,7 +14,7 @@ export default function Co2Supply() {
             <p>Requires an external propane tank and regular refills.</p>
             <figure className="tx9-compare-fig tx9-compare-fig--conventional">
               <div className="tx9-compare-stage tx9-compare-stage--conventional">
-                <img alt="Conventional gas-supplied mosquito trap with an external gas cylinder." height={1024} src="/assets/images/conventional-gas-supplied-mosquito-trap.png" width={819} />
+                <img alt="Conventional gas-supplied mosquito trap with an external gas cylinder." height={1024} src="/assets/images/conventional-gas-supplied-mosquito-trap.webp" width={819} />
               </div>
               <figcaption className="tx9-compare-note">Illustrative representation of a conventional propane-powered mosquito trap.</figcaption>
             </figure>
@@ -25,7 +25,7 @@ export default function Co2Supply() {
             <p>Integrated ambient-air CO₂ capture.</p>
             <figure className="tx9-compare-fig">
               <div className="tx9-compare-stage">
-                <img alt="THANOSQUITO X9 tower unit" height={1024} src="/assets/images/x9-tower-unit-dark-gray.png" width={460} />
+                <img alt="THANOSQUITO X9 tower unit" height={1024} src="/assets/images/x9-tower-unit-dark-gray.webp" width={460} />
               </div>
             </figure>
             <div aria-label="Simplified diagram: CO2 from ambient air is captured on site and released near the capture zone. No external gas cylinder is required." className="tx9-airflow" role="img">

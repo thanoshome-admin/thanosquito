@@ -28,7 +28,7 @@ export default function HostAttraction() {
           </div>
           <figure className="tx9-signals-center">
             <div className="tx9-frame">
-              <img alt="Scientific visualization of a human host profile with a mosquito approaching, illustrating host-seeking cues" height={1200} src="/assets/images/host-attraction-visualization.png" width={900} />
+              <img alt="Scientific visualization of a human host profile with a mosquito approaching, illustrating host-seeking cues" height={1200} src="/assets/images/host-attraction-visualization.webp" width={900} />
             </div>
             <figcaption className="tx9-cap">THANOSQUITO X9 — four signals, one integrated attraction</figcaption>
           </figure>

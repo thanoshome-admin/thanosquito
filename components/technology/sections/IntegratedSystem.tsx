@@ -10,7 +10,7 @@ export default function IntegratedSystem() {
           </div>
           <div className="tx9-system-visual">
             <div className="tx9-frame tx9-system-frame">
-              <img alt="THANOSQUITO X9 complete outdoor tower unit shown at a three-quarter angle at night" height={1488} src="/assets/images/x9-complete-system.jpg" width={1240} />
+              <img alt="THANOSQUITO X9 complete outdoor tower unit shown at a three-quarter angle at night" height={1488} src="/assets/images/x9-complete-system.webp" width={1240} />
             </div>
           </div>
           <div className="tx9-system-pillars-wrap">

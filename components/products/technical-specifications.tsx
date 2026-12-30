@@ -9,7 +9,7 @@ const html = `<section aria-labelledby="pm-specs-title" class="pm pm-specs" id="
 </div>
 <div class="pm-specs-grid">
 <figure class="pm-figure pm-specs-visual">
-<div class="pm-frame"><img alt="THANOSQUITO X9 — official dimension drawing, 300 × 300 × 868 mm" height="1265" src="/assets/images/x9-dimensions.jpg" width="720"/></div>
+<div class="pm-frame"><img alt="THANOSQUITO X9 — official dimension drawing, 300 × 300 × 868 mm" height="1265" src="/assets/images/x9-dimensions.webp" width="720"/></div>
 </figure>
 <div class="pm-specs-table-wrap">
 <table class="pm-specs-table">

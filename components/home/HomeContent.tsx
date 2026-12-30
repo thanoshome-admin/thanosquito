@@ -16,7 +16,7 @@ export default function HomeContent() {
 </div>
 </div>
 <div aria-label="THANOSQUITO X9 deep gray and black product visual" className="hero-product">
-<img alt="THANOSQUITO X9 product with transparent central hollow" className="hero-product-image" decoding="async" height="1870" src="/images/x9-hero-product.png" width="841"/>
+<img alt="THANOSQUITO X9 product with transparent central hollow" className="hero-product-image" decoding="async" height="1870" src="/images/x9-hero-product.webp" width="841"/>
 </div>
 </div>
 </section>
@@ -32,7 +32,7 @@ export default function HomeContent() {
 </div>
 <figure className="product-intro-figure reveal">
 <div className="product-intro-frame">
-<img alt="THANOSQUITO X9 artificial host unit in a dark outdoor environment" decoding="async" height="1350" loading="lazy" src="/images/x9-product-introduction.jpg" width="2400"/>
+<img alt="THANOSQUITO X9 artificial host unit in a dark outdoor environment" decoding="async" height="1350" loading="lazy" src="/images/x9-product-introduction.webp" width="2400"/>
 </div>
 </figure>
 </div>
@@ -71,7 +71,7 @@ export default function HomeContent() {
 <div className="x9-bio-stages">
 <article className="x9-bio-stage reveal">
 <figure className="x9-bio-stage-media">
-<img alt="THANOSQUITO X9 emitting multi-signal biomimetic cues that attract mosquitoes" decoding="async" height={756} loading="lazy" src="/images/s01-x9-biomimetic-attraction-v3.png" width={1344}/>
+<img alt="THANOSQUITO X9 emitting multi-signal biomimetic cues that attract mosquitoes" decoding="async" height={756} loading="lazy" src="/images/s01-x9-biomimetic-attraction-v3.webp" width={1344}/>
 </figure>
 <div className="x9-bio-stage-copy">
 <p className="x9-bio-stage-eyebrow" data-bio-step1-eyebrow="">01 — ATTRACTION</p>
@@ -81,7 +81,7 @@ export default function HomeContent() {
 </article>
 <article className="x9-bio-stage reveal">
 <figure className="x9-bio-stage-media">
-<img alt="THANOSQUITO X9 negative-pressure airflow drawing mosquitoes upward into the collection chamber" decoding="async" height={756} loading="lazy" src="/images/s02-x9-airflow-capture-v2.png" width={1344}/>
+<img alt="THANOSQUITO X9 negative-pressure airflow drawing mosquitoes upward into the collection chamber" decoding="async" height={756} loading="lazy" src="/images/s02-x9-airflow-capture-v2.webp" width={1344}/>
 </figure>
 <div className="x9-bio-stage-copy">
 <p className="x9-bio-stage-eyebrow" data-bio-step2-eyebrow="">02 — CAPTURE</p>
@@ -158,7 +158,7 @@ export default function HomeContent() {
 <circle cx="336" cy="362" fill="rgba(140,240,220,.3)" r="1.6"></circle>
 <ellipse cx="200" cy="436" fill="rgba(92,241,206,.16)" rx="80" ry="9"></ellipse>
 {/* PDF 原始点阵人体（透明背景，银灰微调，零重绘） */}
-<image className="x9-sci-human" height="415.8" href="/images/x9-science-human.png" preserveAspectRatio="xMidYMid meet" width="167.4" x="116.3" y="24"/>
+<image className="x9-sci-human" height="415.8" href="/images/x9-science-human.webp" preserveAspectRatio="xMidYMid meet" width="167.4" x="116.3" y="24"/>
 {/* Thermal：胸腹体积暖感（低饱和橙，非圆块非全红） */}
 <ellipse cx="200" cy="150" fill="url(#x9Thermal)" rx="38" ry="46"></ellipse>
 {/* 01 CO₂ 呼吸粒子（口鼻定向扩散） */}
@@ -301,7 +301,7 @@ export default function HomeContent() {
 </div>
 <figure className="x9-feature-figure">
 <div className="x9-feature-frame">
-<img alt="THANOSQUITO X9 outdoor unit at night with purple attraction light and integrated control panel" decoding="async" height="1238" loading="lazy" src="/images/x9-night-environment.jpg" width="2200"/>
+<img alt="THANOSQUITO X9 outdoor unit at night with purple attraction light and integrated control panel" decoding="async" height="1238" loading="lazy" src="/images/x9-night-environment.webp" width="2200"/>
 </div>
 </figure>
 </div>
@@ -315,7 +315,7 @@ export default function HomeContent() {
 </div>
 <figure className="x9-feature-figure">
 <div className="x9-feature-frame">
-<img alt="Conceptual visualization of the integrated THANOSQUITO X9 attraction and capture system at night" decoding="async" height="1238" loading="lazy" src="/images/x9-integrated-capture.jpg" width="2200"/>
+<img alt="Conceptual visualization of the integrated THANOSQUITO X9 attraction and capture system at night" decoding="async" height="1238" loading="lazy" src="/images/x9-integrated-capture.webp" width="2200"/>
 </div>
 <figcaption className="x9-feature-cap">Conceptual visualization of the X9 system.</figcaption>
 </figure>
@@ -329,7 +329,7 @@ export default function HomeContent() {
 </div>
 <figure className="x9-feature-figure">
 <div className="x9-feature-frame">
-<img alt="THANOSQUITO X9 premium industrial design product visual in black and white" decoding="async" height="1080" loading="lazy" src="/images/x9-industrial-design.jpg" width="1920"/>
+<img alt="THANOSQUITO X9 premium industrial design product visual in black and white" decoding="async" height="1080" loading="lazy" src="/images/x9-industrial-design.webp" width="1920"/>
 </div>
 </figure>
 </div>
@@ -461,7 +461,7 @@ export default function HomeContent() {
 <div className="x9-v7-product">
 <div aria-hidden="true" className="x9-v7-product-glow"></div>
 <div className="x9-v7-product-frame">
-<img alt="THANOSQUITO X9 full black product render, front view with purple capture light" className="x9-v7-product-img" decoding="async" height="1245" loading="lazy" src="/images/x9-black-product.png" width="560"/>
+<img alt="THANOSQUITO X9 full black product render, front view with purple capture light" className="x9-v7-product-img" decoding="async" height="1245" loading="lazy" src="/images/x9-black-product.webp" width="560"/>
 <svg aria-hidden="true" className="x9-v7-leaders" preserveAspectRatio="none" viewBox="0 0 841 1870">
 <line stroke="rgba(92,229,206,.55)" strokeLinecap="round" strokeWidth="2" vectorEffect="non-scaling-stroke" x1="639" x2="437" y1="84" y2="45"></line>
 <circle cx="437" cy="45" fill="rgba(92,229,206,.65)" r="4"></circle>
@@ -482,9 +482,9 @@ export default function HomeContent() {
 <aside className="x9-v7-detail">
 <p aria-live="polite" className="x9-v7-detail-num">01 — Setup &amp; Controls</p>
 <div className="x9-v7-detail-media">
-<img alt="Close-up of the THANOSQUITO X9 integrated display and four-button control panel on the top face" className="is-active" data-shot="1" decoding="async" height="1004" loading="lazy" src="/images/x9-control-panel.jpg" width="1000"/>
-<img alt="THANOSQUITO X9 integrated CO2 supply system three-stage schematic" data-shot="2" decoding="async" height="900" loading="lazy" src="/images/x9-co2-supply-system.jpg" width="1600"/>
-<img alt="THANOSQUITO X9 removable and washable mosquito catch container" data-shot="3" decoding="async" height="768" loading="lazy" src="/images/x9-removable-catch-container.jpg" width="1024"/>
+<img alt="Close-up of the THANOSQUITO X9 integrated display and four-button control panel on the top face" className="is-active" data-shot="1" decoding="async" height="1004" loading="lazy" src="/images/x9-control-panel.webp" width="1000"/>
+<img alt="THANOSQUITO X9 integrated CO2 supply system three-stage schematic" data-shot="2" decoding="async" height="900" loading="lazy" src="/images/x9-co2-supply-system.webp" width="1600"/>
+<img alt="THANOSQUITO X9 removable and washable mosquito catch container" data-shot="3" decoding="async" height="768" loading="lazy" src="/images/x9-removable-catch-container.webp" width="1024"/>
 </div>
 <p className="x9-v7-detail-cap" data-cap="2" hidden>CO₂ CAPTURE &amp; RELEASE</p>
 <h3 className="x9-v7-detail-title">Easy to Set Up. Easy to Use.</h3>
@@ -499,7 +499,7 @@ export default function HomeContent() {
 <div className="x9-shop-inner">
 <div className="x9-shop-grid">
 <div className="x9-shop-media reveal">
-<img alt="THANOSQUITO X9 outdoor mosquito control system in Dark Gray finish" className="x9-shop-img" decoding="async" height={1870} loading="lazy" src="/images/x9-hero-product.png" width={841}/>
+<img alt="THANOSQUITO X9 outdoor mosquito control system in Dark Gray finish" className="x9-shop-img" decoding="async" height={1870} loading="lazy" src="/images/x9-hero-product.webp" width={841}/>
 </div>
 <div className="x9-shop-copy reveal">
 <p className="x9-shop-eyebrow" data-shop-eyebrow="">THANOSQUITO X9</p>
@@ -584,7 +584,7 @@ export default function HomeContent() {
 </div>
 </div>
 <figure className="tx9-m09-figure tx9-m09-reveal">
-<img alt="THANOSQUITO X9 black tower product in a dark outdoor environment, full product view" decoding="async" height="1350" loading="lazy" src="/images/x9-product-introduction.jpg" width="2400"/>
+<img alt="THANOSQUITO X9 black tower product in a dark outdoor environment, full product view" decoding="async" height="1350" loading="lazy" src="/images/x9-product-introduction.webp" width="2400"/>
 <figcaption className="tx9-m09-figure-cap">THANOSQUITO X9 — The Artificial Host</figcaption>
 </figure>
 </div>

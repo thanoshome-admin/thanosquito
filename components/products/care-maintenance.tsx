@@ -9,12 +9,12 @@ const html = `<section aria-labelledby="pm-care-title" class="pm pm-care" id="ca
 </div>
 <div class="pm-care-grid">
 <figure class="pm-care-card">
-<div class="pm-frame"><img alt="THANOSQUITO X9 — removable collection chamber" height="900" src="/assets/images/x9-collection-chamber.jpg" width="1200"/></div>
+<div class="pm-frame"><img alt="THANOSQUITO X9 — removable collection chamber" height="900" src="/assets/images/x9-collection-chamber.webp" width="1200"/></div>
 <h3>Removable Collection Chamber</h3>
 <p>Lift out the collection chamber to empty captured mosquitoes — quick, clean and tool-free.</p>
 </figure>
 <figure class="pm-care-card">
-<div class="pm-frame"><img alt="THANOSQUITO X9 — replaceable CO₂ capture module area" height="900" src="/assets/images/x9-co2-capture-module.jpg" width="1200"/></div>
+<div class="pm-frame"><img alt="THANOSQUITO X9 — replaceable CO₂ capture module area" height="900" src="/assets/images/x9-co2-capture-module.webp" width="1200"/></div>
 <h3>Replaceable CO₂ Capture Module</h3>
 <p>The CO₂ capture module is designed as a replaceable part, swapped on a regular schedule to keep the system working as intended.</p>
 </figure>

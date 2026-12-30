@@ -26,7 +26,7 @@ export default function Co2Process() {
         </div>
         <div className="tx9-process-media tx9-process-media--single">
           <div className="tx9-frame">
-            <img alt="THANOSQUITO X9 operating at night in a courtyard with CO2 visualization and a product detail close-up" height={1238} src="/assets/images/co2-capture-process.jpg" width={2200} />
+            <img alt="THANOSQUITO X9 operating at night in a courtyard with CO2 visualization and a product detail close-up" height={1238} src="/assets/images/co2-capture-process.webp" width={2200} />
           </div>
         </div>
       </div>

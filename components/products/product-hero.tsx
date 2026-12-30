@@ -13,7 +13,7 @@ const html = `<section aria-labelledby="pxh-title" class="pxh" id="top">
 <div class="pxh-product-wrap">
 <div aria-hidden="true" class="pxh-glow"></div>
 <div aria-hidden="true" class="pxh-floor-band"></div>
-<img alt="THANOSQUITO X9 — artificial host mosquito capture system" class="pxh-product" height="1512" src="/assets/images/x9-all-black.png" width="680"/>
+<img alt="THANOSQUITO X9 — artificial host mosquito capture system" class="pxh-product" height="1512" src="/assets/images/x9-all-black.webp" width="680"/>
 <div aria-hidden="true" class="pxh-ground-light"></div>
 <div aria-hidden="true" class="pxh-ground"></div>
 </div>

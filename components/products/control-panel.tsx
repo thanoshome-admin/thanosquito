@@ -11,7 +11,7 @@ const html = `<section aria-labelledby="pm-panel-title" class="pm pm-panel" id="
 <figure class="pm-figure pm-figure-panel">
 <div class="pm-panel-visual">
 <div aria-hidden="true" class="pm-panel-glow"></div>
-<img alt="THANOSQUITO X9 — top control panel with display and four control keys" class="pm-panel-img" height="1100" src="/assets/images/x9-control-panel.png" width="1100"/>
+<img alt="THANOSQUITO X9 — top control panel with display and four control keys" class="pm-panel-img" height="1100" src="/assets/images/x9-control-panel.webp" width="1100"/>
 </div>
 <figcaption class="pm-cap pm-cap-light">Top control panel — LED · MANUAL · LOOP · START/STOP</figcaption>
 </figure>

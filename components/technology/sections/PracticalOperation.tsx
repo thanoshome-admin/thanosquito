@@ -10,21 +10,21 @@ export default function PracticalOperation() {
         <div className="tx9-ops-grid">
           <article className="tx9-op">
             <div className="tx9-frame">
-              <img alt="THANOSQUITO X9 with open access for the removable collection chamber" height={842} src="/assets/images/x9-collection-chamber.jpg" width={1300} />
+              <img alt="THANOSQUITO X9 with open access for the removable collection chamber" height={842} src="/assets/images/x9-collection-chamber.webp" width={1300} />
             </div>
             <h3>Removable Collection Chamber</h3>
             <p>Designed for convenient access during routine cleaning and mosquito disposal.</p>
           </article>
           <article className="tx9-op">
             <div className="tx9-frame">
-              <img alt="Replaceable CO2 capture module of THANOSQUITO X9" height={1043} src="/assets/images/x9-co2-capture-module.jpg" style={{objectPosition: 'center 42%'}} width={1200} />
+              <img alt="Replaceable CO2 capture module of THANOSQUITO X9" height={1043} src="/assets/images/x9-co2-capture-module.webp" style={{objectPosition: 'center 42%'}} width={1200} />
             </div>
             <h3>Replaceable CO₂ Capture Module</h3>
             <p>Designed for periodic replacement as part of scheduled maintenance.</p>
           </article>
           <article className="tx9-op">
             <div className="tx9-frame">
-              <img alt="THANOSQUITO X9 operating in an outdoor park environment" height={877} src="/assets/images/x9-outdoor-park.jpg" width={1600} />
+              <img alt="THANOSQUITO X9 operating in an outdoor park environment" height={877} src="/assets/images/x9-outdoor-park.webp" width={1600} />
             </div>
             <h3>Outdoor-Ready Design</h3>
             <p>An IPX4-rated enclosure with a distinctive tower profile.</p>

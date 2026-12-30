@@ -8,7 +8,7 @@ const html = `<section aria-labelledby="pm-outdoor-title" class="pm pm-outdoor" 
 <p class="pm-lead">From private gardens to hospitality venues, the X9 is at home wherever people gather outdoors.</p>
 </div>
 <div class="pm-outdoor-band">
-<img alt="THANOSQUITO X9 in a premium outdoor pool courtyard" height="1054" src="/assets/images/x9-outdoor-pool.jpg" width="1920"/>
+<img alt="THANOSQUITO X9 in a premium outdoor pool courtyard" height="1054" src="/assets/images/x9-outdoor-pool.webp" width="1920"/>
 </div>
 <div class="pm-outdoor-tips">
 <div class="pm-tip"><h3>Keep Its Distance</h3><p>Place the X9 away from seating areas, so mosquitoes are drawn to the device — not to people.</p></div>

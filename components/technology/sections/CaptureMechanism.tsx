@@ -5,7 +5,7 @@ export default function CaptureMechanism() {
         <div className="tx9-capture-grid">
           <figure className="tx9-capture-fig">
             <div className="tx9-frame">
-              <img alt="THANOSQUITO X9 placed on a lawn at dusk with operating detail views" height={844} src="/assets/images/x9-outdoor-deployment.jpg" width={1500} />
+              <img alt="THANOSQUITO X9 placed on a lawn at dusk with operating detail views" height={844} src="/assets/images/x9-outdoor-deployment.webp" width={1500} />
             </div>
             <figcaption className="tx9-cap">THANOSQUITO X9 deployed outdoors</figcaption>
           </figure>

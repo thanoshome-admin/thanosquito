@@ -11,7 +11,7 @@ export default function TechnologyHero() {
             </div>
             <div aria-label="Mosquito with host-seeking signal visualization and technology callouts" className="txh-visual">
               <div className="txh-product">
-                <img alt="Mosquito with glowing host-seeking signal trails in teal, orange and blue" className="txh-product-img txh-img-wide" height={941} src="/assets/images/hero-mosquito-signals.jpg" width={1672} />
+                <img alt="Mosquito with glowing host-seeking signal trails in teal, orange and blue" className="txh-product-img txh-img-wide" height={941} src="/assets/images/hero-mosquito-signals.webp" width={1672} />
               </div>
             </div>
           </div>

@@ -24,7 +24,7 @@ export function AboutPage() {
               </a>
             </div>
             <figure className="au-hero-figure au-reveal">
-              <img src="/images/hero-leaf.png" alt="Macro photograph of a green leaf with water droplets in natural light" fetchPriority="high" />
+              <img src="/images/hero-leaf.webp" alt="Macro photograph of a green leaf with water droplets in natural light" fetchPriority="high" />
             </figure>
           </div>
         </section>
@@ -41,7 +41,7 @@ export function AboutPage() {
               </div>
               <figure className="au-figure au-reveal">
                 <div className="au-figure-frame">
-                  <img src="/images/story-mosquito.png" alt="Mosquito resting on a dew-covered leaf in natural light" className="object-[66%_40%]" loading="lazy" />
+                  <img src="/images/story-mosquito.webp" alt="Mosquito resting on a dew-covered leaf in natural light" className="object-[66%_40%]" loading="lazy" />
                 </div>
               </figure>
             </div>
@@ -108,7 +108,7 @@ export function AboutPage() {
             <div className="au-design-grid">
               <figure className="au-design-figure au-reveal">
                 <div className="au-design-frame">
-                  <img src="/images/x9-product.png" alt="THANOSQUITO X9 product — deep gray and black finish" loading="lazy" />
+                  <img src="/images/x9-product.webp" alt="THANOSQUITO X9 product — deep gray and black finish" loading="lazy" />
                 </div>
                 <figcaption className="au-figure-cap">THANOSQUITO X9 — OFFICIAL PRODUCT RENDER</figcaption>
               </figure>
@@ -148,7 +148,7 @@ export function AboutPage() {
               </div>
               <figure className="au-figure au-reveal">
                 <div className="au-figure-frame">
-                  <img src="/images/manufacturing-environment.jpg" alt="Industrial manufacturing environment illustration for THANOSQUITO." className="object-center" loading="lazy" />
+                  <img src="/images/manufacturing-environment.webp" alt="Industrial manufacturing environment illustration for THANOSQUITO." className="object-center" loading="lazy" />
                 </div>
               </figure>
             </div>

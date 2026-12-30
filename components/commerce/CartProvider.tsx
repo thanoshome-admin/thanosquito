@@ -100,7 +100,7 @@ function normalizeCartItems(rawItems: unknown[]): CartItem[] {
           sku: String(raw.sku || DARK_GRAY_X9_PRODUCT.sku),
           name: String(raw.name || "THANOSQUITO X9"),
           finish: String(raw.finish || "Dark Gray"),
-          image: String(raw.image || DARK_GRAY_X9_PRODUCT.image),
+          image: String(raw.image || DARK_GRAY_X9_PRODUCT.image).replace(/\.(png|jpe?g)$/i, ".webp"),
           price: Number(raw.price) || DARK_GRAY_X9_PRODUCT.price,
           quantity: qty,
         };
