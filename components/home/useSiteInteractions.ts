@@ -32,38 +32,6 @@ export default function useSiteInteractions() {
       cleanups.push(() => target.removeEventListener(type, handler, options));
     };
 
-    const body = document.body;
-    const menuButton = document.querySelector<HTMLButtonElement>(".menu-toggle");
-    const drawer = document.getElementById("mobile-drawer");
-
-    const setMenu = (open: boolean) => {
-      body.classList.toggle("menu-open", open);
-      menuButton?.setAttribute("aria-expanded", String(open));
-      menuButton?.setAttribute(
-        "aria-label",
-        open ? "Close navigation menu" : "Open navigation menu"
-      );
-    };
-
-    listen(menuButton, "click", () => {
-      setMenu(!body.classList.contains("menu-open"));
-    });
-
-    drawer?.querySelectorAll("a").forEach((link) => {
-      listen(link, "click", () => setMenu(false));
-    });
-
-    listen(document, "click", (event) => {
-      const target = event.target;
-      if (
-        target instanceof Element &&
-        !target.closest(".site-header") &&
-        body.classList.contains("menu-open")
-      ) {
-        setMenu(false);
-      }
-    });
-
     const revealElements = Array.from(document.querySelectorAll<HTMLElement>(".reveal"));
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -278,12 +246,6 @@ export default function useSiteInteractions() {
       renderApplications();
     };
 
-    listen(document, "keydown", (event) => {
-      if ((event as KeyboardEvent).key === "Escape") {
-        setMenu(false);
-      }
-    });
-
     const explorer = document.querySelector<HTMLElement>(".x9-v7");
     if (explorer) {
       const navItems = explorer.querySelectorAll<HTMLButtonElement>(".x9-v7-nav-item");
@@ -439,7 +401,6 @@ export default function useSiteInteractions() {
     return () => {
       cleanups.forEach((cleanup) => cleanup());
       observers.forEach((observer) => observer.disconnect());
-      body.classList.remove("menu-open");
     };
   }, [lang]);
 }

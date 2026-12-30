@@ -1639,6 +1639,17 @@ html[dir="rtl"] .x9-bio-stage-copy {
 }
 
 /* Select arrow position for RTL Contact form */
+.tq-page-contact .ct-select,
+html[dir="rtl"] .tq-page-contact .ct-select {
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+}
+
+.tq-page-contact .ct-select::picker-icon {
+  display: none;
+}
+
 html[dir="rtl"] .tq-page-contact .ct-select {
   background-position: left 14px center;
   padding-left: 40px;

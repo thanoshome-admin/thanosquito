@@ -148,43 +148,6 @@ export function PageInteractions() {
       });
     });
 
-    const menuToggle = document.querySelector<HTMLButtonElement>(".menu-toggle");
-    const drawer = document.getElementById("mobile-drawer");
-    const setMenu = (open: boolean) => {
-      document.body.classList.toggle("menu-open", open);
-      menuToggle?.setAttribute("aria-expanded", String(open));
-      menuToggle?.setAttribute(
-        "aria-label",
-        open ? "Close navigation menu" : "Open navigation menu",
-      );
-      if (!open) setMobileLanguageOpen(false);
-    };
-
-    on(menuToggle ?? null, "click", (event) => {
-      event.stopPropagation();
-      setMenu(!document.body.classList.contains("menu-open"));
-    });
-    drawer?.querySelectorAll("a").forEach((link) => {
-      on(link, "click", () => setMenu(false));
-    });
-
-    on(document, "click", (event) => {
-      const target = event.target as Node | null;
-      if (target && desktopSelector && !desktopSelector.contains(target)) {
-        setDesktopLanguageOpen(false);
-      }
-      if (target && mobileLanguage && !mobileLanguage.contains(target)) {
-        setMobileLanguageOpen(false);
-      }
-      if (
-        document.body.classList.contains("menu-open") &&
-        target &&
-        !(target as Element).closest?.(".site-header")
-      ) {
-        setMenu(false);
-      }
-    });
-
     const galleryImage = document.getElementById(
       "pm-gallery-img",
     ) as HTMLImageElement | null;
@@ -307,19 +270,11 @@ export function PageInteractions() {
         });
     });
 
-    on(document, "keydown", (event) => {
-      if ((event as KeyboardEvent).key !== "Escape") return;
-      setDesktopLanguageOpen(false);
-      setMobileLanguageOpen(false);
-      setMenu(false);
-    });
-
     return () => {
       closeActiveLightbox?.();
       cleanups.reverse().forEach((cleanup) => cleanup());
       timers.forEach((timer) => window.clearTimeout(timer));
       timers.clear();
-      document.body.classList.remove("menu-open");
     };
   }, [lang]);
 
