@@ -51,8 +51,8 @@ function CheckIcon() {
     <svg
       aria-hidden="true"
       className="tq-lang-check"
-      width="13"
-      height="13"
+      width="12"
+      height="12"
       viewBox="0 0 24 24"
       fill="none"
       stroke="currentColor"
@@ -138,9 +138,6 @@ export function DesktopLanguageSelector() {
             >
               <span className="tq-lang-opt-text">
                 <span className="tq-lang-opt-code">{item.label}</span>
-                <span className="tq-lang-opt-sep" aria-hidden="true">
-                  —
-                </span>
                 <span
                   className="tq-lang-opt-name"
                   lang={item.code}
